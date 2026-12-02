@@ -5,46 +5,110 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:39:20 GMT</lastBuildDate>
     <item>
-      <title>Anchorage Weather: Tonight - Cloudy</title>
+      <title>Super El Niño tightens its grip on US weather as powerful storms continue to batter the nation</title>
+      <link>https://www.foxweather.com/weather-news/super-el-nino-tightens-grip-us-powerful-storms</link>
+      <guid isPermaLink="false">163cdfd7a7789c70032b1837b86dd6776efd05d6</guid>
+      <pubDate>Tue, 01 Dec 2026 21:39:20 GMT</pubDate>
+      <description><![CDATA[The FOX Forecast Center has been closely monitored the influence of a Super El Niño and is breaking down its impacts on millions across the U.S.]]></description>
+      <category>breaking</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: This Afternoon - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Tue, 01 Dec 2026 05:25:54 GMT</pubDate>
-      <description><![CDATA[24°F. Wind N 10 to 15 mph. Cloudy, with a low around 24. North wind 10 to 15 mph.]]></description>
+      <pubDate>Wed, 02 Dec 2026 01:00:10 GMT</pubDate>
+      <description><![CDATA[28°F. Wind N 10 to 15 mph. A chance of snow after 3pm. Mostly cloudy, with a high near 28. North wind 10 to 15 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Tuesday - Cloudy then Chance Light Snow</title>
+      <title>Anchorage Weather: Tonight - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Tue, 01 Dec 2026 05:25:54 GMT</pubDate>
-      <description><![CDATA[28°F. Wind N 10 to 15 mph. A chance of snow after 3pm. Cloudy, with a high near 28. North wind 10 to 15 mph. Chance of precipitation is 40%.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Tuesday Night - Light Snow</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Tue, 01 Dec 2026 05:25:54 GMT</pubDate>
-      <description><![CDATA[24°F. Wind NE 0 to 10 mph. Snow. Cloudy, with a low around 24. Northeast wind 0 to 10 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.]]></description>
+      <pubDate>Wed, 02 Dec 2026 01:00:10 GMT</pubDate>
+      <description><![CDATA[24°F. Wind NE 5 to 10 mph. Snow likely. Cloudy, with a low around 24. Northeast wind 5 to 10 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Wednesday - Chance Light Snow then Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Tue, 01 Dec 2026 05:25:54 GMT</pubDate>
-      <description><![CDATA[26°F. Wind NE 0 to 5 mph. A chance of snow before 9am. Partly sunny, with a high near 26. Northeast wind 0 to 5 mph. Chance of precipitation is 30%.]]></description>
+      <pubDate>Wed, 02 Dec 2026 01:00:10 GMT</pubDate>
+      <description><![CDATA[27°F. Wind E 0 to 5 mph. A chance of snow before 9am. Partly sunny, with a high near 27. East wind 0 to 5 mph. Chance of precipitation is 30%.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Wednesday Night - Mostly Cloudy then Light Snow Likely</title>
+      <title>Anchorage Weather: Wednesday Night - Mostly Cloudy then Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Tue, 01 Dec 2026 05:25:54 GMT</pubDate>
-      <description><![CDATA[24°F. Wind NE 5 to 10 mph. Snow likely after 3am. Mostly cloudy, with a low around 24. Northeast wind 5 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.]]></description>
+      <pubDate>Wed, 02 Dec 2026 01:00:10 GMT</pubDate>
+      <description><![CDATA[27°F. Wind NE 5 to 10 mph. A chance of snow after midnight. Mostly cloudy, with a low around 27. Northeast wind 5 to 10 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Thursday - Chance Light Snow then Chance Rain And Snow Showers</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Wed, 02 Dec 2026 01:00:10 GMT</pubDate>
+      <description><![CDATA[33°F. Wind NE 5 to 10 mph. A chance of snow before 9am, then a chance of rain and snow between 9am and noon, then a chance of rain and snow showers. Partly sunny, with a high near 33. Northeast wind 5 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Supreme Court justices seem split over fine for a beer-carrying plane in Alaska</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine</link>
+      <guid isPermaLink="false">a4d655499dadc1dfa81e081eae7ae9d9af19af8b</guid>
+      <pubDate>Tue, 01 Dec 2026 23:33:52 GMT</pubDate>
+      <description><![CDATA[The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>The case of a Cessna, a six-pack and a dry Alaska town lands at the Supreme Court</title>
+      <link>https://www.juneauempire.com/2026/12/01/the-case-of-a-cessna-a-six-pack-and-a-dry-alaska-town-lands-at-the-supreme-court/</link>
+      <guid isPermaLink="false">56ff431bb873bd8c4cb825d3534b8062d09d44f0</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+      <description><![CDATA[For more than a decade, the state of Alaska has been trying to seize Kenneth J. Jouppi’s Cessna plane, worth about $95,000, over a few cases of beer.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>States, advocates say ICE is forcing detainees to work without pay</title>
+      <link>https://alaskabeacon.com/2026/12/01/repub/states-advocates-say-ice-is-forcing-detainees-to-work-without-pay/</link>
+      <guid isPermaLink="false">606811e008f20d7fa15598fa45f45162c7bc2997</guid>
+      <pubDate>Tue, 01 Dec 2026 21:42:08 GMT</pubDate>
+      <description><![CDATA[For decades, immigration detention facilities have operated a “voluntary work program” that pays detainees $1 a day regardless of the hours worked. For years, many advocates, lawyers and even a state attorney general have sued these facilities, saying they violate labor laws. Now some of those battles have come to an inflection point that could […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Schumer defeats Van Hollen in closed-door vote for US Senate majority leader</title>
+      <link>https://alaskabeacon.com/2026/12/01/repub/schumer-defeats-van-hollen-in-closed-door-vote-for-us-senate-majority-leader/</link>
+      <guid isPermaLink="false">88adaa297ddf09054bb492e961018a6669d42379</guid>
+      <pubDate>Tue, 01 Dec 2026 18:08:00 GMT</pubDate>
+      <description><![CDATA[WASHINGTON — New York U.S. Sen. Chuck Schumer won the race to become the chamber’s next majority leader during a closed-door vote Tuesday, fending off a challenge from Maryland’s Chris Van Hollen. Schumer, standing next to Van Hollen at a press conference following the secret-ballot election, said Democrats want to address the rising cost of […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Adults with disabilities more likely to report subpar healthcare, discrimination, study finds</title>
+      <link>https://alaskabeacon.com/2026/12/01/repub/adults-with-disabilities-more-likely-to-report-subpar-healthcare-discrimination-study-finds/</link>
+      <guid isPermaLink="false">a7383256ad9ead48e387fbd80abea347bac32b3a</guid>
+      <pubDate>Tue, 01 Dec 2026 14:55:39 GMT</pubDate>
+      <description><![CDATA[Adults with disabilities are more likely to report experiencing discrimination or low-quality healthcare, according to a new study published Monday in JAMA Network Open. Researchers of the cross-sectional study of more than 41,000 U.S. adults used data from the Medical Expenditure Panel Survey, a set of national healthcare usage surveys. About 21% of those surveyed […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>LETTER: Planet paying the price for fossil fuel falsehood</title>
+      <link>https://www.juneauempire.com/2026/12/01/letter-planet-paying-the-price-for-fossil-fuel-falsehood/</link>
+      <guid isPermaLink="false">2dbdea6d76ff22548f31433ca059bbfa742a9095</guid>
+      <pubDate>Tue, 01 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[The fossil fuel industry knew about the catastrophic reality of global warming as early as the late 1970s, yet they spent decades deliberately concealing that truth from the public.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Juneau and state seeking proposals for second crossing to Douglas Island</title>
+      <link>https://www.juneauempire.com/2026/12/01/juneau-and-state-seeking-proposals-for-second-crossing-to-douglas-island/</link>
+      <guid isPermaLink="false">672a93dd48a0f86370e3fdcfb5fa9107662ed9a9</guid>
+      <pubDate>Tue, 01 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[Bidding planned to take place in 2029-2030]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Recount confirms Massie defeats McCabe in Alaska House District 30 by three votes</title>
@@ -191,148 +255,164 @@
       <category>local</category>
     </item>
     <item>
-      <title>China extends suspension period for its ban on export of critical minerals to US</title>
-      <link>https://alaska-native-news.com/china-extends-suspension-period-for-its-ban-on-export-of-critical-minerals-to-us/87300/</link>
-      <guid isPermaLink="false">cabb6cfb21e0d0bdd604e500f355860b9e573cd8</guid>
-      <pubDate>Sat, 28 Nov 2026 14:03:05 GMT</pubDate>
-      <description><![CDATA[Editor’s note: this story was translated from the original VOA Mandarin article. China has extended for another two months its suspension of a ban on exports of several critical minerals to the United States, a move analysts say roughly aligns with the timing of the current U.S.-China trade truce. China’s Ministry of Commerce said Tuesday […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Deep-Red States About to Be Devastated by Trump and GOP’s Medicaid Cuts: Experts</title>
-      <link>https://alaska-native-news.com/deep-red-states-about-to-be-devastated-by-trump-and-gops-medicaid-cuts-experts/87296/</link>
-      <guid isPermaLink="false">73a8e29f48d05ce785cfac417925ba56926dbf15</guid>
-      <pubDate>Sat, 28 Nov 2026 14:02:55 GMT</pubDate>
-      <description><![CDATA[One expert said the Medicaid cuts “will certainly result in layoffs, may result in hospital closures, and will definitely hurt people’s health.” With changes to Medicaid mandated by Republicans’ 2025 budget law set to take effect next year, experts are warning that the impacts could be devastating for rural areas in states such as Kentucky […]]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>‘Numbers Continue to Climb’: Food Banks See Demand Surge on Thanksgiving Amid Trump SNAP Cuts</title>
-      <link>https://alaska-native-news.com/numbers-continue-to-climb-food-banks-see-demand-surge-on-thanksgiving-amid-trump-snap-cuts/87294/</link>
-      <guid isPermaLink="false">6214d57a91d5cf6e2cdef683d1b7e913b1dd4684</guid>
-      <pubDate>Sat, 28 Nov 2026 14:01:59 GMT</pubDate>
-      <description><![CDATA[“One in four kids in our service area are at risk of hunger,” said one charity official in Texas. “That’s the worst that that stat’s ever been in the 16 years that I’ve been doing food bank work.” Food banks across the United States reported unusually high demand around the Thanksgiving holiday as families squeezed […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>This Day in Alaska History-November 28th, 1886</title>
-      <link>https://alaska-native-news.com/november-28th-1886/45989/</link>
-      <guid isPermaLink="false">dd67b1fc76f2cb373a7f98915556717814bf1f7d</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:56 GMT</pubDate>
-      <description><![CDATA[On November 28 1886 as he was traveling from Victoria to Nulato, Charles John Seghers, the Bishop of Victoria and “Founder of the Alaska Mission,” was shot and killed by his layman Frank Fuller at a fish camp now known as “Bishops Rock” as he bent down to pick up his mittens. The Bishop, Fuller […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Homer faces mounting pressure to strengthen emergency services</title>
-      <link>https://www.homernews.com/2026/11/28/homer-faces-mounting-pressure-to-strengthen-emergency-services/</link>
-      <guid isPermaLink="false">657bd1d0b6de4bd80e7440b2bd2e4566dd1d59e4</guid>
-      <pubDate>Sat, 28 Nov 2026 13:30:00 GMT</pubDate>
-      <description><![CDATA[Fire chief calls for more personnel as businesses face higher premiums]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Gimme a Smile: What do you mean, the thing’s not working?</title>
-      <link>https://www.juneauempire.com/2026/11/28/gimme-a-smile-what-do-you-mean-the-things-not-working/</link>
-      <guid isPermaLink="false">e7673ecc4887d39ad33f677a22411be9c618be5b</guid>
-      <pubDate>Sat, 28 Nov 2026 12:30:00 GMT</pubDate>
-      <description><![CDATA[Do you feel like everything is falling apart all at once? All the planes stop flying, you’ve lost access to your bank account, your boss can’t peek at you through your laptop camera to see if you’re dozing off during a meeting, and seven light bulbs in your house burned out in the space of half an hour. Take a deep breath — you are not being paranoid. Some weird, wild stuff is happening these days. The question is: how to cope?]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>I Went to the Woods: Alaskans serious about spots</title>
-      <link>https://www.juneauempire.com/2026/11/28/i-went-to-the-woods-alaskans-serious-about-spots/</link>
-      <guid isPermaLink="false">bfcb934a409609a46d206dba6d128f27a3dd6125</guid>
-      <pubDate>Sat, 28 Nov 2026 12:30:00 GMT</pubDate>
-      <description><![CDATA[I remember a social media spat that turned into a spot burning spat. Or there was an encroachment on another’s spot which led to the social media spat. Typical Facebook stuff.]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Sponsored Commentary: Immigrant talent powers the American economy</title>
-      <link>https://alaskabeacon.com/2026/11/27/immigrant-talent-powers-the-american-economy/</link>
-      <guid isPermaLink="false">a18423c0a6899a35e48e756fecaa1d977b1831dd</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:38 GMT</pubDate>
-      <description><![CDATA[At 1 a.m., logistics workers in Kentucky start the night shift at a fulfillment center, packing and loading boxes for morning deliveries. (Photo by Getty / Me 3645 Studio) At 4 a.m., farm workers in Iowa walk their cows to the milking parlor to produce dairy that will line grocery store shelves throughout the state. […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Juneauites rally to celebrate certification of the midterms, push for election reforms</title>
-      <link>https://alaskabeacon.com/2026/11/27/juneauites-rally-to-celebrate-certification-of-the-midterms-push-for-election-reforms/</link>
-      <guid isPermaLink="false">9770f85c5be36d2af82870c8a3aea18bc39239fb</guid>
-      <pubDate>Sat, 28 Nov 2026 01:26:13 GMT</pubDate>
-      <description><![CDATA[Dozens of demonstrators gathered at the Alaska State Capitol in Juneau on Friday to celebrate the certification of the 2026 midterm elections and call for state and federal leadership to strengthen future elections and protect voting rights. “These were not normal times. They were not normal circumstances,” said Bruce Botelho, former Alaska attorney general and […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year</title>
-      <link>https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year</link>
-      <guid isPermaLink="false">2fd10f916a864981b1c52157766eab90971cc6c8</guid>
-      <pubDate>Tue, 01 Dec 2026 05:06:58 GMT</pubDate>
-      <description><![CDATA[White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.]]></description>
+      <title>College Football Playoff Rankings: Alabama's hopes crushed as expected, championship weekend has implications</title>
+      <link>https://www.foxnews.com/outkick-sports/college-football-playoff-rankings-alabamas-hopes-crushed-expected-championship-weekend-implications</link>
+      <guid isPermaLink="false">603b2766a19601e34ca5b8b173b1e15509ba6aa7</guid>
+      <pubDate>Wed, 02 Dec 2026 00:43:40 GMT</pubDate>
+      <description><![CDATA[Alabama fell seven spots to No. 13 in the second-to-last College Football Playoff rankings after its Iron Bowl collapse to Auburn, leaving the Crimson Tide nearly out.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Greens become official opposition in Australian state for first time</title>
-      <link>https://www.bbc.co.uk/news/articles/c6wy07zjwkkro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">6ec3aa797d0b2d11b61cf4fdb813797c0dc292c7</guid>
-      <pubDate>Tue, 01 Dec 2026 05:03:43 GMT</pubDate>
-      <description><![CDATA[The Greens' milestone in Victoria came as support for the Labor Party collapsed in state elections.]]></description>
+      <title>Colorado State football coach Jim Mora fired for cause one day after being placed on administrative leave</title>
+      <link>https://www.foxnews.com/outkick-sports/colorado-state-football-coach-jim-mora-fired-cause-one-day-after-being-placed-administrative-leave</link>
+      <guid isPermaLink="false">60cfe875789aeabe16f96e33458f5d0191b54051</guid>
+      <pubDate>Wed, 02 Dec 2026 00:41:32 GMT</pubDate>
+      <description><![CDATA[Colorado State fired Jim Mora for cause after former players accused him of intimidating conduct, allowing the school to avoid his $8 million buyout.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay days before firing squad</title>
+      <link>https://www.foxnews.com/us/fort-hood-shooter-nidal-hasan-lawyers-fight-save-execution-stay-days-before-firing-squad</link>
+      <guid isPermaLink="false">5a056e9c37c50bb7516c60d6c6c51efbe075b520</guid>
+      <pubDate>Wed, 02 Dec 2026 00:34:02 GMT</pubDate>
+      <description><![CDATA[Nidal Hasan's lawyers urge an appeals court to keep the stay halting his firing squad execution, saying the Justice Department seeks to bar habeas review.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Dallas Cowboys cut Von Miller loose after his hometown dream turns into a 12-game bust</title>
+      <link>https://www.foxnews.com/outkick-sports/dallas-cowboys-cut-von-miller-loose-hometown-dream-turns-12-game-bust</link>
+      <guid isPermaLink="false">fbe8fdb9b72205a24635feaf75f5ac6a32c994b0</guid>
+      <pubDate>Wed, 02 Dec 2026 00:28:22 GMT</pubDate>
+      <description><![CDATA[Von Miller posted a "Friday" clip after the Dallas Cowboys cut the 37-year-old pass rusher, who logged one sack and six tackles across 12 games.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>MLB announces player lockout to begin at midnight after months of labor talks fail to produce a new deal</title>
+      <link>https://www.foxnews.com/outkick-sports/mlb-announces-player-lockout-begin-midnight-after-months-labor-talks-fail-produce-new-deal</link>
+      <guid isPermaLink="false">a79cde064113c0636155b38657f5ec39b4cccfae</guid>
+      <pubDate>Wed, 02 Dec 2026 00:22:35 GMT</pubDate>
+      <description><![CDATA[Major League Baseball will lock out players at 12:01 a.m. ET Wednesday after talks with the players' union ended without a deal, Rob Manfred says.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Ms Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone 'learn Arabic'</title>
+      <link>https://www.foxnews.com/media/ms-rachel-says-people-making-fun-mamdani-el-sayeds-names-should-follow-preschool-standards-manners</link>
+      <guid isPermaLink="false">bc44d6e31bd674c0aac753502196357617643ccf</guid>
+      <pubDate>Wed, 02 Dec 2026 00:18:57 GMT</pubDate>
+      <description><![CDATA[Children's entertainer Ms. Rachel asked why Americans are "so racist" toward Muslim politicians like NYC Mayor Zohran Mamdani, saying even preschoolers are taught not to mock names.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'</title>
+      <link>https://www.foxnews.com/world/armenia-pitches-new-trump-trade-route-iran-opportunity-amid-war-trust-us</link>
+      <guid isPermaLink="false">b59df36485c8c8c7274abe4bc0e3b3b12c209ac6</guid>
+      <pubDate>Wed, 02 Dec 2026 00:16:54 GMT</pubDate>
+      <description><![CDATA[Armenian Ambassador to Washington Narek Mkrtchyan says Iran could reap economic benefits from the U.S.-backed TRIPP trade corridor on its border.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Bucs cheerleaders flush Monday Night Football loss and toss out the record books for 'Creamsicle Week'</title>
+      <link>https://www.foxnews.com/outkick-sports/bucs-cheerleaders-flush-monday-night-football-loss-toss-out-record-books-creamsicle-week</link>
+      <guid isPermaLink="false">7d00c45a22c597d52bf6df48aa6da09cb7588264</guid>
+      <pubDate>Wed, 02 Dec 2026 00:08:09 GMT</pubDate>
+      <description><![CDATA[The Tampa Bay Buccaneers cheerleaders shrugged off the Monday Night Football loss to the Carolina Panthers by declaring "Creamsicle Week" on social media.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>FAA head details causes behind November national ground stop</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control</link>
+      <guid isPermaLink="false">7c495679c9957adff51fbe71e0fbd1a5a72611d7</guid>
+      <pubDate>Wed, 02 Dec 2026 00:05:37 GMT</pubDate>
+      <description><![CDATA[The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.]]></description>
       <category>politics</category>
     </item>
     <item>
-      <title>Post Office Horizon scandal investigation focused on 15 suspects, police say</title>
-      <link>https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bd70efd7b53ae21a93194168a7077c4ee9d8d5a8</guid>
-      <pubDate>Tue, 01 Dec 2026 04:37:10 GMT</pubDate>
-      <description><![CDATA[The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.]]></description>
+      <title>F1 champ Max Verstappen reportedly gearing up for appearance in legendary endurance race</title>
+      <link>https://www.foxnews.com/outkick-sports/f1-champ-max-verstappen-gearing-appearance-legendary-endurance-race</link>
+      <guid isPermaLink="false">c17734dfa9b333d02061aa8c9128a30e252fab11</guid>
+      <pubDate>Tue, 01 Dec 2026 23:50:11 GMT</pubDate>
+      <description><![CDATA[Red Bull's Max Verstappen is reportedly set to run January's Rolex 24 at Daytona in a Mercedes-AMG GT3 as the F1 season ends at the Abu Dhabi Grand Prix.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Chuba Hubbard's 198-yard, 3-touchdown night puts Panthers in control of NFC South race</title>
-      <link>https://www.foxnews.com/outkick-sports/chuba-hubbard-198-yard-3-touchdown-night-puts-panthers-control-nfc-south-race</link>
-      <guid isPermaLink="false">c00303dbfc6ae89b81453bf9692955a85446de87</guid>
-      <pubDate>Tue, 01 Dec 2026 04:28:57 GMT</pubDate>
-      <description><![CDATA[Chuba Hubbard smashed his career high with 198 rushing yards and three touchdowns as the Carolina Panthers seized control of the NFC South race.]]></description>
+      <title>Steelers star Cameron Heyward says the team has a 'lot of love' for Aaron Rodgers after his release</title>
+      <link>https://www.foxnews.com/outkick-sports/steelers-star-cameron-heyward-says-team-has-lot-love-aaron-rodgers-after-his-release</link>
+      <guid isPermaLink="false">f0045d2fb84049228530c6ad40da02f7074b328e</guid>
+      <pubDate>Tue, 01 Dec 2026 23:44:56 GMT</pubDate>
+      <description><![CDATA[Cameron Heyward said losing Aaron Rodgers from the Steelers locker room "bums" the team out, recalling how the four-time MVP embraced his grandmother.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Indiana Fever permit coach Stephanie White to interview for Liberty job over staying with Caitlin Clark</title>
-      <link>https://www.foxnews.com/sports/indiana-fever-permit-coach-stephanie-white-interview-liberty-job-staying-caitlin-clark</link>
-      <guid isPermaLink="false">57c6d722cfa04ecd5ac57f1d37112bdf3ab14410</guid>
-      <pubDate>Tue, 01 Dec 2026 03:56:02 GMT</pubDate>
-      <description><![CDATA[Stephanie White has interviewed for the New York Liberty head coaching job amid Fever turmoil, with Kelly Krauskopf stepping down and Amber Cox fired.]]></description>
+      <title>Legendary investor Warren Buffett dies</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway</link>
+      <guid isPermaLink="false">66167f33c9f6c398c704be0e4138f5bfe9bb7d12</guid>
+      <pubDate>Tue, 01 Dec 2026 23:20:45 GMT</pubDate>
+      <description><![CDATA[Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Children's YouTube star Ms Rachel doubles down on cursing on behalf of Gaza after podcast appearance</title>
-      <link>https://www.foxnews.com/media/childrens-youtube-star-ms-rachel-doubles-down-cursing-behalf-gaza-after-podcast-appearance</link>
-      <guid isPermaLink="false">cba41e0b96940d46cfaa8c9fc32c51d566588675</guid>
-      <pubDate>Tue, 01 Dec 2026 03:00:20 GMT</pubDate>
-      <description><![CDATA[Rachel Accurso, known as children's YouTube content creator Ms. Rachel, doubled down on her use of the profanity after going viral for swearing about Gaza.]]></description>
+      <title>Bill allowing Epstein survivors to sue the Justice Department passes in the House</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors</link>
+      <guid isPermaLink="false">d0c79749c6031701c2b7ec52b89283572ca414b9</guid>
+      <pubDate>Tue, 01 Dec 2026 23:14:12 GMT</pubDate>
+      <description><![CDATA[A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>House sends sweeping permitting bill that's split environmentalists to Trump's desk</title>
+      <link>https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja</link>
+      <guid isPermaLink="false">33c3186f372ac14e249f759b61f85ca6b17946c7</guid>
+      <pubDate>Tue, 01 Dec 2026 23:06:41 GMT</pubDate>
+      <description><![CDATA[The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Channel 4 drops Huw Edwards documentary after backlash</title>
+      <link>https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">5b918b7cd0b18dd439c643f7a67a062a6a154f4c</guid>
+      <pubDate>Tue, 01 Dec 2026 22:56:51 GMT</pubDate>
+      <description><![CDATA[The broadcaster makes a late U-turn after "unprecedented levels of concern raised by victims' groups".]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42</title>
-      <link>https://www.foxnews.com/outkick-sports/haloti-ngata-nfl-legend-baltimore-ravens-super-bowl-xlvii-champion-dead-age-42</link>
-      <guid isPermaLink="false">4a7a866e8421b35402c391940ba2afb3c85c9cba</guid>
-      <pubDate>Tue, 01 Dec 2026 02:43:50 GMT</pubDate>
-      <description><![CDATA[Haloti Ngata, the Oregon star who anchored the Baltimore Ravens' Super Bowl XLVII defense, has died at 42, his agent and a Utah lawmaker confirmed.]]></description>
+      <title>From Scrooge to Alfred: Sir Michael Caine's diversity of roles</title>
+      <link>https://www.bbc.co.uk/news/videos/c5pv9dr984jeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">43c0c9f0389bf05c9d152d685d42ca24f1f9679e</guid>
+      <pubDate>Tue, 01 Dec 2026 22:34:37 GMT</pubDate>
+      <description><![CDATA[The legendary actor died peacefully at his home "surrounded by family", leaving behind a 73-year career.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Air Force conducts live-fire missile test with YFQ-42A Vengeance combat drone</title>
-      <link>https://www.foxnews.com/us/air-force-conducts-live-fire-missile-test-yfq-42a-vengeance-combat-drone</link>
-      <guid isPermaLink="false">039f49cb6c7f945234e5a468188e06ca6c51ae41</guid>
-      <pubDate>Tue, 01 Dec 2026 02:38:13 GMT</pubDate>
-      <description><![CDATA[The Air Force's YFQ-42A Vengeance fired an AIM-120 at a digital target over the Mojave Desert, a milestone General Atomics calls key for the CCA program.]]></description>
+      <title>Mass trial of more than 560 alleged gang members begins in El Salvador</title>
+      <link>https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">2b2b015f4d60f29bdb8ba3f3f38c7a45d211e257</guid>
+      <pubDate>Tue, 01 Dec 2026 22:32:29 GMT</pubDate>
+      <description><![CDATA[Many of the defendants have been held for years in prison without charge and without evidence being presented against them.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Jordanian student arrested after 'serious threat' forces German Christmas market to close</title>
-      <link>https://www.foxnews.com/world/jordanian-student-arrested-serious-threat-forces-german-christmas-market-close</link>
-      <guid isPermaLink="false">7fa58de0a292b9bc63bee6d7275cc31233e4317b</guid>
-      <pubDate>Tue, 01 Dec 2026 02:32:18 GMT</pubDate>
-      <description><![CDATA[German police arrested a 22-year-old Jordanian student over online posts, temporarily shutting the Trier Christmas market before it reopened at 6 p.m.]]></description>
+      <title>Suspicious package investigated at RAF Molesworth</title>
+      <link>https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">f7bc08511060ec691303d40b5dd4b2236398510c</guid>
+      <pubDate>Tue, 01 Dec 2026 22:16:09 GMT</pubDate>
+      <description><![CDATA[The US Air Force says it is investigating after a package was spotted at the base's post office.]]></description>
       <category>world</category>
+    </item>
+    <item>
+      <title>Why did Channel 4 pull the Huw Edwards doc at the last minute?</title>
+      <link>https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">f57483b3a08c2a7beed146f4d62da01ce8e7c5af</guid>
+      <pubDate>Tue, 01 Dec 2026 21:40:26 GMT</pubDate>
+      <description><![CDATA[BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Cross-country storm to shift East late week, putting 20 million Americans under severe weather threat</title>
+      <link>https://www.foxweather.com/weather-news/cross-country-storm-east-flood-thunderstorms-hail-wind-tornadoes</link>
+      <guid isPermaLink="false">3bbdbc69a87f4823745b0bf6fda3a79d22ea2dba</guid>
+      <pubDate>Tue, 01 Dec 2026 15:16:30 GMT</pubDate>
+      <description><![CDATA[The storms wreaking havoc on the West will gain a second wind as they impact the East later in the week, delivering thunderstorms to the South and heavy rain to the East.]]></description>
+      <category>weather</category>
     </item>
     <item>
       <title>California coastline under siege as back-to-back storms and King Tides fuel coastal flooding and erosion</title>
@@ -343,84 +423,12 @@
       <category>weather</category>
     </item>
     <item>
-      <title>US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike</title>
-      <link>https://www.foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike</link>
-      <guid isPermaLink="false">ff2bf7a289b85e3c39a3f6d302c1e53af1e358c2</guid>
-      <pubDate>Tue, 01 Dec 2026 02:28:34 GMT</pubDate>
-      <description><![CDATA[SOUTHCOM says a strike on a go-fast vessel along a Caribbean drug route killed six "narco-terrorists," with video showing the boat erupt in a fireball.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Alabama city's program to help Black men enter workforce faces scrutiny over discrimination concerns</title>
-      <link>https://www.foxnews.com/media/alabama-citys-program-help-black-men-enter-workforce-faces-scrutiny-over-discrimination-concerns</link>
-      <guid isPermaLink="false">22342b432adb26334fe7c60065169291a14d396e</guid>
-      <pubDate>Tue, 01 Dec 2026 02:15:55 GMT</pubDate>
-      <description><![CDATA[Birmingham, Alabama's workforce accelerator offers job training and an IBM SkillsBuild credential, but Judicial Watch says it may investigate the program.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Los Angeles braces for 'life-threatening' storms and flash floods</title>
-      <link>https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9bb08a4a46d142242ac1654814adcd57e14725be</guid>
-      <pubDate>Tue, 01 Dec 2026 02:05:08 GMT</pubDate>
-      <description><![CDATA[Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.]]></description>
+      <title>Mandatory evacuations issued in Los Angeles as SoCal faces rare, life-threatening Level 4 flash flood risk</title>
+      <link>https://www.foxweather.com/weather-news/millions-brace-powerful-storm-rare-flood-threat-los-angeles</link>
+      <guid isPermaLink="false">b3dda3ad4f058625b7b3c4cee66bfd67ecb589e4</guid>
+      <pubDate>Mon, 30 Nov 2026 22:39:17 GMT</pubDate>
+      <description><![CDATA[Evacuations have been ordered in Los Angeles as a rare Level 4 out of 4 flash flood risk covers parts of Southern California, where a powerful storm is unleashing heavy rain before sweeping across the country and threatening millions of people with heavy rain and severe storms through the rest of the week.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>John Cena Classic matchups announced as wrestling showcase looms</title>
-      <link>https://www.foxnews.com/outkick-sports/john-cena-classic-matchups-announced-wrestling-showcase-looms</link>
-      <guid isPermaLink="false">f46411513693a4f96cf2ff47b16cdb6f7c36a66a</guid>
-      <pubDate>Tue, 01 Dec 2026 02:01:06 GMT</pubDate>
-      <description><![CDATA[Kevin Owens scored the final John Cena Classic invite at Survivor Series: WarGames and will face NXT's Shiloh Hill, joining Cody Rhodes on the card.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>North Korea's Kim Jong Un heads to China for first state visit</title>
-      <link>https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit</link>
-      <guid isPermaLink="false">c0d79241115bb6ed9e9fbf935dd0e161511f3fd9</guid>
-      <pubDate>Tue, 01 Dec 2026 01:47:24 GMT</pubDate>
-      <description><![CDATA[It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Burnham warns AI reaching a 'tipping point' as he calls for new safeguards</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d10344a812e1827eb88dde508fb52cc75844c19c</guid>
-      <pubDate>Tue, 01 Dec 2026 01:21:27 GMT</pubDate>
-      <description><![CDATA[The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Eight people arrested for allegedly assisting fugitive who gunned down police</title>
-      <link>https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">358aba7c4086d89dcd3a2bf4c448da23b45e4b32</guid>
-      <pubDate>Tue, 01 Dec 2026 00:28:30 GMT</pubDate>
-      <description><![CDATA[Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>US judge pauses planned firing squad execution of Fort Hood attacker</title>
-      <link>https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">2ab2a94cee4edb79f4415576f6a0954154c5c15e</guid>
-      <pubDate>Tue, 01 Dec 2026 00:21:48 GMT</pubDate>
-      <description><![CDATA[Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>US judge pauses Fort Hood attacker's planned execution</title>
-      <link>https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">2ab2a94cee4edb79f4415576f6a0954154c5c15e</guid>
-      <pubDate>Tue, 01 Dec 2026 00:21:48 GMT</pubDate>
-      <description><![CDATA[Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Vital pancreatic cancer drug supplies improve after shortage</title>
-      <link>https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d102d176b2920572821eaea2fbd0ab526084d617</guid>
-      <pubDate>Tue, 01 Dec 2026 00:04:19 GMT</pubDate>
-      <description><![CDATA[Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Rare Level 4 flood threat prompts evacs in LA County as powerful storm looms in Southern California</title>
@@ -429,14 +437,6 @@
       <pubDate>Mon, 30 Nov 2026 22:39:17 GMT</pubDate>
       <description><![CDATA[Evacuations have been ordered in Los Angeles County as a rare Level 4 out of 4 flash flood risk covers parts of Southern California, where a powerful storm is unleashing heavy rain before sweeping across the country and threatening millions throughout the week.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan</link>
-      <guid isPermaLink="false">c72ba6467726fb0a42043b1ac89263a32be55eaa</guid>
-      <pubDate>Mon, 30 Nov 2026 22:12:15 GMT</pubDate>
-      <description><![CDATA[The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>A look back at the 2026 Atlantic and Pacific hurricane season</title>
