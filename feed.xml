@@ -5,46 +5,102 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 21:57:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:57:04 GMT</lastBuildDate>
     <item>
-      <title>Anchorage Weather: This Afternoon - Chance Snow Showers</title>
+      <title>Anchorage Weather: Tonight - Widespread Snow Showers</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 03 Dec 2026 21:57:44 GMT</pubDate>
-      <description><![CDATA[31°F. Wind N 5 to 10 mph. A chance of snow showers. Mostly cloudy, with a high near 31. North wind 5 to 10 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:57:04 GMT</pubDate>
+      <description><![CDATA[29°F. Wind E 5 to 10 mph. Widespread snow showers. Cloudy, with a low around 29. East wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Tonight - Widespread Rain And Snow Showers</title>
+      <title>Anchorage Weather: Friday - Scattered Snow Showers</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 03 Dec 2026 21:57:44 GMT</pubDate>
-      <description><![CDATA[29°F. Wind E 5 to 10 mph. A chance of snow showers before 9pm, then widespread rain and snow showers. Mostly cloudy, with a low around 29. East wind 5 to 10 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:57:04 GMT</pubDate>
+      <description><![CDATA[29°F. Wind S 5 to 10 mph. Scattered snow showers. Mostly cloudy, with a high near 29. South wind 5 to 10 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Friday - Chance Snow Showers</title>
+      <title>Anchorage Weather: Friday Night - Slight Chance Snow Showers then Partly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 03 Dec 2026 21:57:44 GMT</pubDate>
-      <description><![CDATA[29°F. Wind S 5 to 10 mph. A chance of snow showers. Mostly cloudy, with a high near 29. South wind 5 to 10 mph. Chance of precipitation is 50%.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Friday Night - Partly Cloudy</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 03 Dec 2026 21:57:44 GMT</pubDate>
-      <description><![CDATA[18°F. Wind NE 0 to 5 mph. Partly cloudy, with a low around 18. Northeast wind 0 to 5 mph.]]></description>
+      <pubDate>Fri, 04 Dec 2026 10:57:04 GMT</pubDate>
+      <description><![CDATA[18°F. Wind NE 0 to 5 mph. A slight chance of snow showers before 9pm. Partly cloudy. Low around 18, with temperatures rising to around 24 overnight. Northeast wind 0 to 5 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Saturday - Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 03 Dec 2026 21:57:44 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 10:57:04 GMT</pubDate>
       <description><![CDATA[25°F. Wind N 5 mph. Partly sunny, with a high near 25. North wind around 5 mph.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Saturday Night - Mostly Cloudy</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Fri, 04 Dec 2026 10:57:04 GMT</pubDate>
+      <description><![CDATA[16°F. Wind  0 mph. Mostly cloudy, with a low around 16. Northeast wind around 0 mph.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Alaska House of Representatives’ coalition majority stays at 25 members after recounts</title>
+      <link>https://alaskabeacon.com/2026/12/03/alaska-house-of-representatives-coalition-majority-stays-at-25-members-after-recounts/</link>
+      <guid isPermaLink="false">7e28ec1aa4d15cb111175978a41a9ca5ec451f3c</guid>
+      <pubDate>Fri, 04 Dec 2026 02:15:27 GMT</pubDate>
+      <description><![CDATA[An election recount Wednesday at Alaska Division of Elections headquarters in Juneau confirmed that independent candidate Brent Johnson defeated Republican incumbent Rep. Sarah Vance to represent House District 6, which covers the southern Kenai Peninsula, including Homer. Vance was first elected to the House in 2018 and has governed as a conservative Republican. Her replacement […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Newscast- Thursday, Dec. 3, 2026</title>
+      <link>https://feeds.ktoo.org/link/20427/17555980/newscast-thursday-dec-3-2026</link>
+      <guid isPermaLink="false">dd060776431e12948dee4e144c35a850eec9b115</guid>
+      <pubDate>Fri, 04 Dec 2026 01:59:01 GMT</pubDate>
+      <description><![CDATA[In this newscast: Conservation groups and a Prince of Wales Island tribe filed an objection to a proposed logging project Monday; Juneau's Bartlett Regional Hospital leadership says it's again facing financial turmoil; There are currently no doctors accepting patients in Haines; Alaska Supreme Court questions constitutionality of Dunleavy appointment to judge-nominating body]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>OPINION: Gratitude doesn’t need a majority</title>
+      <link>https://www.juneauempire.com/2026/12/03/opinion-gratitude-doesnt-need-a-majority/</link>
+      <guid isPermaLink="false">89c78cf8e0e8252a0e4695b2ebb82dc019bdc74d</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:00 GMT</pubDate>
+      <description><![CDATA[We’re told constantly that America is hopelessly divided. But when Gallup asked Americans what matters more, sharing the same values or respecting different ones, 79% chose respect, including majorities of Democrats, independents and Republicans alike.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>As he names more cabinet members, the ‘ship of state’ for Alaska’s governor-elect may be literal</title>
+      <link>https://alaskabeacon.com/2026/12/03/as-he-names-more-cabinet-members-the-ship-of-state-for-alaskas-governor-elect-may-be-literal/</link>
+      <guid isPermaLink="false">d18f90d6c2913bb96ff0ddc6f3955a246e81fa6a</guid>
+      <pubDate>Thu, 03 Dec 2026 23:35:02 GMT</pubDate>
+      <description><![CDATA[Alaska governor-elect Jonathan Kreiss-Tomkins is planning to hold his first cabinet meeting aboard the state ferry Columbia after his inauguration next week, Rep. Sara Hannan, D-Juneau, told constituents during a holiday open house Wednesday at the state Capitol. The Columbia is scheduled to depart Juneau at 2:45 a.m. Dec. 8, hours after an inaugural celebration […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Trump signs measure to speed federal environmental reviews</title>
+      <link>https://alaskabeacon.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/</link>
+      <guid isPermaLink="false">2604a3eb28d157df95c7f27a7f7d743bf8e7b013</guid>
+      <pubDate>Thu, 03 Dec 2026 21:38:01 GMT</pubDate>
+      <description><![CDATA[WASHINGTON — President Donald Trump signed a sweeping bill Thursday that will overhaul the federal process for permits to construct energy projects. The law seeks to speed construction times by shortening environmental review times and narrowing the criteria for triggering the comprehensive reviews required under a bedrock federal statute for environmental protection. The bill attracted […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>House District 6 Recount Coordinator says voters gained valuable insights despite no change to election result</title>
+      <link>https://mustreadalaska.com/house-district-6-recount-coordinator-says-voters-gained-valuable-insights-despite-no-change-to-election-result/</link>
+      <guid isPermaLink="false">0035fbb04907c76eccfe4e99842eb41062bd8830</guid>
+      <pubDate>Thu, 03 Dec 2026 21:13:36 GMT</pubDate>
+      <description><![CDATA[The recount of the 2026 General Election results for Alaska House District 6 was conducted on December 2, 2026, reducing the margin between Sarah Vance and Brent Johnson from 59 votes to 53. Vance gained five votes, while Johnson lost one after review of six disputed ballots. The overall outcome of the election remains unchanged. […] The post House District 6 Recount Coordinator says voters gained valuable insights despite no change to election result appeared first on Must Read Alaska .]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>EPA veto of Pebble Mine upheld in federal court</title>
+      <link>https://mustreadalaska.com/epa-veto-of-pebble-mine-upheld-in-federal-court/</link>
+      <guid isPermaLink="false">a0fe3f1521700410a90efc90e09353ea4582eb71</guid>
+      <pubDate>Thu, 03 Dec 2026 20:53:26 GMT</pubDate>
+      <description><![CDATA[On December 1, 2026, U.S. District Judge Sharon Gleason issued an order largely upholding the Environmental Protection Agency’s 2023 preemptive veto of the proposed Pebble copper-gold-molybdenum mine in Southwest Alaska. In a 100-page order consolidating three lawsuits, Gleason found the administrative record supported three of the EPA’s four independent findings of “unacceptable adverse effects” under […] The post EPA veto of Pebble Mine upheld in federal court appeared first on Must Read Alaska .]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Forest Service names new chief after unexpected departure</title>
@@ -63,12 +119,20 @@
       <category>local</category>
     </item>
     <item>
-      <title>How is El Niño impacting global weather?</title>
-      <link>https://www.bbc.co.uk/news/videos/crz6qygx4n65o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">ed481249cd6a24153c9c94569aa55338e9336e44</guid>
-      <pubDate>Thu, 03 Dec 2026 18:02:08 GMT</pubDate>
-      <description><![CDATA[The climate phenomenon will bring more floods and extreme heat, according to the UN's weather and climate body.]]></description>
-      <category>weather</category>
+      <title>Alaska industry leaders celebrate passage of major permitting overhaul to reduce NEPA delays</title>
+      <link>https://mustreadalaska.com/alaska-industry-leaders-celebrate-passage-of-major-permitting-overhaul-to-reduce-nepa-delays/</link>
+      <guid isPermaLink="false">83717e63f0eb6efc647dd26f7e8e5d28d440cad0</guid>
+      <pubDate>Thu, 03 Dec 2026 18:30:39 GMT</pubDate>
+      <description><![CDATA[A broad coalition of Alaska business, labor, and industry organizations on December 1 applauded the final passage of a major permitting overhaul bill, calling it the most consequential federal legislation for resource development in the state in decades. The U.S. House of Representatives approved the Bipartisan American Affordability and Jobs Act of 2026 on December […] The post Alaska industry leaders celebrate passage of major permitting overhaul to reduce NEPA delays appeared first on Must Read Alaska .]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>CIRI acquires aerospace manufacturing company</title>
+      <link>https://mustreadalaska.com/ciri-acquires-aerospace-manufacturing-company/</link>
+      <guid isPermaLink="false">69232cf730b93b83f55eb2dbee52b1cb0de928d6</guid>
+      <pubDate>Thu, 03 Dec 2026 18:04:56 GMT</pubDate>
+      <description><![CDATA[Cook Inlet Region, Inc. (CIRI) today announced the acquisition of ACMT, a leading provider of aerospace manufacturing solutions serving commercial, military, and rotorcraft markets. CIRI is one of 12 Alaska Native regional corporations created pursuant to the Alaska Native Claims Settlement Act (ANCSA). The acquisition expands the capabilities of CIRI Advanced Manufacturing & Services (CAMS), […] The post CIRI acquires aerospace manufacturing company appeared first on Must Read Alaska .]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>US senators from both parties grill Nvidia boss over relationship with Chinese national</title>
@@ -76,6 +140,14 @@
       <guid isPermaLink="false">dfe4481dcd8b9c6b7a89b5bf429254b0d8cdae75</guid>
       <pubDate>Thu, 03 Dec 2026 17:41:53 GMT</pubDate>
       <description><![CDATA[WASHINGTON — Nvidia CEO Jensen Huang faced sharp bipartisan questioning by U.S. senators Thursday over whether he knew if his company’s advanced computing chips used for artificial intelligence were diverted to China, a risk lawmakers say gravely undermines national security. The powerful CEO, who briefly stepped down in November, is under intense scrutiny after revelations […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>JTK retains 5 cabinet members who served in Dunleavy administration</title>
+      <link>https://mustreadalaska.com/jtk-retains-5-cabinet-members-who-served-in-dunleavy-administration/</link>
+      <guid isPermaLink="false">7a403c7b4421f647391b19c195e7d73a6a027bf0</guid>
+      <pubDate>Thu, 03 Dec 2026 17:38:28 GMT</pubDate>
+      <description><![CDATA[Governor-elect Jonathan Kreiss-Tomkins has announced that James Cockrell, John Crowther, Tracy Dompeling, Brigadier General Brian Kile, and Jen Winkelman will continue their service in state government in the incoming Kreiss-Tomkins Administration. Cockrell will continue to lead the Department of Public Safety, Crowther will continue to lead the Department of Natural Resources, Dompeling will continue to […] The post JTK retains 5 cabinet members who served in Dunleavy administration appeared first on Must Read Alaska .]]></description>
       <category>local</category>
     </item>
     <item>
@@ -199,196 +271,212 @@
       <category>local</category>
     </item>
     <item>
-      <title>Homer faces steep rebuild of depleted firefighting workforce</title>
-      <link>https://www.homernews.com/2026/12/03/homer-faces-steep-rebuild-of-depleted-firefighting-workforce/</link>
-      <guid isPermaLink="false">2ecddf630370cf86054ef55b75ee485e525be15d</guid>
+      <title>Gregory “Bear” Winter Elmes</title>
+      <link>https://www.homernews.com/2026/12/03/gregory-bear-winter-elmes/</link>
+      <guid isPermaLink="false">7c2915a92ce46f3cd3cd0313f0e5ebfcbc5a0daa</guid>
       <pubDate>Thu, 03 Dec 2026 10:30:00 GMT</pubDate>
-      <description><![CDATA[Proposed investments could improve emergency response and lower insurance premiums]]></description>
+      <description><![CDATA[May, 24, 1963 - October, 22, 2026]]></description>
       <category>local</category>
     </item>
     <item>
-      <title>First Friday filled with the holiday spirit</title>
-      <link>https://www.homernews.com/2026/12/03/first-friday-filled-with-the-holiday-spirit/</link>
-      <guid isPermaLink="false">8e6e267b6436c6ee6fff124e1feccfba27407596</guid>
-      <pubDate>Thu, 03 Dec 2026 09:30:00 GMT</pubDate>
-      <description><![CDATA[Homer’s art galleries will have works on display Dec. 4 from 5 to 7 p.m.]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Newscast – Wednesday, Dec. 2, 2026</title>
-      <link>https://feeds.ktoo.org/link/20427/17549697/newscast-wednesday-dec-2-2026</link>
-      <guid isPermaLink="false">74e29c6a8157a4551a1625c5815ab85d689b1dc8</guid>
-      <pubDate>Thu, 03 Dec 2026 01:59:06 GMT</pubDate>
-      <description><![CDATA[In this newscast: Reservations open this evening for Juneau’s new recreational cabin; Juneau will host multiple celebrations for incoming Governor’s inauguration on Monday; Climatologist Rick Thoman shares what Southeast Alaska can expect during this year's El Nino weather event; Gallery Walk is this Friday]]></description>
+      <title>OECD upgrades UK growth outlook but says inflation risks remain</title>
+      <link>https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">d30471c9f18e647d96af20900acbefbf120a8798</guid>
+      <pubDate>Fri, 04 Dec 2026 10:51:22 GMT</pubDate>
+      <description><![CDATA[The research organisation says higher energy costs and weather volatility could undermine growth next year.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Commentary: Inside an Iñupiaq sauna custom</title>
-      <link>https://alaskabeacon.com/2026/12/02/inside-an-inupiaq-sauna-custom/</link>
-      <guid isPermaLink="false">037000b5350fe9fd6cdcd4242000c1a136ad02aa</guid>
-      <pubDate>Thu, 03 Dec 2026 01:45:24 GMT</pubDate>
-      <description><![CDATA[“It’s dark in there. And really hot. And kind of dirty.” That is what our then-4-year-old son said at the dinner table when our visiting friend, Luc, asked what a maqivik was. Dad, between bites of moose soup, had said he’d light ours after supper. “Well, Herb, it sounds like we need to clean the […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Update on Anchorage’s proposed Missing Middle Housing ordinance</title>
-      <link>https://mustreadalaska.com/update-on-anchorages-proposed-missing-middle-housing-ordinance/</link>
-      <guid isPermaLink="false">6457d246d750114fb7363f285ee871400b715ec7</guid>
-      <pubDate>Thu, 03 Dec 2026 00:30:05 GMT</pubDate>
-      <description><![CDATA[Consideration of Ordinance No. AO 2026-85 continued without a final vote at the Anchorage Assembly’s December 1, 2026, regular meeting. The measure seeks to amend Anchorage Municipal Code Title 21 to create a new Missing Middle Housing Opportunity Overlay (MMHOP) implementing the Transit-Supportive Development Corridors established by the Anchorage 2040 Land Use Plan. Sponsored by […] The post Update on Anchorage’s proposed Missing Middle Housing ordinance appeared first on Must Read Alaska .]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Juneau Assembly in search of organizers for 4th of July parade</title>
-      <link>https://www.juneauempire.com/2026/12/02/juneau-assembly-in-search-of-organizers-for-4th-of-july-parade/</link>
-      <guid isPermaLink="false">611651895959af259be66590bc038c53551fb7ae</guid>
-      <pubDate>Thu, 03 Dec 2026 00:30:00 GMT</pubDate>
-      <description><![CDATA[Parade management for over two decades has disbanded]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Alaska Natives’ cancer rates have risen over the past half century, report says</title>
-      <link>https://alaskabeacon.com/2026/12/02/alaska-natives-cancer-rates-have-risen-over-the-past-half-century-report-says/</link>
-      <guid isPermaLink="false">b9774d7f6565eaa0d810e65ddd7134697b48db78</guid>
-      <pubDate>Thu, 03 Dec 2026 00:08:45 GMT</pubDate>
-      <description><![CDATA[Cancer is affecting a higher percentage of Alaska Native people than it did in past decades, and death rates from those diseases continue to outpace those for non-Native cancer patients, according to a new report released by the Alaska Native Tribal Health Consortium. The document, titled “Cancer in Alaska Native People: 55-Year Report,” was published […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>A Son of Alaska: Remembering Lieutenant Commander Walter Andrew Hering</title>
-      <link>https://mustreadalaska.com/a-son-of-alaska-remembering-lieutenant-commander-walter-andrew-hering/</link>
-      <guid isPermaLink="false">2ee38e4394ed5d6bb07a53ecd85a677d8fdeb820</guid>
-      <pubDate>Wed, 02 Dec 2026 20:30:45 GMT</pubDate>
-      <description><![CDATA[By John Dekhane World War II unleashed terror and devastation on an unprecedented scale, engulfing continents and destroying the lives of millions. All across Alaska, men and women answered their nation’s call and entered a war that would carry them across oceans and into some of the fiercest fighting ever witnessed. Among those who would […] The post A Son of Alaska: Remembering Lieutenant Commander Walter Andrew Hering appeared first on Must Read Alaska .]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Preparing for the coming of Christ</title>
-      <link>https://mustreadalaska.com/preparing-for-the-coming-of-christ/</link>
-      <guid isPermaLink="false">0b9f17bda708f6591b24143a06f47278ea395229</guid>
-      <pubDate>Wed, 02 Dec 2026 20:14:51 GMT</pubDate>
-      <description><![CDATA[We have entered the season of Advent, a time of preparation and anticipation for the arrival of the newborn Babe, Jesus, the only person ever pre-announced. As Blessed Fulton J. Sheen observes in Life of Christ, history is full of men who claimed they came from God, that they were gods, or that they bore […] The post Preparing for the coming of Christ appeared first on Must Read Alaska .]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>US Supreme Court appears split over bans on AR-15s in major gun rights case</title>
-      <link>https://alaskabeacon.com/2026/12/02/repub/us-supreme-court-appears-split-over-bans-on-ar-15s-in-major-gun-rights-case/</link>
-      <guid isPermaLink="false">9a352d1606aa4151b4a1eaff51d6ad53a533815a</guid>
-      <pubDate>Wed, 02 Dec 2026 20:08:40 GMT</pubDate>
-      <description><![CDATA[The U.S. Supreme Court appeared divided Wednesday over whether to strike down state and local bans on AR-15s and similar weapons, a decision that could expand gun rights and further limit government power over firearms. Several members of the court’s conservative majority seemed skeptical of the primary argument advanced by gun rights advocates and the […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Inaugural Day program: potluck, performances, and parties</title>
-      <link>https://mustreadalaska.com/inaugural-day-program-potluck-performances-and-parties/</link>
-      <guid isPermaLink="false">1181c2743df27b8d9caec82b06eb385fcdf877f8</guid>
-      <pubDate>Wed, 02 Dec 2026 19:27:10 GMT</pubDate>
-      <description><![CDATA[Governor-elect Jonathan Kreiss-Tomkins’ transition team today announced details of the public inauguration ceremonies in Sitka and Juneau: Sunday, December 6 Community Welcome Dinner Sitka | 6:00 PM–9:00 PM | Harrigan Centennial Hall, 330 Harbor Dr, Sitka Kick off the inaugural festivities with a community-wide potluck celebration! Join us in welcoming home the governor-elect, along with […] The post Inaugural Day program: potluck, performances, and parties appeared first on Must Read Alaska .]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>New federal plan would sell public lands, ‘consolidate’ staff</title>
-      <link>https://alaskabeacon.com/2026/12/02/repub/new-federal-plan-would-sell-public-lands-consolidate-staff/</link>
-      <guid isPermaLink="false">b507f75ee4ddc35e61ea7dbf8603bd0ed901cb6b</guid>
-      <pubDate>Wed, 02 Dec 2026 18:13:35 GMT</pubDate>
-      <description><![CDATA[A new strategic plan issued last month by the Department of the Interior signals that the Trump administration will continue its efforts to offload public lands and reduce the workforce that oversees national parks, monuments, refuges and other federally managed areas. Previous proposals to sell public lands have proven politically unpopular. Public lands advocates vowed […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Yes, it’s possible to be a capitalist and support an MLB salary cap if it means getting a salary floor</title>
-      <link>https://www.foxnews.com/outkick-sports/possible-capitalist-support-mlb-salary-cap-salary-floor</link>
-      <guid isPermaLink="false">beb9aedd094994d2ee88f4d5a497dd7e26c2754b</guid>
-      <pubDate>Thu, 03 Dec 2026 21:45:49 GMT</pubDate>
-      <description><![CDATA[MLB owners locked out players Wednesday over a $258 million cap and $180 million floor, and the Los Angeles Dodgers would be about $175 million over.]]></description>
+      <title>Judge blocks Trump's massive triumphal arch, says project likely violates federal law</title>
+      <link>https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law</link>
+      <guid isPermaLink="false">c7b49a593e27606f8aaef68c23206e3968b98b48</guid>
+      <pubDate>Fri, 04 Dec 2026 10:42:33 GMT</pubDate>
+      <description><![CDATA[Judge Tanya Chutkan blocked construction of President Donald Trump's 250-foot triumphal arch near Arlington National Cemetery, finding the project likely unlawful.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Aaron Rodgers' split from Mike McCarthy and the Steelers has strengthened a once frail family bond</title>
-      <link>https://www.foxnews.com/outkick-sports/aaron-rodgers-split-mike-mccarthy-steelers-strengthened-frail-family-bond</link>
-      <guid isPermaLink="false">00d3aad0e134be33abc7d56a03affed98943dc0b</guid>
-      <pubDate>Thu, 03 Dec 2026 21:43:55 GMT</pubDate>
-      <description><![CDATA[Jordan Rodgers faces nepotism claims at ESPN for defending Aaron Rodgers amid the Steelers split, but their nearly 12-year estrangement only recently ended.]]></description>
+      <title>Bitcoin hits two-year low over AI encryption fears</title>
+      <link>https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">436042d1567000abd2c775fba6d4e86b64cae7f3</guid>
+      <pubDate>Fri, 04 Dec 2026 10:09:32 GMT</pubDate>
+      <description><![CDATA[Some of the world's biggest tech firms have urged organisations to update their encryption systems.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>WATCH: Ohio man hears barking behind neighbor’s door as fire spreads and makes a split-second call</title>
-      <link>https://www.foxnews.com/us/watch-ohio-man-hears-barking-behind-neighbors-door-fire-spreads-makes-split-second-call</link>
-      <guid isPermaLink="false">faadfa57aa54bfcbc9725498e507d80de4e51d97</guid>
-      <pubDate>Thu, 03 Dec 2026 21:40:10 GMT</pubDate>
-      <description><![CDATA[Security video shows Blade Hunker kick down a Green Springs, Ohio, door to rescue Kristiana Ross's dog trapped inside during an apartment fire.]]></description>
+      <title>Explosive report sparks online uproar over data showing true cost of immigrant household welfare</title>
+      <link>https://www.foxnews.com/politics/explosive-report-sparks-online-uproar-over-data-showing-true-cost-immigrant-household-welfare</link>
+      <guid isPermaLink="false">910a45be4d8672f81e3bf7a2f5115dc83fe52ade</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:51 GMT</pubDate>
+      <description><![CDATA[A new Center for Immigration Studies study finds immigrant-headed households received $13,435 in means-tested welfare, 76% more than native-born families.]]></description>
+      <category>culture</category>
+    </item>
+    <item>
+      <title>Helping parents build stable homes also helps them in another huge way</title>
+      <link>https://www.foxnews.com/opinion/helping-parents-build-stable-homes-helps-another-huge-way</link>
+      <guid isPermaLink="false">50a8306df988ff70ee4c023d27dff7434267101c</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:46 GMT</pubDate>
+      <description><![CDATA[Untreated substance use disorder and perinatal depression can put babies at risk, but Title IV-E prevention services now help before the baby arrives.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>King Charles and Idris Elba to appear as double act for charity film</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">47466d6dfcb21b6223c0ed948f4468d365178ee0</guid>
-      <pubDate>Thu, 03 Dec 2026 21:36:06 GMT</pubDate>
-      <description><![CDATA[The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.]]></description>
+      <title>I was at USAID and saw the horrible abuses. Congress has a simple fix</title>
+      <link>https://www.foxnews.com/opinion/usaid-horrible-abuses-congress-simple-fix</link>
+      <guid isPermaLink="false">bd3eec49cc9f32fdb9431e7298adc654f7b38c14</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:16 GMT</pubDate>
+      <description><![CDATA[Former USAID political appointee says Congress funded both the agency's programs and the effort to dismantle it, urging lawmakers to abolish USAID.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</title>
-      <link>https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">91357d3317b1727cb71d83cbbc42761f4804f3f7</guid>
-      <pubDate>Thu, 03 Dec 2026 21:35:35 GMT</pubDate>
-      <description><![CDATA[The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.]]></description>
+      <title>Trump opens door to arming Syria as expert warns of repeating Taliban 'mistakes'</title>
+      <link>https://www.foxnews.com/politics/trump-opens-door-arming-syria-expert-warns-repeating-taliban-mistakes</link>
+      <guid isPermaLink="false">899576dc41b62a9bfdc14f3fe9a4680b1a820040</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:03 GMT</pubDate>
+      <description><![CDATA[President Donald Trump cleared Syria for U.S. weapons months after intelligence warned extremists infiltrated its military and vetting grew harder.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>They left Iraq for a better life. They died on the front lines of Russia's war</title>
+      <link>https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries</link>
+      <guid isPermaLink="false">8427f991981ac806cfec7b89b7627e1b9bec011d</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>AI agents can save you money — but this is what you have to give up</title>
+      <link>https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping</link>
+      <guid isPermaLink="false">dfa8d4f25c35f7d984fb22f52bed1749cf035adb</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>What has an AI company done now?! The quiz has the answer</title>
+      <link>https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz</link>
+      <guid isPermaLink="false">ee3ea7c113c52f38288f5167da47b0559c53d8fe</guid>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate>
+      <description><![CDATA[Plus: deaths, airports, baseball and more!]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Christmas is coming. Don’t make air travel a pawn in another partisan shutdown</title>
+      <link>https://www.foxnews.com/opinion/christmas-coming-dont-make-air-travel-pawn-another-partisan-shutdown</link>
+      <guid isPermaLink="false">562de501ae53f90abc3d021516e7037beff29450</guid>
+      <pubDate>Fri, 04 Dec 2026 09:50:31 GMT</pubDate>
+      <description><![CDATA[Transportation Secretary Sean Duffy calls Nov. 13's ground stop fallout a national emergency as Congress risks a Dec. 11 shutdown during holiday travel.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Morning news brief</title>
+      <link>https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief</link>
+      <guid isPermaLink="false">7b78df38aec633bfbb65c591f79847314859732e</guid>
+      <pubDate>Fri, 04 Dec 2026 09:42:53 GMT</pubDate>
+      <description><![CDATA[Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.]]></description>
       <category>politics</category>
     </item>
     <item>
-      <title>LSU admits wrongdoings, strikes deal with SEC to end four-month feud after Tigers faced expulsion</title>
-      <link>https://www.foxnews.com/outkick-sports/lsu-admits-wrongdoings-strikes-deal-sec-end-four-month-feud-tigers-faced-expulsion-sec</link>
-      <guid isPermaLink="false">2d3ce04a75d37c50c571dc2cddd253d4a7d5d0d4</guid>
-      <pubDate>Thu, 03 Dec 2026 21:32:40 GMT</pubDate>
-      <description><![CDATA[LSU and the SEC reached a confidential resolution in Knoxville, mediated by Tennessee chancellor Donde Plowman, ending four months of eligibility dispute.]]></description>
+      <title>From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria</title>
+      <link>https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">e573c36e631bb98c36c9163fdbafbc814c7a6cf9</guid>
+      <pubDate>Fri, 04 Dec 2026 09:35:40 GMT</pubDate>
+      <description><![CDATA[The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission</title>
-      <link>https://www.foxnews.com/world/us-led-force-eyes-500-troops-gaza-army-general-warns-incredibly-risky-mission</link>
-      <guid isPermaLink="false">4c555045c353feb30c9329260d76e231e27c335a</guid>
-      <pubDate>Thu, 03 Dec 2026 21:28:59 GMT</pubDate>
-      <description><![CDATA[Maj. Gen. Jasper Jeffers III warns the Gaza mission is "incredibly risky" as up to 500 troops arrive within 60 days under President Donald Trump's plan.]]></description>
+      <title>Five dead in serious incident at Russian nuclear centre, officials say</title>
+      <link>https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">21a6cb4d8951271054e32f778869f00d7f17ece8</guid>
+      <pubDate>Fri, 04 Dec 2026 09:21:24 GMT</pubDate>
+      <description><![CDATA[A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter</title>
-      <link>https://www.foxnews.com/world/nepal-declares-nearly-4000-missing-flood-victims-dead-survivors-face-bitter-himalayan-winter</link>
-      <guid isPermaLink="false">9281edfc428f2ddeb2d917b65fc522223b26df5e</guid>
-      <pubDate>Thu, 03 Dec 2026 21:27:44 GMT</pubDate>
-      <description><![CDATA[Nepal has declared 3,915 people missing in the Aug. 26 flash flood dead, pushing the probable death toll above 5,000, including 69 Americans, as winter sets in.]]></description>
+      <title>'Complete and utter disaster': Border sheriff warns Dems could make Biden-era border crisis '100 times worse'</title>
+      <link>https://www.foxnews.com/politics/complete-utter-disaster-border-sheriff-warns-dems-could-make-biden-era-border-crisis-100-times-worse</link>
+      <guid isPermaLink="false">f62d451c66aae64f96aa10412a85a4708e2ce18e</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:06 GMT</pubDate>
+      <description><![CDATA[Rep.-elect Mark Lamb, R-Ariz., says Democrats' immigration agenda could make the border crisis "100 times worse" as he heads to the 120th Congress.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Travis Kelce, Taylor Swift sang duet at their and Chiefs star was 'good,' Julian Edelman says</title>
-      <link>https://www.foxnews.com/outkick-sports/travis-kelce-taylor-swift-sang-duet-chiefs-star-good-julian-edelman-says</link>
-      <guid isPermaLink="false">4f8849dcfecefdaef3f3ebf55f96f332f7e220b5</guid>
-      <pubDate>Thu, 03 Dec 2026 21:11:09 GMT</pubDate>
-      <description><![CDATA[Travis Kelce and Travis Swift sang a duet at their wedding and the Kansas City Chiefs star tight end was good, former New England Patriots star Julian Edelman said.]]></description>
+      <title>Trump touts historic '80 Star Letter' backing $1.5T defense budget request</title>
+      <link>https://www.foxnews.com/politics/trump-touts-historic-80-star-letter-backing-1-5t-defense-budget-request</link>
+      <guid isPermaLink="false">62adebc06c587e51d9ae5f0031571043edbe6bc4</guid>
+      <pubDate>Fri, 04 Dec 2026 08:41:23 GMT</pubDate>
+      <description><![CDATA[President Donald Trump shared an "80 Star Letter" from 20 top military leaders urging Congress to fully fund his $1.5 trillion defense budget request.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Horse racing announcer hilariously moaning horse's silly name during a race is one of the greatest calls ever</title>
-      <link>https://www.foxnews.com/outkick-sports/horse-racing-announcer-hilariously-moaning-horse-silly-name-during-race-greatest-calls-ever</link>
-      <guid isPermaLink="false">2d77736a62da42f9a695d4424045c00610477fa3</guid>
-      <pubDate>Thu, 03 Dec 2026 21:10:35 GMT</pubDate>
-      <description><![CDATA[Travis Stone's viral call as 16-1 long shot Mister Mmmmm won at Churchill Downs has fans calling it one of the greatest sports calls of all time.]]></description>
+      <title>California AG Bonta says death penalty violates state constitution, refuses to defend it in court</title>
+      <link>https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court</link>
+      <guid isPermaLink="false">63e6bbc871b1c208c462b320c6cebe53b5766331</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:41 GMT</pubDate>
+      <description><![CDATA[California Attorney General Rob Bonta says California won't seek capital punishment, after Gavin Newsom commuted 548 death row sentences to life terms.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Kathy Ireland snags a sea monster, Chase Rice takes his dog duck hunting &amp; let's go hook some hogfish</title>
-      <link>https://www.foxnews.com/outkick-sports/kathy-ireland-snags-sea-monster-chase-rice-takes-dog-duck-hunting-hook-hogfish</link>
-      <guid isPermaLink="false">491aab3309987578560208f55a2be32a016625a2</guid>
-      <pubDate>Thu, 03 Dec 2026 21:05:15 GMT</pubDate>
-      <description><![CDATA[Field Notes rounds up a 558-pound swordfish record heartbreak, Chase Rice's duck hunting black lab, Kathy Ireland's monster lobster and USDA Bigfoot files.]]></description>
+      <title>Head of Nobel Peace Prize committee won't get second term in rare move</title>
+      <link>https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted</link>
+      <guid isPermaLink="false">62210359ba7885db060b36f5022be63853a7b46f</guid>
+      <pubDate>Fri, 04 Dec 2026 07:12:34 GMT</pubDate>
+      <description><![CDATA[The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties</title>
-      <link>https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties</link>
-      <guid isPermaLink="false">ec14bd203f9d34f3799a2fe40f8bdd0f95292b05</guid>
-      <pubDate>Thu, 03 Dec 2026 21:02:23 GMT</pubDate>
-      <description><![CDATA[Nvidia CEO Jensen Huang said he didn't know or couldn't remember about once every nine minutes as senators pressed him on chip diversions to China.]]></description>
+      <title>US 'concerned' by reported plans to extend BBC licence fee to streaming platforms</title>
+      <link>https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">a22bcaa526a2d2ccec8a77df4ee6fd360abd06d2</guid>
+      <pubDate>Fri, 04 Dec 2026 07:12:22 GMT</pubDate>
+      <description><![CDATA[The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Edmundo González, Venezuela's election winner, returns from exile in Spain</title>
+      <link>https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return</link>
+      <guid isPermaLink="false">a46ebe4b599e5df64eab402d7922885c5c7a5c53</guid>
+      <pubDate>Fri, 04 Dec 2026 06:32:22 GMT</pubDate>
+      <description><![CDATA[González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.]]></description>
       <category>politics</category>
+    </item>
+    <item>
+      <title>Winter is here, but these snow-prone cities are still waiting for their first flakes</title>
+      <link>https://www.foxweather.com/weather-news/winter-here-snow-prone-cities-waiting-first-flakes</link>
+      <guid isPermaLink="false">98c6bd5e015e4f42e926d70b10824e89d16e5431</guid>
+      <pubDate>Fri, 04 Dec 2026 03:34:14 GMT</pubDate>
+      <description><![CDATA[Several cities across the U.S. have passed the point in the calendar year when they typically see their first measurable snowfall, with winter now approaching.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>See it: Colorado snowcat breaks through ice and sinks, forcing two operators to climb out a window</title>
+      <link>https://www.foxweather.com/weather-news/snowcat-sinks-while-grooming-colorado-trail</link>
+      <guid isPermaLink="false">d0440dca63dad71d3907cd13a8ff587d3df2a103</guid>
+      <pubDate>Fri, 04 Dec 2026 02:31:26 GMT</pubDate>
+      <description><![CDATA[Two operators climbed out a window after a snowcat plunged through the ice on a Colorado ski trail, setting off a days-long recovery effort.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>December warmup to reach 270 million Americans as dozens of record highs could fall</title>
+      <link>https://www.foxweather.com/weather-news/december-warmup-millions-americans-record-highs-east</link>
+      <guid isPermaLink="false">3f80668374cbe460071bb7676ee1de8f031e80f1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:16:21 GMT</pubDate>
+      <description><![CDATA[More than 270 million Americans will see above-average temperatures by Friday as a surge of warmth sends parts of Florida into the upper 80s and puts daily records in reach as far north as the New York City metro area.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Do you know why the name El Niño is connected to Christmas?</title>
+      <link>https://www.foxweather.com/weather-news/why-how-el-nino-connected-christmas</link>
+      <guid isPermaLink="false">d392c2fcab72358fbfd7e394af71ae2b0f9ac8dd</guid>
+      <pubDate>Thu, 03 Dec 2026 22:22:51 GMT</pubDate>
+      <description><![CDATA[The name El Niño comes from a Christmas theme, as fishermen off the coast of South America originally recognized it because warmer waters in the Pacific Ocean appeared near the beginning of the new year.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Magnitude 4.0 earthquake among 30 quakes recorded off Southern California in 3 days</title>
+      <link>https://www.foxweather.com/weather-news/magnitude-4-0-earthquake-rattles-southern-california</link>
+      <guid isPermaLink="false">5217edbe72f7895696eae7dd4c1b910a89925e32</guid>
+      <pubDate>Thu, 03 Dec 2026 20:42:01 GMT</pubDate>
+      <description><![CDATA[A magnitude 4.0 earthquake rattled a heavily populated area of Southern California on Thursday.]]></description>
+      <category>weather</category>
     </item>
     <item>
       <title>Magnitude 4.0 earthquake rattles heavily populated area of Southern California</title>
@@ -399,14 +487,6 @@
       <category>weather</category>
     </item>
     <item>
-      <title>Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv</title>
-      <link>https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7dac2d359bf9ee9f8a2401ab4ea72b0a1eb778b2</guid>
-      <pubDate>Thu, 03 Dec 2026 20:08:37 GMT</pubDate>
-      <description><![CDATA[The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>How freezing fog and new FAA rule will change air travel this holiday season and beyond</title>
       <link>https://www.foxweather.com/weather-news/air-travel-freezing-fog-faa-rule-airbus-a220-holiday-season</link>
       <guid isPermaLink="false">cfdeb408e310eac7785ccfab58291527a901c722</guid>
@@ -415,60 +495,12 @@
       <category>weather</category>
     </item>
     <item>
-      <title>What we learned from Nvidia CEO Jensen Huang's Senate testimony</title>
-      <link>https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony</link>
-      <guid isPermaLink="false">238d935714d19c2a80f99e86b066c27cb3019cf7</guid>
-      <pubDate>Thu, 03 Dec 2026 19:17:02 GMT</pubDate>
-      <description><![CDATA[Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack</title>
-      <link>https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">79e6a29c5f8fce1f56a8a5b0297049e4271b84b8</guid>
-      <pubDate>Thu, 03 Dec 2026 19:10:57 GMT</pubDate>
-      <description><![CDATA[Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>El Niño storm train rolls on as next cross-country storm threatens Denver with up to 8 inches of snow</title>
       <link>https://www.foxweather.com/weather-news/rain-weekend-el-nino-cross-country-storm-denver-kalshi</link>
       <guid isPermaLink="false">e5620628ff5d168b41e69fb754dff5a428365f63</guid>
       <pubDate>Thu, 03 Dec 2026 18:55:57 GMT</pubDate>
       <description><![CDATA[An El Niño storm train brings heavy snow to Denver and severe storms to Dallas this weekend. Here’s how prediction markets and forecasts break down rain chances on Dec. 5 and 6.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>China seeks to regulate relationships between humans and robots</title>
-      <link>https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">91ebe589a2fc1dba5ec4880910c90fa50a2c02fb</guid>
-      <pubDate>Thu, 03 Dec 2026 18:53:03 GMT</pubDate>
-      <description><![CDATA[The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>China proposes new rules to stop people falling in love with robots</title>
-      <link>https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">91ebe589a2fc1dba5ec4880910c90fa50a2c02fb</guid>
-      <pubDate>Thu, 03 Dec 2026 18:53:03 GMT</pubDate>
-      <description><![CDATA[The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Ethiopia backs plans for Prime Minister Abiy to become president</title>
-      <link>https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">5256a530d38ea0bc124c8ef7e00941c8c665a626</guid>
-      <pubDate>Thu, 03 Dec 2026 18:50:25 GMT</pubDate>
-      <description><![CDATA[Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>David Jason says online allegations of being sexual predator are 'nasty and false'</title>
-      <link>https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">313b6636285d2638b7d100435571764087b43d5e</guid>
-      <pubDate>Thu, 03 Dec 2026 18:44:02 GMT</pubDate>
-      <description><![CDATA[The Only Fools and Horses star says he wants to "put the record straight" about online rumours, which are "all lies".]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>NFL's first snow game of the season could unfold Sunday as Miami Dolphins take on Denver Broncos</title>
@@ -492,38 +524,6 @@
       <guid isPermaLink="false">d780b00dbb96d9b9bd06dd1c9f9b2ed9e9a7d9ee</guid>
       <pubDate>Thu, 03 Dec 2026 12:57:48 GMT</pubDate>
       <description><![CDATA[On Tuesday, December 1, an emergency rescue team with Ventura County Animal Services (VCAS) was deployed to provide emergency aid to thousands of animals housed at the organization's South Lewis Road property, where a levee breached.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>From public land to your living room, a $1 permit could unlock your Christmas tree adventure</title>
-      <link>https://www.foxweather.com/weather-news/looking-christmas-adventure-pay-one-dollar-bring-tree-from-public-lands-living-room</link>
-      <guid isPermaLink="false">c99824fede0a0ec4a4f48f659de724c156cbc999</guid>
-      <pubDate>Wed, 02 Dec 2026 22:24:36 GMT</pubDate>
-      <description><![CDATA[The Bureau of Land Management is offering $1 Christmas tree permits in at least 10 states. Here’s where to get one and how to find other affordable cutting areas.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>How much snow will Beaver Creek Resort in Colorado receive by Christmas Eve?</title>
-      <link>https://www.foxweather.com/weather-news/how-much-snow-beaver-creek-resort-colorado-receive-christmas-eve-kalshi</link>
-      <guid isPermaLink="false">e7924d385cb0d8d1ab1bf2c9c7c42b8729102d55</guid>
-      <pubDate>Wed, 02 Dec 2026 19:49:41 GMT</pubDate>
-      <description><![CDATA[Meteorological winter is here, and many outdoor enthusiasts are flocking to ski resorts to hit the slopes for this season's snow.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>How will Super El Niño impact the chances of a widespread White Christmas this year?</title>
-      <link>https://www.foxweather.com/weather-news/super-el-nino-impact-chances-widespread-white-christmas-2026</link>
-      <guid isPermaLink="false">2621f0f11e7b2b31b20b43d2c9e1eb98b9fefe3f</guid>
-      <pubDate>Wed, 02 Dec 2026 19:26:11 GMT</pubDate>
-      <description><![CDATA[As December and meteorological winter get underway, Super El Niño has taken the reins as the main weather driver. So, how will the climate pattern impact the chances of a widespread White Christmas this year? We take an early look.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Super El Niño's grip has some of America's snowiest cities waiting for first measurable snow of season</title>
-      <link>https://www.foxweather.com/weather-news/el-nino-winter-snowiest-cities-first-measureable-snow-december-2026</link>
-      <guid isPermaLink="false">e1f6cbdb3860800787a6455d979a6e6d3e5102bd</guid>
-      <pubDate>Wed, 02 Dec 2026 17:52:00 GMT</pubDate>
-      <description><![CDATA[Denver is still waiting for its first measurable snowfall of the season. A Pacific storm could bring a light wintry mix Thursday, with a better chance for accumulating snow Saturday into Sunday.]]></description>
       <category>weather</category>
     </item>
   </channel>
