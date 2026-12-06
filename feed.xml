@@ -5,53 +5,45 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:40:38 GMT</lastBuildDate>
-    <item>
-      <title>Two in custody after Minnesota police chief shot, killed confronting suspects allegedly breaking into his car</title>
-      <link>https://www.foxnews.com/us/two-custody-minnesota-police-chief-shot-killed-confronting-suspects-allegedly-breaking-into-car</link>
-      <guid isPermaLink="false">ed1a41d113c20c1b8f209446b9589a58511b328f</guid>
-      <pubDate>Sat, 05 Dec 2026 23:40:38 GMT</pubDate>
-      <description><![CDATA[Elko New Market Chief Craig Bell was shot and killed confronting a suspect in an attempted Minneapolis motor vehicle theft, with two suspects in custody.]]></description>
-      <category>breaking</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: This Afternoon - Partly Sunny</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 06 Dec 2026 01:25:47 GMT</pubDate>
-      <description><![CDATA[22°F. Wind NE 5 mph. Partly sunny, with a high near 22. Northeast wind around 5 mph.]]></description>
-      <category>weather</category>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 09:47:55 GMT</lastBuildDate>
     <item>
       <title>Anchorage Weather: Tonight - Patchy Freezing Fog</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 06 Dec 2026 01:25:47 GMT</pubDate>
-      <description><![CDATA[15°F. Wind E 0 to 5 mph. Patchy freezing fog after 9pm. Mostly cloudy, with a low around 15. East wind 0 to 5 mph.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:47:55 GMT</pubDate>
+      <description><![CDATA[15°F. Wind E 0 to 5 mph. Patchy freezing fog. Mostly cloudy, with a low around 15. East wind 0 to 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Sunday - Mostly Cloudy</title>
+      <title>Anchorage Weather: Sunday - Patchy Freezing Fog then Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 06 Dec 2026 01:25:47 GMT</pubDate>
-      <description><![CDATA[21°F. Wind NE 5 mph. Mostly cloudy, with a high near 21. Northeast wind around 5 mph.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:47:55 GMT</pubDate>
+      <description><![CDATA[21°F. Wind NE 5 mph. Patchy freezing fog before noon. Mostly cloudy, with a high near 21. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Sunday Night - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 06 Dec 2026 01:25:47 GMT</pubDate>
-      <description><![CDATA[21°F. Wind N 10 to 15 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 21. North wind 10 to 15 mph, with gusts as high as 25 mph.]]></description>
+      <pubDate>Sun, 06 Dec 2026 09:47:55 GMT</pubDate>
+      <description><![CDATA[21°F. Wind N 10 to 15 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 21. North wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Monday - Chance Light Snow then Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 06 Dec 2026 01:25:47 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 09:47:55 GMT</pubDate>
       <description><![CDATA[29°F. Wind N 5 to 15 mph. A chance of snow before 9am. Mostly cloudy, with a high near 29. North wind 5 to 15 mph. Chance of precipitation is 30%.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Monday Night - Cloudy then Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Sun, 06 Dec 2026 09:47:55 GMT</pubDate>
+      <description><![CDATA[23°F. Wind NE 0 to 5 mph. A slight chance of snow and a slight chance of freezing rain after 3am. Cloudy, with a low around 23. Northeast wind 0 to 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -287,100 +279,156 @@
       <category>world</category>
     </item>
     <item>
-      <title>Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship</title>
-      <link>https://www.foxnews.com/outkick-sports/texas-arch-manning-unable-overcome-early-deficit-georgia-wins-sec-championship</link>
-      <guid isPermaLink="false">561bec1ee2a7ef4ef49a8165af84551c7792b682</guid>
-      <pubDate>Sun, 06 Dec 2026 01:04:11 GMT</pubDate>
-      <description><![CDATA[The Georgia Bulldogs raced out to an early lead and never looked back, beating Texas in the SEC championship game behind a strong team effort.]]></description>
+      <title>Fire breaks out in Chinese traffic tunnel, killing 26</title>
+      <link>https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26</link>
+      <guid isPermaLink="false">ad0bea5dd336199d50158f21f91ae7f4871877c1</guid>
+      <pubDate>Sun, 06 Dec 2026 09:20:25 GMT</pubDate>
+      <description><![CDATA[Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus]]></description>
+      <category>southeast</category>
+    </item>
+    <item>
+      <title>Crowds gather on Bondi Beach to mark anniversary of mass shooting</title>
+      <link>https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">d0378468bced89cacb38ee645943c9d7b83a6d75</guid>
+      <pubDate>Sun, 06 Dec 2026 09:12:23 GMT</pubDate>
+      <description><![CDATA[Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death</title>
-      <link>https://www.foxnews.com/us/thousands-march-brooklyn-bridge-chant-where-mamdani-after-chefs-brutal-death</link>
-      <guid isPermaLink="false">2aaae2d17da55108aeb0d5ff5c0ecf5bec9e3def</guid>
-      <pubDate>Sun, 06 Dec 2026 00:34:51 GMT</pubDate>
-      <description><![CDATA[Roughly 10,000 protesters marched over the Brooklyn Bridge chanting "Where is Mamdani?" after chef Jie Cai "Jacky" Liang died following a subway beating.]]></description>
+      <title>Hamas military chief killed in overnight Gaza strike, says IDF</title>
+      <link>https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">859a57d09925a04e545bc59e8dd36865cc4f702e</guid>
+      <pubDate>Sun, 06 Dec 2026 09:08:08 GMT</pubDate>
+      <description><![CDATA[The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed "to remove the threat he posed".]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for Israel Adesanya vs Roman Kopylov</title>
-      <link>https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-claim-1500-first-bet-cover-israel-adesanya-vs-roman-kopylov</link>
-      <guid isPermaLink="false">565b63c22e1b82825801d4bb2aa2f40a5ad61d5b</guid>
-      <pubDate>Sun, 06 Dec 2026 00:32:35 GMT</pubDate>
-      <description><![CDATA[BetMGM bonus code FOXNEWS gives new users up to $1,500 in First Bet Cover for Israel Adesanya vs Roman Kopylov at UFC Fight Night in Riyadh.]]></description>
+      <title>Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’</title>
+      <link>https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud</link>
+      <guid isPermaLink="false">d033e159ac2cd7c3ab515e0870a9b15187609267</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:01 GMT</pubDate>
+      <description><![CDATA[Outgoing Rep. Lauren Boebert says she has no intent to run for political office again, but vows to stay loud and keep fighting for the American people.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Trump renames 2 California landmarks in honor of John Wayne after airport name change</title>
-      <link>https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change</link>
-      <guid isPermaLink="false">3cf9cfdf53560468a0429ac1890832f077c4ee88</guid>
-      <pubDate>Sun, 06 Dec 2026 00:28:49 GMT</pubDate>
-      <description><![CDATA[President Trump called the decision to remove the movie's star name from the Orange County airport "terrible."]]></description>
+      <title>Canada's Barrick suspends Pakistan mining operations after militants kill 8</title>
+      <link>https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8</link>
+      <guid isPermaLink="false">5372474c446cde5ff177457a27a311313258d1d0</guid>
+      <pubDate>Sun, 06 Dec 2026 08:53:14 GMT</pubDate>
+      <description><![CDATA[Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>BetMGM Bonus Code FOXNEWS: Cover Your First Texas vs Georgia Bet up to $1500 on Conference Championship Saturd</title>
-      <link>https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-texas-vs-georgia-bet-up-1500-conference-championship-saturd</link>
-      <guid isPermaLink="false">d3354d7bb50ccc124d91999fdd838132bd190d1c</guid>
-      <pubDate>Sun, 06 Dec 2026 00:24:25 GMT</pubDate>
-      <description><![CDATA[BetMGM bonus code FOXNEWS covers new users' first Texas vs Georgia bet up to $1,500 in the SEC Championship Game on conference championship Saturday.]]></description>
+      <title>Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch</title>
+      <link>https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">3614971406c4962fa6a9d2a450cf23c58d051b6b</guid>
+      <pubDate>Sun, 06 Dec 2026 07:57:37 GMT</pubDate>
+      <description><![CDATA[The Conservative leader is calling for ministers to "go back to the drawing board" about how to fund the corporation.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Betr Promo Code FOXNEWS Unlocks a $200 Bonus for Texas vs Georgia Plus 4x Free Picks to Use on Any Championshi</title>
-      <link>https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-200-bonus-texas-vs-georgia-plus-4x-free-picks-use-any-championshibetr-promo-code-foxnews-unlocks-a-200-bonus-for-texas-vs-georgia-plus-4x-free-picks-to-use-on-any-cham</link>
-      <guid isPermaLink="false">9ff6ce50ecf1952e0bd831e6457da83dafec0e8f</guid>
-      <pubDate>Sun, 06 Dec 2026 00:17:39 GMT</pubDate>
-      <description><![CDATA[Betr promo code FOXNEWS unlocks a $200 bonus for Texas vs Georgia plus four free picks to use on any conference championship game Saturday.]]></description>
+      <title>Two British men freed after 18 years in Dubai prison</title>
+      <link>https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">fb05e39f1085761ff6772541b417d90e22bccb73</guid>
+      <pubDate>Sun, 06 Dec 2026 07:34:17 GMT</pubDate>
+      <description><![CDATA[Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Fanatics Sportsbook Promo Code FOXNEWS: Claim up to $1000 in FanCash When Betting on Texas vs Georgia</title>
-      <link>https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-up-1000-fancash-when-betting-texas-vs-georgia</link>
-      <guid isPermaLink="false">2264a29b1d54e995d1c3d3a5372b03943562989d</guid>
-      <pubDate>Sun, 06 Dec 2026 00:04:49 GMT</pubDate>
-      <description><![CDATA[Fanatics Sportsbook promo code FOXNEWS lets new users claim up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, on Texas vs Georgia.]]></description>
+      <title>CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana</title>
+      <link>https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana</link>
+      <guid isPermaLink="false">55150d390c6dcb9c9eb6b74a7e21f93fac8e6380</guid>
+      <pubDate>Sun, 06 Dec 2026 07:01:57 GMT</pubDate>
+      <description><![CDATA[CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolás Maduro's fate, claiming Trump won't tolerate adversaries there.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Why 'housefishing' is making it harder for renters in New York to find a home</title>
+      <link>https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">205aee97bb09cee2c0d2b26c9119a80f271f0f3d</guid>
+      <pubDate>Sun, 06 Dec 2026 06:08:17 GMT</pubDate>
+      <description><![CDATA[BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>The College Football Playoff committee's viewing room is a travesty so here are ways to right this wrong</title>
-      <link>https://www.foxnews.com/outkick-sports/college-football-playoff-committee-viewing-room-travesty-ways-right-wrong</link>
-      <guid isPermaLink="false">51fa8da324eaeabfe4a4e3375d2bfd69d7e38c8e</guid>
-      <pubDate>Sat, 05 Dec 2026 23:47:11 GMT</pubDate>
-      <description><![CDATA[A viral clip shows the College Football Playoff Committee in a DoubleTree conference room on mismatched TVs, and the internet can't look away.]]></description>
+      <title>Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff</title>
+      <link>https://www.foxnews.com/outkick-sports/indiana-tops-ucla-win-second-straight-big-ten-title-punches-ticket-college-football-playoff</link>
+      <guid isPermaLink="false">15e47005fca7fb8194bc3b5aa89130c6f8151cf5</guid>
+      <pubDate>Sun, 06 Dec 2026 04:57:40 GMT</pubDate>
+      <description><![CDATA[Indiana Hoosiers football won a second straight Big Ten title, beating UCLA 31-21 at Lucas Oil Stadium to lock in a College Football Playoff berth.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>FanDuel Promo Code: Bet $5, Get $200 on Wake Forest vs Miami, Texas vs Georgia, or Indiana vs UCLA</title>
-      <link>https://www.foxnews.com/outkick-betting/fanduel-promo-code-bet-5-get-200-wake-forest-vs-miami-texas-vs-georgia-indiana-vs-ucla</link>
-      <guid isPermaLink="false">cc1a69869e7ac1bed17637e85907c301a87201dc</guid>
-      <pubDate>Sat, 05 Dec 2026 23:45:02 GMT</pubDate>
-      <description><![CDATA[No FanDuel promo code needed. Bet $5 once on Wake Forest vs Miami, Texas vs Georgia or Indiana vs UCLA and get $20 in bonus bets daily for 10 days.]]></description>
+      <title>Kansas coach Bill Self undergoes heart procedure, will miss the team's next game</title>
+      <link>https://www.foxnews.com/outkick-sports/kansas-coach-bill-self-undergoes-heart-procedure-miss-teams-next-game</link>
+      <guid isPermaLink="false">5bf3776d1f11b37dce690a1bb5a7d7909ba03574</guid>
+      <pubDate>Sun, 06 Dec 2026 03:34:15 GMT</pubDate>
+      <description><![CDATA[Bill Self underwent a heart procedure after feeling unwell following Kansas basketball practice, with Jacque Vaughn stepping in to coach against Missouri.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Three foreigners among eight killed in militant attack on Pakistan mine</title>
+      <link>https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">2e85b3299bc6649facced313f33b78d39bff1181</guid>
+      <pubDate>Sun, 06 Dec 2026 03:21:21 GMT</pubDate>
+      <description><![CDATA[Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Watch: What we know about attack on Pakistan mine</title>
-      <link>https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9d97d5f04c7a5a63e150fbc85071b76ef2ff556c</guid>
-      <pubDate>Sat, 05 Dec 2026 22:59:01 GMT</pubDate>
-      <description><![CDATA[Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.]]></description>
+      <title>Surfer dies in shark attack in eastern Australia</title>
+      <link>https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">89b3e05c7c74debb1780570079f50691b8b6a766</guid>
+      <pubDate>Sun, 06 Dec 2026 03:04:45 GMT</pubDate>
+      <description><![CDATA[Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Young Nigerians going off campus and getting online as social media industry booms</title>
-      <link>https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms</link>
-      <guid isPermaLink="false">59cd9f50463333262768db76cc3f66db37f8f728</guid>
-      <pubDate>Sat, 05 Dec 2026 22:48:43 GMT</pubDate>
-      <description><![CDATA[As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.]]></description>
+      <title>Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired</title>
+      <link>https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired</link>
+      <guid isPermaLink="false">0302f6b43e84220fb6e15f68ebd9816f9f3bbd3e</guid>
+      <pubDate>Sun, 06 Dec 2026 02:43:35 GMT</pubDate>
+      <description><![CDATA[Stephen Baldwin says Sean Penn got him fired from "Casualties of War" and mocked his sobriety, telling him he was only sober because he was weak.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>What you need to know about new White House press secretary Mike Waltz</title>
-      <link>https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz</link>
-      <guid isPermaLink="false">00123aaa7e41ffce7754dc2308f468d4a50928b5</guid>
-      <pubDate>Sat, 05 Dec 2026 22:01:00 GMT</pubDate>
-      <description><![CDATA[President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the "Signalgate" scandal.]]></description>
+      <title>‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly</title>
+      <link>https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly</link>
+      <guid isPermaLink="false">a76ee1d6d9fae0d2f9eaf33d904579299cd7ce88</guid>
+      <pubDate>Sun, 06 Dec 2026 02:36:11 GMT</pubDate>
+      <description><![CDATA[Daniel Dae Kim calls out Mayor Zohran Mamdani over the death of Brooklyn chef Jacky Liang, asking if the mayor will be "the change" he promised.]]></description>
       <category>world</category>
+    </item>
+    <item>
+      <title>Trump’s transportation chief Sean Duffy orders FAA to protect John Wayne Airport name in California</title>
+      <link>https://www.foxnews.com/politics/trumps-transportation-chief-sean-duffy-orders-faa-protect-john-wayne-airport-name-california</link>
+      <guid isPermaLink="false">6580308cf4d3f67da96dc318567c9a3557bcb226</guid>
+      <pubDate>Sun, 06 Dec 2026 01:52:45 GMT</pubDate>
+      <description><![CDATA[Sean Duffy says the FAA will keep John Wayne Airport's name on federal charts and add new waypoints JOHNW, WAYNN and TDUKE over Orange County.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Texas is now rightfully fearing a CFP drop that could mean a lost bye after Georgia wins SEC</title>
+      <link>https://www.foxnews.com/outkick-sports/georgia-owned-atlanta-one-last-time-leaving-arch-manning-texas-sweat-cfp-rankings-drop-top-4</link>
+      <guid isPermaLink="false">678ea11381246df58dd96b81916a394b5b444ac0</guid>
+      <pubDate>Sun, 06 Dec 2026 01:52:07 GMT</pubDate>
+      <description><![CDATA[Georgia dominated the final SEC Championship game, hounding Arch Manning all day in Atlanta as the CFP committee faces a tough call on the Longhorns.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests</title>
+      <link>https://www.foxnews.com/politics/national-guard-brings-christmas-cheer-dc-children-trumps-capital-safety-crackdown-tops-20000-arrests</link>
+      <guid isPermaLink="false">ec0cdd648f6caf349329cc88954280d8fe29e03f</guid>
+      <pubDate>Sun, 06 Dec 2026 01:28:16 GMT</pubDate>
+      <description><![CDATA[National Guard troops marched five miles through Washington, D.C., carrying Christmas presents for young patients at Children's National Hospital.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Jensen Huang's Senate grilling may be just a preview for what big tech has coming</title>
+      <link>https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">8323ebb25c1a018c91c2b7d238c03689f950f344</guid>
+      <pubDate>Sun, 06 Dec 2026 01:04:36 GMT</pubDate>
+      <description><![CDATA[Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking]]></description>
+      <category>politics</category>
     </item>
     <item>
       <title>Here are 10 cities in America that almost always see snow on Christmas</title>
@@ -389,54 +437,6 @@
       <pubDate>Sat, 05 Dec 2026 21:51:45 GMT</pubDate>
       <description><![CDATA[While the chances of a white Christmas are slim-to-none for many places in the U.S. this Christmas, there are several cities that more often than not see snowflakes on the holiday.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic say their discovery prompted US encryption warning</title>
-      <link>https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">047acc1d506aa0af68f530351eb000a71bdc08bd</guid>
-      <pubDate>Sat, 05 Dec 2026 20:56:26 GMT</pubDate>
-      <description><![CDATA[The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Luigi Mangione's lawyers ask for 25-year maximum prison sentence</title>
-      <link>https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">5a3726782f9e4d5929b44ddf8a7fa3efea8a65a2</guid>
-      <pubDate>Sat, 05 Dec 2026 20:46:13 GMT</pubDate>
-      <description><![CDATA[Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Greece tax site temporarily taken offline over cyber-attack</title>
-      <link>https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">4586a994d7084de594a3819a9f461b7a93284771</guid>
-      <pubDate>Sat, 05 Dec 2026 20:16:36 GMT</pubDate>
-      <description><![CDATA[Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>US military executes Fort Hood attacker by firing squad</title>
-      <link>https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">6b1a785933cd160bd3184bae1f2bd58adb8bbc5c</guid>
-      <pubDate>Sat, 05 Dec 2026 19:42:19 GMT</pubDate>
-      <description><![CDATA[The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>RFK Jr announces plans to update school lunch standards, says new rules will 'revolutionize' how kids eat</title>
-      <link>https://www.foxnews.com/media/rfk-jr-announces-plans-update-school-lunch-standards-says-new-rules-revolutionize-how-kids-eat</link>
-      <guid isPermaLink="false">bba995af627cc7c7673a9462e8abddb6cbaa8852</guid>
-      <pubDate>Sat, 05 Dec 2026 19:36:18 GMT</pubDate>
-      <description><![CDATA[Health and Human Services Secretary Robert F. Kennedy Jr. outlines a proposed overhaul to cut ultra-processed school foods by 2029 and rules out another presidential run.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing</title>
-      <link>https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter</link>
-      <guid isPermaLink="false">c84b0c1a6953208657c21684ab5d0a5390c40d61</guid>
-      <pubDate>Sat, 05 Dec 2026 19:27:13 GMT</pubDate>
-      <description><![CDATA[In a court filing Saturday, Mangione said any admiration toward him is "unwarranted and misplaced." His lawyers are requesting a sentence of less than 25 years.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Responders recover body of missing California man from debris flow after 3-day search following historic rain</title>
