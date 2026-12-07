@@ -5,15 +5,7 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:33:21 GMT</lastBuildDate>
-    <item>
-      <title>CDC issues urgent warning over 4 superbugs killing thousands of Americans each year</title>
-      <link>https://www.foxnews.com/health/cdc-issues-urgent-warning-over-4-superbugs-killing-thousands-americans-each-year</link>
-      <guid isPermaLink="false">0649e4c45673694232f12fd52c61905259cf010d</guid>
-      <pubDate>Mon, 07 Dec 2026 00:33:21 GMT</pubDate>
-      <description><![CDATA[The Centers for Disease Control and Prevention flags Candida auris, CRE and drug-resistant gonorrhea among urgent superbug threats in a new report.]]></description>
-      <category>breaking</category>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 21:49:22 GMT</lastBuildDate>
     <item>
       <title>Potential El Niño-fueled coastal storm could bring another round of heavy rain and strong winds to East Coast</title>
       <link>https://www.foxweather.com/weather-news/potential-el-nino-fueled-coastal-storm-rain-strong-winds-east-coast</link>
@@ -23,18 +15,10 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Anchorage Weather: This Afternoon - Partly Sunny</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 07 Dec 2026 00:53:12 GMT</pubDate>
-      <description><![CDATA[20°F. Wind N 5 mph. Partly sunny, with a high near 20. North wind around 5 mph.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
       <title>Anchorage Weather: Tonight - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 07 Dec 2026 00:53:12 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:21:49 GMT</pubDate>
       <description><![CDATA[20°F. Wind N 10 to 15 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 20. North wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
@@ -42,7 +26,7 @@
       <title>Anchorage Weather: Monday - Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 07 Dec 2026 00:53:12 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:21:49 GMT</pubDate>
       <description><![CDATA[28°F. Wind N 5 to 15 mph. Partly sunny, with a high near 28. North wind 5 to 15 mph.]]></description>
       <category>weather</category>
     </item>
@@ -50,16 +34,24 @@
       <title>Anchorage Weather: Monday Night - Mostly Cloudy then Slight Chance Snow Showers</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 07 Dec 2026 00:53:12 GMT</pubDate>
-      <description><![CDATA[23°F. Wind N 5 mph. A slight chance of snow showers and a slight chance of sleet and a slight chance of freezing rain after 3am. Mostly cloudy, with a low around 23. North wind around 5 mph.]]></description>
+      <pubDate>Mon, 07 Dec 2026 09:21:49 GMT</pubDate>
+      <description><![CDATA[23°F. Wind N 5 mph. A slight chance of snow showers and a slight chance of sleet and a slight chance of freezing rain after 3am. Mostly cloudy, with a low around 23. North wind around 5 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Tuesday - Chance Snow Showers</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 07 Dec 2026 00:53:12 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 09:21:49 GMT</pubDate>
       <description><![CDATA[28°F. Wind NE 5 mph. A chance of snow showers and a chance of sleet and a chance of freezing rain between 9am and 3pm, then a chance of snow. Mostly cloudy, with a high near 28. Northeast wind around 5 mph. Chance of precipitation is 50%. Little or no ice accumulation expected.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Tuesday Night - Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Mon, 07 Dec 2026 09:21:49 GMT</pubDate>
+      <description><![CDATA[20°F. Wind NE 5 mph. A chance of snow before 3am, then a chance of snow showers. Mostly cloudy, with a low around 20. Northeast wind around 5 mph. Chance of precipitation is 50%.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -76,14 +68,6 @@
       <guid isPermaLink="false">b4842e040a859ce78fbf1fcdd2cb4ebfd43bd44e</guid>
       <pubDate>Sun, 06 Dec 2026 20:30:00 GMT</pubDate>
       <description><![CDATA[Kodiak’s Emerald Isle Ranch Seasoning could help open new markets for growers]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Gambian president wins third term in tight election</title>
-      <link>https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">c6a72370ccc6484ba2a223461178b775c9a4327b</guid>
-      <pubDate>Sun, 06 Dec 2026 18:53:33 GMT</pubDate>
-      <description><![CDATA[Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.]]></description>
       <category>local</category>
     </item>
     <item>
@@ -295,92 +279,156 @@
       <category>world</category>
     </item>
     <item>
-      <title>Biden inaugural poet Amanda Gorman links Brooklyn chef's tragic murder to White supremacy</title>
-      <link>https://www.foxnews.com/media/biden-inaugural-poet-amanda-gorman-links-brooklyn-chef-tragic-murder-white-supremacy</link>
-      <guid isPermaLink="false">d91a44ad89c991efb35026109e9d805d5f629102</guid>
-      <pubDate>Mon, 07 Dec 2026 00:33:11 GMT</pubDate>
-      <description><![CDATA[Poet Amanda Gorman linked Jie Cai "Jacky" Liang's subway death from Black youths to "the system of White supremacy" in a controversial social media video.]]></description>
+      <title>Hospitals given two years to eradicate 'distressing' corridor care</title>
+      <link>https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">238fb7a9306c70d6a8487ece9a2aa925ca1cecb9</guid>
+      <pubDate>Mon, 07 Dec 2026 09:20:26 GMT</pubDate>
+      <description><![CDATA[Health secretary brings forward deadline to end practice of treating patients in make-shift areas.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Daniel Penny accuses AOC of 'hiding like a rat' after chef's fatal NYC subway beating</title>
-      <link>https://www.foxnews.com/us/daniel-penny-accuses-aoc-hiding-like-rat-after-chefs-fatal-nyc-subway-beating</link>
-      <guid isPermaLink="false">41e9c52778cf892fe7e22802ffc61214183b1608</guid>
-      <pubDate>Mon, 07 Dec 2026 00:15:52 GMT</pubDate>
-      <description><![CDATA[Marine veteran Daniel Penny calls out Alexandria Ocasio-Cortez over her Jordan Neely "murderer" post, asking if she spoke out on chef Jacky Liang's death.]]></description>
+      <title>South Africa's ports face fresh disruption after cyber threat</title>
+      <link>https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">a5e1d9d72202358c880cdcb8d03c0fbbf21817ae</guid>
+      <pubDate>Mon, 07 Dec 2026 08:37:10 GMT</pubDate>
+      <description><![CDATA[The threat has been contained but it will likely add more pressure to a struggling port network.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Stunning details of Brock Purdy's weekend childbirth adventures reveal the real hero was his wife Jenna</title>
-      <link>https://www.foxnews.com/outkick-sports/stunning-details-brock-purdys-weekend-childbirth-adventures-reveal-real-hero-was-his-wife-jenna</link>
-      <guid isPermaLink="false">5aff2490322fcc777866c998675f1d9eb6672def</guid>
-      <pubDate>Mon, 07 Dec 2026 00:02:51 GMT</pubDate>
-      <description><![CDATA[Jenna Purdy gave birth Friday so San Francisco 49ers quarterback Brock Purdy could leave on Saturday and beat the New York Giants on Sunday.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>The Execution: A firsthand account of Nidal Hasan's firing squad death</title>
-      <link>https://www.foxnews.com/us/execution-firsthand-account-nidal-hasans-firing-squad-death</link>
-      <guid isPermaLink="false">5184051ba0f36d097b8636922104b9b4652756e1</guid>
-      <pubDate>Sun, 06 Dec 2026 23:59:51 GMT</pubDate>
-      <description><![CDATA[Fox News' Lucas Tomlinson shares his account as a media witness of Fort Hood shooter Nidal Hasan's execution on Saturday by military firing squad.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors</title>
-      <link>https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors</link>
-      <guid isPermaLink="false">61a0c2021cc5bf2ab3a75b58ca14b6e202a7946a</guid>
-      <pubDate>Sun, 06 Dec 2026 23:37:25 GMT</pubDate>
-      <description><![CDATA[Jontay Porter told "60 Minutes" he bet roughly $500 million, fueling debts to mob creditors and a wire fraud conviction tied to fixed Raptors player props.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Jesse Eisenberg slams Hollywood actor as a 'complete blowhard'</title>
-      <link>https://www.foxnews.com/entertainment/jesse-eisenberg-slams-hollywood-actor-complete-blowhard</link>
-      <guid isPermaLink="false">b612b456525c025845a123a8f928e455faa80159</guid>
-      <pubDate>Sun, 06 Dec 2026 23:31:34 GMT</pubDate>
-      <description><![CDATA[Jesse Eisenberg tells The New York Times he did a movie with a "complete blowhard" co-star, recalling a back injury and a telling chiropractor remark.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Joe Sweeny calls out media coverage of Chinese immigrant Brooklyn chef assaulted by teens</title>
-      <link>https://www.foxnews.com/media/joe-sweeney-calls-out-media-coverage-chinese-immigrant-brooklyn-chef-assaulted-teens</link>
-      <guid isPermaLink="false">c3c00ac5d751e3622ea4209d991413a8a8b8c624</guid>
-      <pubDate>Sun, 06 Dec 2026 23:26:04 GMT</pubDate>
-      <description><![CDATA[Joe Sweeny accuses CNN and other media of gaslighting over its coverage of chef Jacky Liang's subway death, asking where the "Stop Asian hate" outrage went.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Browns gave Joe Burrow a bigger problem than the rain as his case for NFL MVP took another hit</title>
-      <link>https://www.foxnews.com/outkick-sports/browns-gave-joe-burrow-bigger-problem-than-rain-his-case-nfl-mvp-took-another-hit</link>
-      <guid isPermaLink="false">525fba5a458e145305afc9492bc696779746162b</guid>
-      <pubDate>Sun, 06 Dec 2026 23:18:22 GMT</pubDate>
-      <description><![CDATA[Joe Burrow and the Cincinnati Bengals fell 27-10 to the Cleveland Browns as the QB took five sacks and a career-most 18 hits, clouding his NFL MVP case.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Watch: What hurdles remain before a new Israeli government forms?</title>
-      <link>https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e5cfc1cd24fcff5da2ada1f6442ab9e90938b308</guid>
-      <pubDate>Sun, 06 Dec 2026 22:51:59 GMT</pubDate>
-      <description><![CDATA[Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Eisenkot says he's ready to form Israeli government</title>
+      <title>Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</title>
       <link>https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">14a8d807763dc51da655e26bfe1fdafb0f9c859f</guid>
-      <pubDate>Sun, 06 Dec 2026 22:43:46 GMT</pubDate>
-      <description><![CDATA[His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.]]></description>
+      <pubDate>Mon, 07 Dec 2026 08:36:25 GMT</pubDate>
+      <description><![CDATA[The former military chief said he had no choice but to form an "emergency government" before continuing negotiations to broaden his coalition.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Kevin Godley: 10cc star and music video pioneer dies aged 81</title>
-      <link>https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">17679e7238e217e2426de8b85c09eac539a5e4fa</guid>
-      <pubDate>Sun, 06 Dec 2026 21:45:56 GMT</pubDate>
-      <description><![CDATA[He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.]]></description>
+      <title>Sports Personality of the Year shortlist announced</title>
+      <link>https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">3e17c56626b614d2ea524256065b647fed3c8fe0</guid>
+      <pubDate>Mon, 07 Dec 2026 08:32:46 GMT</pubDate>
+      <description><![CDATA[Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December.]]></description>
       <category>world</category>
+    </item>
+    <item>
+      <title>The Jensen Huang fiasco: How the so-called genius shredded his credibility</title>
+      <link>https://www.foxnews.com/opinion/jensen-huang-fiasco-how-so-called-genius-shredded-his-credibility</link>
+      <guid isPermaLink="false">53636fabc0c3b6ade31bfc544a6a1befa7a729a1</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:03 GMT</pubDate>
+      <description><![CDATA[Nvidia CEO Jensen Huang faced bipartisan disbelief at the Senate hearing as senators mocked his claims about the Alice Huang affair and chip smuggling.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Marine veteran Texas deputy shot and killed while responding to RV park disturbance call</title>
+      <link>https://www.foxnews.com/us/marine-veteran-texas-deputy-shot-killed-responding-rv-park-disturbance-call</link>
+      <guid isPermaLink="false">d50f2b2d986153bf5e00acda08841c68b8b4312e</guid>
+      <pubDate>Mon, 07 Dec 2026 07:51:35 GMT</pubDate>
+      <description><![CDATA[Midland County Deputy Adolfo Mijares, a Marine Corps veteran, was killed early Sunday responding to a domestic disturbance at an RV park in West Texas.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Zelensky warns UK that Russia 'hates you'</title>
+      <link>https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">95aeb400ef183382dcc38cf8a8f2481ea082f917</guid>
+      <pubDate>Mon, 07 Dec 2026 07:41:57 GMT</pubDate>
+      <description><![CDATA[During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Search for missing MH370 plane resumes as families cling to hope for answers</title>
+      <link>https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">4cfc410eeb9f15205a1f91d17508206c28743fba</guid>
+      <pubDate>Mon, 07 Dec 2026 07:39:15 GMT</pubDate>
+      <description><![CDATA[The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died</title>
+      <link>https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit</link>
+      <guid isPermaLink="false">0087e3415702bae3074607d44ff1cd3d56b597ca</guid>
+      <pubDate>Mon, 07 Dec 2026 07:28:30 GMT</pubDate>
+      <description><![CDATA[Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Pakistan accuses India's spy agency of masterminding copper mine attack</title>
+      <link>https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">4e856943017fa8c9a806a3420d8b07044df6db15</guid>
+      <pubDate>Mon, 07 Dec 2026 07:27:16 GMT</pubDate>
+      <description><![CDATA[India has rejected claims of its involvement in the attack, which saw eight killed, as "baseless".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Stonehenge to hold weddings from 2027</title>
+      <link>https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">7aabdbf7069e3e129de5581f3320ccca1db6a976</guid>
+      <pubDate>Mon, 07 Dec 2026 06:22:08 GMT</pubDate>
+      <description><![CDATA[English Heritage will open bookings for weddings at Stonehenge from January.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Pair of Texas deputies wounded in hostage standoff released from hospital</title>
+      <link>https://www.foxnews.com/us/pair-texas-deputies-wounded-hostage-standoff-released-hospital</link>
+      <guid isPermaLink="false">784371d8cf9ea44743fb764596a71004577eed8a</guid>
+      <pubDate>Mon, 07 Dec 2026 05:54:31 GMT</pubDate>
+      <description><![CDATA[Two Montgomery County deputies wounded in a Texas hostage standoff are home from the hospital, but a sergeant remains in critical condition, officials say.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Steelers grind out ugly win over Texans to take solo lead in AFC North</title>
+      <link>https://www.foxnews.com/outkick-sports/steelers-grind-ugly-win-texans-solo-lead-afc-north</link>
+      <guid isPermaLink="false">367fe3ca959552d2bf6d75db35a896610a1d0975</guid>
+      <pubDate>Mon, 07 Dec 2026 04:26:12 GMT</pubDate>
+      <description><![CDATA[Mason Rudolph led the Pittsburgh Steelers past the Houston Texans on "Sunday Night Football," a rainy 13-10 win that seized first place in the AFC North.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>New 23-hour-a-day Wall Street trading kicks off in Asia</title>
+      <link>https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">5b7ca63d523e374008e2ae2edce431aad05a3555</guid>
+      <pubDate>Mon, 07 Dec 2026 04:25:00 GMT</pubDate>
+      <description><![CDATA[Investors in key Asian financial hubs can now more easily trade US shares during their own working day.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Chip and Joanna Gaines ban their 5 kids from social media, warn it will ‘destroy the fabric of our universe’</title>
+      <link>https://www.foxnews.com/entertainment/chip-joanna-gaines-ban-5-kids-social-media-warn-destroy-fabric-universe</link>
+      <guid isPermaLink="false">6aa6725f4410381597bb17b733c6971317ceb3c0</guid>
+      <pubDate>Mon, 07 Dec 2026 04:01:23 GMT</pubDate>
+      <description><![CDATA[Chip and Joanna Gaines say social media could "destroy the fabric of our universe" as they defend keeping their five kids off apps until 18.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Trump reveals stunning vision for Lincoln Memorial waterfront promenade</title>
+      <link>https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade</link>
+      <guid isPermaLink="false">be7ec3f2edb5958d8e22994cf2c232b95f9e4b8c</guid>
+      <pubDate>Mon, 07 Dec 2026 03:51:23 GMT</pubDate>
+      <description><![CDATA[President Donald Trump is moving forward with a promenade linking the Lincoln Memorial to the Potomac River, reviving a century-old waterfront vision.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub</title>
+      <link>https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub</link>
+      <guid isPermaLink="false">17cc4c8b728c662dcd5c79cf7725d741e610e035</guid>
+      <pubDate>Mon, 07 Dec 2026 02:47:51 GMT</pubDate>
+      <description><![CDATA[Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Dusty Baker and Bruce Bochy, World Series-winning managers, unanimously voted into Baseball Hall of Fame</title>
+      <link>https://www.foxnews.com/outkick-sports/dusty-baker-bruce-bochy-world-series-winning-managers-unanimously-voted-baseball-hall-fame</link>
+      <guid isPermaLink="false">d8fccf5a08e24149d4f0153e2dc582c43c94b393</guid>
+      <pubDate>Mon, 07 Dec 2026 02:42:58 GMT</pubDate>
+      <description><![CDATA[Dusty Baker and Bruce Bochy were unanimously elected to the Baseball Hall of Fame, joining the Class of 2027 in Cooperstown after Era Committee votes.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Don’t blame Joe Brady for trusting Josh Allen on fourth-and-goal in the Bills’ loss to the Patriots</title>
+      <link>https://www.foxnews.com/outkick-sports/dont-blame-joe-brady-trusting-josh-allen-fourth-and-goal-bills-loss-patriots</link>
+      <guid isPermaLink="false">7ca502f360e93bfb91be3023467fa5b546af38d0</guid>
+      <pubDate>Mon, 07 Dec 2026 02:33:00 GMT</pubDate>
+      <description><![CDATA[Joe Brady says he'd call the same Josh Allen quarterback sneak again after the New England Patriots stuffed it on fourth-and-goal in a 26-24 Bills loss.]]></description>
+      <category>politics</category>
     </item>
     <item>
       <title>Former NASA contractor steals $40K rover wheel, tries to sell it online for a fraction of the price</title>
@@ -389,54 +437,6 @@
       <pubDate>Sun, 06 Dec 2026 20:57:33 GMT</pubDate>
       <description><![CDATA[A man has been arrested for trying to sell a crucial piece of space exploration hardware that he stole from his former employer. The former contractor admitted to stealing a wheel from NASA, worth tens of thousands of dollars.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Gadi Eisenkot set to become Israel's next prime minister: Here's what to know</title>
-      <link>https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot</link>
-      <guid isPermaLink="false">0d6cb3eadc1b954271354246eccbd93c44e49301</guid>
-      <pubDate>Sun, 06 Dec 2026 20:46:57 GMT</pubDate>
-      <description><![CDATA[Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>'No doubt' Man City chairman knew of disguised funding, says new 958-page document</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">845a16bca8a38ce3f9189cd46f7c3c1e338811ff</guid>
-      <pubDate>Sun, 06 Dec 2026 18:46:09 GMT</pubDate>
-      <description><![CDATA[A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Ella Langley credits her faith and small-town roots for keeping her grounded amid rapid fame</title>
-      <link>https://www.foxnews.com/entertainment/ella-langley-credits-faith-small-town-roots-keeping-grounded-amid-rapid-fame</link>
-      <guid isPermaLink="false">762e74d72c36c3e9c31c71de51449128a681d2e0</guid>
-      <pubDate>Sun, 06 Dec 2026 18:17:21 GMT</pubDate>
-      <description><![CDATA[Ella Langley opens up about burnout, faith and the family home loss that fueled her relentless rise from small-town Alabama to country stardom.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>NFL fines Tyler Shough $50,000 for taking a knee on the field after suffering shoulder injury</title>
-      <link>https://www.foxnews.com/outkick-sports/nfl-fines-tyler-shough-50000-taking-knee-field-after-suffering-shoulder-injury</link>
-      <guid isPermaLink="false">7b74e79bd5b896cf0828ca0bd6d60e6cc5602160</guid>
-      <pubDate>Sun, 06 Dec 2026 18:09:35 GMT</pubDate>
-      <description><![CDATA[Tyler Shough has appealed his $50,000 fine for taking a knee after a shoulder injury, part of $550,000 in total penalties against the Saints.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Indiana's Curt Cignetti furious with selection committee after missing out on CFP home game</title>
-      <link>https://www.foxnews.com/outkick-sports/indianas-curt-cignetti-furious-selection-committee-missing-cfp-home-game</link>
-      <guid isPermaLink="false">3dbe285bbc306645198ef3b69672432ff8f9f359</guid>
-      <pubDate>Sun, 06 Dec 2026 18:04:41 GMT</pubDate>
-      <description><![CDATA[Curt Cignetti blasted the College Football Playoff bracket as "corrupted and rigged" after Indiana got the No. 9 seed and must travel to BYU in Provo.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Schumer’s retirement opens the door to a high-profile New York Senate race</title>
-      <link>https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race</link>
-      <guid isPermaLink="false">d23925b413f115346a5edb7208b7baa977b22464</guid>
-      <pubDate>Sun, 06 Dec 2026 18:03:10 GMT</pubDate>
-      <description><![CDATA[Alexandria Ocasio-Cortez praised Chuck Schumer after his retirement news but stopped short of saying whether she will run for his New York Senate seat.]]></description>
-      <category>politics</category>
     </item>
     <item>
       <title>Back-to-back atmospheric rivers target Pacific Northwest with flooding rain, heavy snow and strong winds</title>
