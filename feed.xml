@@ -5,7 +5,15 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:21:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:44:41 GMT</lastBuildDate>
+    <item>
+      <title>MPs urge home secretary to 'urgently review' Prince Harry's family security</title>
+      <link>https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">5a985d9fa7527c2ec7c41feb92a175318db14d57</guid>
+      <pubDate>Mon, 14 Dec 2026 01:44:41 GMT</pubDate>
+      <description><![CDATA[The group argue the Duke of Sussex's protection should be considered as he is "one of the most recognisable people in the world".]]></description>
+      <category>breaking</category>
+    </item>
     <item>
       <title>Mountain lions turn up in Colorado, from an apartment stairwell to a backyard dog attack</title>
       <link>https://www.foxweather.com/weather-news/mountain-lions-venturing-colorado-towns-search-food</link>
@@ -15,43 +23,51 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Anchorage Weather: Today - Light Snow Likely</title>
+      <title>Anchorage Weather: Tonight - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 13 Dec 2026 18:46:49 GMT</pubDate>
-      <description><![CDATA[29°F. Wind E 0 to 5 mph. Snow likely. Cloudy, with a high near 29. East wind 0 to 5 mph. Chance of precipitation is 70%. New snow accumulation of 1 to 3 inches possible.]]></description>
+      <pubDate>Mon, 14 Dec 2026 08:27:23 GMT</pubDate>
+      <description><![CDATA[17°F. Wind N 5 mph. Snow likely and patchy freezing fog. Cloudy, with a low around 17. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Tonight - Chance Light Snow</title>
+      <title>Anchorage Weather: Monday - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 13 Dec 2026 18:46:49 GMT</pubDate>
-      <description><![CDATA[17°F. Wind N 5 mph. A chance of snow. Cloudy, with a low around 17. North wind around 5 mph. Chance of precipitation is 50%.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Monday - Chance Light Snow</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 13 Dec 2026 18:46:49 GMT</pubDate>
-      <description><![CDATA[21°F. Wind NE 5 to 10 mph. A chance of snow. Mostly cloudy. High near 21, with temperatures falling to around 16 in the afternoon. Northeast wind 5 to 10 mph, with gusts as high as 20 mph. Chance of precipitation is 50%.]]></description>
+      <pubDate>Mon, 14 Dec 2026 08:27:23 GMT</pubDate>
+      <description><![CDATA[21°F. Wind N 10 mph. Snow likely. Cloudy. High near 21, with temperatures falling to around 16 in the afternoon. North wind around 10 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New snow accumulation of around one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Monday Night - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 13 Dec 2026 18:46:49 GMT</pubDate>
-      <description><![CDATA[5°F. Wind NE 5 mph. A chance of snow. Mostly cloudy, with a low around 5. Northeast wind around 5 mph. Chance of precipitation is 50%.]]></description>
+      <pubDate>Mon, 14 Dec 2026 08:27:23 GMT</pubDate>
+      <description><![CDATA[5°F. Wind NE 5 to 10 mph. A chance of snow before 3am. Mostly cloudy. Low around 5, with temperatures rising to around 11 overnight. Northeast wind 5 to 10 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Tuesday - Slight Chance Light Snow</title>
+      <title>Anchorage Weather: Tuesday - Mostly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 13 Dec 2026 18:46:49 GMT</pubDate>
-      <description><![CDATA[11°F. Wind N 5 mph. A slight chance of snow before 3pm. Partly sunny, with a high near 11. North wind around 5 mph.]]></description>
+      <pubDate>Mon, 14 Dec 2026 08:27:23 GMT</pubDate>
+      <description><![CDATA[11°F. Wind N 5 mph. Mostly sunny, with a high near 11. North wind around 5 mph.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Tuesday Night - Mostly Cloudy then Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Mon, 14 Dec 2026 08:27:23 GMT</pubDate>
+      <description><![CDATA[-2°F. Wind N 5 to 10 mph. A chance of snow after midnight. Mostly cloudy, with a low around -2. North wind 5 to 10 mph. Chance of precipitation is 30%.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Magnitude 5.4 earthquake rattles Alaska as string of quakes continues along Pacific Ring of Fire</title>
+      <link>https://www.foxweather.com/weather-news/magnitude-5-4-earthquake-rattles-alaska-pacific-ring-fire</link>
+      <guid isPermaLink="false">d93bb63a2cb682553babaf74188459e2cf27490c</guid>
+      <pubDate>Sun, 13 Dec 2026 20:32:37 GMT</pubDate>
+      <description><![CDATA[A magnitude 5.4 earthquake struck about 165 miles away from Attu Station, Alaska, just before 10:45 a.m. local time on Sunday. The quake's epicenter was approximately 6.2 miles below the surface.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -68,14 +84,6 @@
       <guid isPermaLink="false">1f6de69fc96c6f6b22cf8a11a03974cab4cef19b</guid>
       <pubDate>Sun, 13 Dec 2026 13:30:00 GMT</pubDate>
       <description><![CDATA[As we feel the political dust settling, after our recent statewide elections, I believe it is high time to evaluate just what’s been going on in the energy world that surrounds Alaska.]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Man charged after allegedly spitting at statue of murdered MP, Sir David Amess</title>
-      <link>https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">a587ff41dc3646b689ea5f4b6aa3c6f1161fba18</guid>
-      <pubDate>Sun, 13 Dec 2026 13:19:21 GMT</pubDate>
-      <description><![CDATA[The police investigation relates to a video posted on social media platform TikTok.]]></description>
       <category>local</category>
     </item>
     <item>
@@ -295,99 +303,155 @@
       <category>local</category>
     </item>
     <item>
-      <title>Journey drummer Deen Castronovo dead at 62, days after stepping away from band over health concerns</title>
-      <link>https://www.foxnews.com/entertainment/journey-drummer-deen-castronovo-dead-62-days-after-stepping-away-band-health-concerns</link>
-      <guid isPermaLink="false">a02e9d8cda75378eaa2ec1d0c639376d64244331</guid>
-      <pubDate>Sun, 13 Dec 2026 18:39:05 GMT</pubDate>
-      <description><![CDATA[Journey drummer Deen Castronovo died at 62 after a medical emergency at Scottsdale Stadium, days after announcing his permanent exit from the band.]]></description>
+      <title>Burnham will call out Putin if he joins G20 via video</title>
+      <link>https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">48fc7bf0d3341e836a68ff35fa7605d01bb8e70e</guid>
+      <pubDate>Mon, 14 Dec 2026 08:13:56 GMT</pubDate>
+      <description><![CDATA[The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>4 big coffee mistakes you're making when brewing at home, and how to fix the problems</title>
-      <link>https://www.foxnews.com/food-drink/4-big-coffee-mistakes-youre-making-when-brewing-home-how-fix-problems</link>
-      <guid isPermaLink="false">442f0c734890578903fc01d1dac9eeebd86584d0</guid>
-      <pubDate>Sun, 13 Dec 2026 18:34:11 GMT</pubDate>
-      <description><![CDATA[Here are four of the most common at-home coffee mistakes and easy fixes, from coffee grinders and smart mugs to cold brew makers that stop watery iced coffee.]]></description>
+      <title>BP agrees $3.6bn deal to exit North Sea after 60 years</title>
+      <link>https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">dfc3c1e1bf1d5c8b36697405dfbb57d7aed24b81</guid>
+      <pubDate>Mon, 14 Dec 2026 07:54:31 GMT</pubDate>
+      <description><![CDATA[The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Nearly 121.5M Americans brace for travel rush as average ticket surges to $1,000</title>
-      <link>https://www.foxnews.com/travel/nearly-121-5m-americans-brace-travel-rush-airfare-surges-1000</link>
-      <guid isPermaLink="false">965069923aa51f5557681e204b2fe77afde61552</guid>
-      <pubDate>Sun, 13 Dec 2026 18:31:10 GMT</pubDate>
-      <description><![CDATA[Millions of Americans will travel for Christmas and New Year's as AAA projects 121.46 million trips and domestic round-trip flights average $1,000, up 14%.]]></description>
+      <title>Earthquake in China kills at least 61 as rescuers search in freezing temperatures</title>
+      <link>https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china</link>
+      <guid isPermaLink="false">b0b0a72147b689fa9d081c183df4cd8c57346498</guid>
+      <pubDate>Mon, 14 Dec 2026 06:46:24 GMT</pubDate>
+      <description><![CDATA[A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>YouTube, LiveScope and no bills: Bassmaster tournament director explains the rise of young fishing stars</title>
-      <link>https://www.foxnews.com/outkick-sports/youtube-livescope-no-bills-bassmaster-tournament-director-explains-rise-young-fishing-stars</link>
-      <guid isPermaLink="false">c3e798d5f1c77e473fa61b003319cef398160769</guid>
-      <pubDate>Sun, 13 Dec 2026 18:25:15 GMT</pubDate>
-      <description><![CDATA[Trey McKinney, 21, became the youngest Bassmaster Angler of the Year in history, and Steve Owens says high school teams and college fishing built his edge.]]></description>
+      <title>Watch Joanne Young in BBC interview: 'I could have died'</title>
+      <link>https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">a2d0ad2515147c51093b358b5f49538753d82006</guid>
+      <pubDate>Mon, 14 Dec 2026 06:02:20 GMT</pubDate>
+      <description><![CDATA[The mother tells BBC Newsnight she never suspected her husband's sexual abuse, and that what happened to her "could happen to anybody".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood</title>
+      <link>https://www.foxnews.com/us/runaway-kangaroo-leads-texas-deputies-late-night-chase-hopping-suburban-neighborhood</link>
+      <guid isPermaLink="false">63ade7c8ae14c5e8ee09e1c45b98e6d5157da660</guid>
+      <pubDate>Mon, 14 Dec 2026 06:01:20 GMT</pubDate>
+      <description><![CDATA[Jack the kangaroo led Harris County Precinct 4 deputies on a late-night pursuit through Spring, Texas after escaping while his owner hung Christmas lights.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Woman raped by strangers after husband drugged her tells BBC it could happen to anyone</title>
+      <link>https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">9346f347c07c3254cd8fac4dbb505c7427b03bd0</guid>
+      <pubDate>Mon, 14 Dec 2026 06:00:13 GMT</pubDate>
+      <description><![CDATA[In an exclusive interview with BBC Newsnight, Joanne Young, who was also raped by her husband, says she previously thought her 20-year marriage had been "happy".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>China earthquake kills 61 as rescuers search for survivors in freezing weather</title>
+      <link>https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">77774f89e0a1241ad19ce1ae27932a839ed1897d</guid>
+      <pubDate>Mon, 14 Dec 2026 05:33:36 GMT</pubDate>
+      <description><![CDATA[Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Trump to host new Israeli PM in Florida next week</title>
+      <link>https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">cb82f0e65c0430d6151c25dc43443dd2841bbc86</guid>
+      <pubDate>Mon, 14 Dec 2026 05:17:58 GMT</pubDate>
+      <description><![CDATA[It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau</title>
+      <link>https://www.foxnews.com/outkick-sports/josh-allen-leads-bills-past-packers-fourth-quarter-thriller-erasing-17-point-hole-lambeau</link>
+      <guid isPermaLink="false">997b30a0139d11fc08b24cd8f129f77a294cdda2</guid>
+      <pubDate>Mon, 14 Dec 2026 05:06:26 GMT</pubDate>
+      <description><![CDATA[Josh Allen's late touchdown capped a 17-point comeback as the Bills kept control of the AFC's top seed despite two missed Tyler Bass extra points.]]></description>
       <category>politics</category>
     </item>
     <item>
-      <title>ICE posts Christmas-themed message for how illegal immigrants can get on the ‘Nice List’</title>
-      <link>https://www.foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list</link>
-      <guid isPermaLink="false">5e60936efa1ac54ff075e67aa53c72fc5fd2cfee</guid>
-      <pubDate>Sun, 13 Dec 2026 18:03:37 GMT</pubDate>
-      <description><![CDATA[ICE's holiday post urges illegal immigrants onto Santa's "Nice List" via the CBP Home app, which now grants a $3,000 exit bonus for self-deportation.]]></description>
+      <title>Anthropic boss says 'we don't know how' AI models work</title>
+      <link>https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">8b234aed04f720dea05d527382ccfb7b534d33af</guid>
+      <pubDate>Mon, 14 Dec 2026 04:45:19 GMT</pubDate>
+      <description><![CDATA["It's a little bit more like growing a plant than it is like designing a bridge," Amodei told the BBC's US news partner CBS.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>You might not see a worse college basketball loss all season than Missouri’s against Nebraska</title>
-      <link>https://www.foxnews.com/outkick-sports/worse-college-basketball-loss-all-season-missouris-against-nebraska</link>
-      <guid isPermaLink="false">4fe2b74cb299c512bf934655c1ddd6e74adcf4fc</guid>
-      <pubDate>Sun, 13 Dec 2026 18:03:11 GMT</pubDate>
-      <description><![CDATA[In Kansas City, Missouri led No. 24 Nebraska by 17 early, but Jason Crowe Jr. missed three free throws with 0.3 seconds left in an 83-75 loss.]]></description>
+      <title>Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role</title>
+      <link>https://www.foxnews.com/entertainment/robert-pattinson-fiancee-suki-waterhouse-told-him-be-man-landing-james-bond-role</link>
+      <guid isPermaLink="false">97c2e7c7b3cee2a4abc82993174a05ba0b399108</guid>
+      <pubDate>Mon, 14 Dec 2026 04:41:16 GMT</pubDate>
+      <description><![CDATA[Robert Pattinson admitted a boiler mishap at his London home sparked a "masculinity crisis," as the next James Bond turned to ChatGPT for help.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>John Tesh admits 'biggest mistake' after cancer diagnosis nearly ended marriage</title>
-      <link>https://www.foxnews.com/entertainment/john-tesh-admits-biggest-mistake-cancer-diagnosis-nearly-ended-marriage</link>
-      <guid isPermaLink="false">969afe2951087ab69da163519c5b092366017e6f</guid>
-      <pubDate>Sun, 13 Dec 2026 18:00:00 GMT</pubDate>
-      <description><![CDATA[John Tesh says Connie Sellecca's ultimatum pulled him out of his "pity party" during his prostate cancer fight, as he reveals how faith fueled his healing.]]></description>
+      <title>Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges</title>
+      <link>https://www.foxnews.com/politics/georgia-mayor-escorted-meeting-refusing-give-gavel-council-adopts-ouster-charges</link>
+      <guid isPermaLink="false">2ffb879efe3c6698125967bb32eb63e587c0ff26</guid>
+      <pubDate>Mon, 14 Dec 2026 03:28:15 GMT</pubDate>
+      <description><![CDATA[Jonesboro Mayor Donya Sartor was escorted out of a City Council meeting after refusing to yield the gavel as members moved to adopt formal removal charges.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>New York Archbishop named among Pope Leo's first new cardinals</title>
-      <link>https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals</link>
-      <guid isPermaLink="false">5d88097fe14e821205964393c685f81a7e67a622</guid>
-      <pubDate>Sun, 13 Dec 2026 17:58:29 GMT</pubDate>
-      <description><![CDATA[Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.]]></description>
+      <title>Rams' Kyren Williams explains will always preach wearing Q-Collar to teammates: 'You have to protect yourself'</title>
+      <link>https://www.foxnews.com/outkick-sports/rams-kyren-williams-explains-will-always-preach-wearing-q-collar-teammates-protect-yourself</link>
+      <guid isPermaLink="false">745874278048f5248aff66453840dddcb3cbba20</guid>
+      <pubDate>Mon, 14 Dec 2026 03:23:21 GMT</pubDate>
+      <description><![CDATA[Kyren Williams explained how the Q-Collar protects the brain from repetitive head impacts, and why he pushes Rams teammates to wear the FDA-cleared neck band.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Ex-NFL star shares brutal way he discovered former girlfriend was seeing someone else</title>
-      <link>https://www.foxnews.com/outkick-sports/ex-nfl-star-shares-brutal-way-discovered-former-girlfriend-seeing-someone-else</link>
-      <guid isPermaLink="false">8b90b1267c10ee03204d318c49a7ffd53c957c89</guid>
-      <pubDate>Sun, 13 Dec 2026 17:56:26 GMT</pubDate>
-      <description><![CDATA[Chad Johnson got emotional recalling how a Wii character in his girlfriend's apartment exposed her affair with a Bengals teammate back in 2006.]]></description>
+      <title>Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes</title>
+      <link>https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes</link>
+      <guid isPermaLink="false">027ca3e6fa64ae629cfc440554fb11e7c98a8552</guid>
+      <pubDate>Mon, 14 Dec 2026 03:09:24 GMT</pubDate>
+      <description><![CDATA[President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Mamdani’s $150M response to chef’s killing mocked as tone-deaf</title>
-      <link>https://www.foxnews.com/politics/mamdanis-150m-response-chefs-killing-mocked-tone-deaf</link>
-      <guid isPermaLink="false">6373fb0fd6586731a5f89b670d690c36161abf4d</guid>
-      <pubDate>Sun, 13 Dec 2026 17:54:15 GMT</pubDate>
-      <description><![CDATA[Mayor Zohran Mamdani ties his response to Jacky Liang's fatal subway attack to a costly homelessness and mental health plan, drawing sharp backlash.]]></description>
+      <title>Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife</title>
+      <link>https://www.foxnews.com/media/tim-walz-join-harvards-institute-politics-spring-resident-fellow-alongside-wife</link>
+      <guid isPermaLink="false">83a5347706a77e7714e7e184a66f41b41e54fab2</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:32 GMT</pubDate>
+      <description><![CDATA[Gov. Tim Walz and Maine Gov. Janet Mills will reportedly join Harvard's Institute of Politics as spring resident fellows, according to the Harvard Crimson.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Big birthday weekend for Danielle Collins as she announces return to tennis following return to bikinis</title>
-      <link>https://www.foxnews.com/outkick-sports/big-birthday-weekend-danielle-collins-announces-return-tennis-following-return-bikinis</link>
-      <guid isPermaLink="false">a83243ce7d22c5503c6a8a1da2728e627ef21708</guid>
-      <pubDate>Sun, 13 Dec 2026 17:50:47 GMT</pubDate>
-      <description><![CDATA[Danielle Collins announced her 2027 return to tennis on Instagram, promising more passion, energy and sass after a back injury and egg-freezing procedures.]]></description>
+      <title>Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom</title>
+      <link>https://www.foxnews.com/world/trump-urges-respectful-g20-summit-uk-prime-minister-vows-confront-putin-zoom</link>
+      <guid isPermaLink="false">a0bbf2a487db4b97d75dfbb5c21dd8b1d4f22d14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:56:14 GMT</pubDate>
+      <description><![CDATA[British Prime Minister Andy Burnham plans to stay in the room and call out Russia's invasion of Ukraine as Vladimir Putin is set to join the G20 summit remotely.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Merit in BBC being funded by everyone but council tax idea not 'great', director general says</title>
-      <link>https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">89480683e259207fe1e4ec7def5500718cdc2dfc</guid>
-      <pubDate>Sun, 13 Dec 2026 17:44:26 GMT</pubDate>
-      <description><![CDATA[The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.]]></description>
+      <title>Lori Loughlin says a 'good doctor' helps maintain her youthful appearance: 'Just want to be transparent'</title>
+      <link>https://www.foxnews.com/entertainment/lori-loughlin-good-doctor-helps-maintain-youthful-appearance-transparent</link>
+      <guid isPermaLink="false">d85b06954350b485aedfaee8cce6468425a11c28</guid>
+      <pubDate>Mon, 14 Dec 2026 02:49:10 GMT</pubDate>
+      <description><![CDATA[Lori Loughlin credits "a good doctor" for her youthful appearance at 62 along with lifelong skincare habits, facials and sunblock.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Mom who lost son to AI sextortion calls out Congress as child safety bill stalls</title>
+      <link>https://www.foxnews.com/politics/mom-who-lost-son-ai-sextortion-calls-out-congress-child-safety-bill-stalls</link>
+      <guid isPermaLink="false">ef45810f537944dcff191da5b2d9e3db8ad09f5f</guid>
+      <pubDate>Mon, 14 Dec 2026 02:18:10 GMT</pubDate>
+      <description><![CDATA[Shannon Heacock, whose son Elijah died by suicide after AI sextortion, pushes the Kids Online Safety Act.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Survivors to address grooming gangs inquiry as public hearings begin</title>
+      <link>https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">5fafd03c92e848de707c6e0301434bf0fb5c10f2</guid>
+      <pubDate>Mon, 14 Dec 2026 02:09:48 GMT</pubDate>
+      <description><![CDATA[The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.]]></description>
       <category>world</category>
     </item>
     <item>
@@ -399,68 +463,12 @@
       <category>weather</category>
     </item>
     <item>
-      <title>TV actor Lee Majors dies aged 87</title>
-      <link>https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">21e0cb80514b5a0366f65417fcd0f03b8a7b44d3</guid>
-      <pubDate>Sun, 13 Dec 2026 16:43:12 GMT</pubDate>
-      <description><![CDATA[Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Lacey Turner quit Strictly with suspected broken rib</title>
-      <link>https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1ba5a187f718c96e977d93891f21fb0ca2db9cfb</guid>
-      <pubDate>Sun, 13 Dec 2026 16:28:26 GMT</pubDate>
-      <description><![CDATA[The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died</title>
-      <link>https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died</link>
-      <guid isPermaLink="false">c103a547f5913054cb0d7e797b042f203ff11f8b</guid>
-      <pubDate>Sun, 13 Dec 2026 16:15:09 GMT</pubDate>
-      <description><![CDATA[In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Archbishop of Westminster Richard Moth to become Cardinal</title>
-      <link>https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">a8dbb263d77631c1445d30e1e7f2bf0611badcb0</guid>
-      <pubDate>Sun, 13 Dec 2026 16:14:56 GMT</pubDate>
-      <description><![CDATA[Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Ten-year plan will repair 'social vandalism' of austerity, says PM</title>
-      <link>https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1342ddfb24ae2672d8dcb354c5f8486f61b06af8</guid>
-      <pubDate>Sun, 13 Dec 2026 15:10:36 GMT</pubDate>
-      <description><![CDATA[No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>Surge of warmth sweeps Northeast before dramatic temperature plunge brings return of winter chill</title>
       <link>https://www.foxweather.com/weather-news/surge-warmth-before-dramatic-temperature-plunge-northeast</link>
       <guid isPermaLink="false">1e897bf4014bc61708ac429881f33899577e7138</guid>
       <pubDate>Sun, 13 Dec 2026 14:27:26 GMT</pubDate>
       <description><![CDATA[A series of storms moving through the East Coast this week will bring a sharp temperature swing, with unseasonable warmth giving way to more typical December cold.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Widespread damage seen in town of Baric after factory explosion</title>
-      <link>https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">51936d7eafc4711b337249f28d2e8c650f44a42b</guid>
-      <pubDate>Sun, 13 Dec 2026 12:57:57 GMT</pubDate>
-      <description><![CDATA[Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>A 116-year-old Pennsylvania woman has been named the world's oldest person</title>
-      <link>https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116</link>
-      <guid isPermaLink="false">5aded19a4e6ac0ace1320d6378f573bad1b96c2a</guid>
-      <pubDate>Sun, 13 Dec 2026 12:45:12 GMT</pubDate>
-      <description><![CDATA[Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Powerful Super El Niño-driven storm threatens 210M across 25 states with severe weather, flooding and snow</title>
@@ -516,14 +524,6 @@
       <guid isPermaLink="false">9e9d74fb99590fc57b6750f52067a42cdf89cafd</guid>
       <pubDate>Fri, 11 Dec 2026 00:43:12 GMT</pubDate>
       <description><![CDATA[A loud noise that set off alarms and forced a Maine school to evacuate had an unexpected explanation: a small earthquake.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Caribbean cruise excursion turns deadly after Florida woman falls into river</title>
-      <link>https://www.foxweather.com/weather-news/caribbean-cruise-excursion-deadly-florida-woman-falls-river</link>
-      <guid isPermaLink="false">c28ccfa03cee662a2baac942cc70a08fa75582bc</guid>
-      <pubDate>Thu, 10 Dec 2026 19:36:06 GMT</pubDate>
-      <description><![CDATA[An elderly woman from Florida died after falling into a river and later becoming ill during a tubing excursion on the Caribbean island of Dominica, according to police.]]></description>
       <category>weather</category>
     </item>
   </channel>
