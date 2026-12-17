@@ -5,28 +5,20 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:57:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:22:11 GMT</lastBuildDate>
     <item>
-      <title>Anchorage Weather: This Afternoon - Light Snow</title>
+      <title>Anchorage Weather: Tonight - Chance Light Snow then Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 17 Dec 2026 02:57:52 GMT</pubDate>
-      <description><![CDATA[19°F. Wind N 10 mph. Snow. Cloudy, with a high near 19. North wind around 10 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Tonight - Chance Light Snow then Cloudy</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 17 Dec 2026 02:57:52 GMT</pubDate>
-      <description><![CDATA[16°F. Wind N 10 mph. A chance of snow before midnight. Cloudy, with a low around 16. North wind around 10 mph. Chance of precipitation is 40%. Little or no snow accumulation expected.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:22:11 GMT</pubDate>
+      <description><![CDATA[16°F. Wind N 10 mph. A chance of snow before midnight. Mostly cloudy, with a low around 16. North wind around 10 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Thursday - Slight Chance Light Snow then Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 17 Dec 2026 02:57:52 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 09:22:11 GMT</pubDate>
       <description><![CDATA[26°F. Wind NE 5 to 10 mph. A slight chance of snow before noon. Mostly cloudy, with a high near 26. Northeast wind 5 to 10 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
@@ -34,16 +26,24 @@
       <title>Anchorage Weather: Thursday Night - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 17 Dec 2026 02:57:52 GMT</pubDate>
-      <description><![CDATA[14°F. Wind N 5 mph. A chance of snow. Mostly cloudy, with a low around 14. North wind around 5 mph. Chance of precipitation is 40%.]]></description>
+      <pubDate>Thu, 17 Dec 2026 09:22:11 GMT</pubDate>
+      <description><![CDATA[14°F. Wind N 5 mph. A chance of snow. Mostly cloudy. Low around 14, with temperatures rising to around 20 overnight. North wind around 5 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Friday - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 17 Dec 2026 02:57:52 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 09:22:11 GMT</pubDate>
       <description><![CDATA[20°F. Wind N 5 to 10 mph. A chance of snow before 3pm. Mostly cloudy, with a high near 20. North wind 5 to 10 mph. Chance of precipitation is 50%.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Friday Night - Mostly Cloudy then Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Thu, 17 Dec 2026 09:22:11 GMT</pubDate>
+      <description><![CDATA[8°F. Wind N 5 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 8. North wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -52,6 +52,14 @@
       <guid isPermaLink="false">4beb6dc5b94bc294332aab00bea2d3a807191a22</guid>
       <pubDate>Thu, 17 Dec 2026 02:03:37 GMT</pubDate>
       <description><![CDATA[In this newscast: Outgoing U.S. Sen. Dan Sullivan gave his final speech on the Senate floor Tuesday, recapping his work over the past 12 years; More than 2,000 people visited the Governor’s mansion last night (Tues), but not until they waited outside in a long, long line. It was the annual cookie party — or open house at the governors mansion. The event lasted two hours longer than its scheduled end time. Those who endured the wait in the cold were rewarded with cookies and a photo with the new governor; Gov. Jonathan Kreiss-Tomkins says he wants to boost state funding for public schools by roughly a quarter of a billion dollars. And that’s just one takeaway from Kreiss-Tomkins’ first budget proposal, which he rolled out at a news conference at Juneau’s Auke Bay Elementary School Tuesday morning.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Against the Current: Advent, Fortitude, and the Incarnation</title>
+      <link>https://mustreadalaska.com/against-the-current-advent-fortitude-and-the-incarnation/</link>
+      <guid isPermaLink="false">822aa513a7c38607da2e828eca4d00fd3787d54b</guid>
+      <pubDate>Thu, 17 Dec 2026 00:57:18 GMT</pubDate>
+      <description><![CDATA[In the natural order, to swim upstream against the strong current of a river is an exhausting labor. The water presses with continuous force, and the body, however willing, soon feels the cost. Those who are unfit grow weary quickly and surrender to the river; even those who are strong in body may yield if […] The post Against the Current: Advent, Fortitude, and the Incarnation appeared first on Must Read Alaska .]]></description>
       <category>local</category>
     </item>
     <item>
@@ -92,6 +100,14 @@
       <guid isPermaLink="false">d83ed2e4a7d9f619df5101cdca132867d007c286</guid>
       <pubDate>Wed, 16 Dec 2026 19:49:30 GMT</pubDate>
       <description><![CDATA[A state-owned Alaska corporation will not survey parts of the Arctic National Wildlife Refuge for oil and gas deposits this winter. In a unanimous vote Tuesday night, the board of the Alaska Industrial Development and Export Authority elected to postpone survey work to the winter of 2027-2028, “after all permitting can be completed.” Tuesday’s vote […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Analysis: 2.4 miles from Russia, and three countries worth studying</title>
+      <link>https://mustreadalaska.com/analysis-2-4-miles-from-russia-and-three-countries-worth-studying/</link>
+      <guid isPermaLink="false">b496eafef4c7d622cf1768730c8e02f1f025ca0d</guid>
+      <pubDate>Wed, 16 Dec 2026 18:44:33 GMT</pubDate>
+      <description><![CDATA[From the homes on Little Diomede, a village in the Bering Strait, you can see Russia. Big Diomede lies 2.4 miles away, and the international border runs through the water between them. Alaska is full of places that anchor the country’s far edge, and the state as a whole has about 738,000 people, nearly twice […] The post Analysis: 2.4 miles from Russia, and three countries worth studying appeared first on Must Read Alaska .]]></description>
       <category>local</category>
     </item>
     <item>
@@ -231,20 +247,124 @@
       <category>local</category>
     </item>
     <item>
-      <title>Pilot Flips Plane at Cooper Landing’s Quartz Creek Airstrip Sunday</title>
-      <link>https://alaska-native-news.com/pilot-flips-plane-at-cooper-landings-quartz-creek-airstrip-sunday/87611/</link>
-      <guid isPermaLink="false">6af27324191316b2c13cd1acdb012568a544a2e6</guid>
-      <pubDate>Tue, 15 Dec 2026 14:02:39 GMT</pubDate>
-      <description><![CDATA[Troopers report that an adult male, whom they didn’t identify, crashed at the Quartz Creek Airstrip in Cooper Landing on Sunday afternoon, According to the report, the pilot was attempting to land at the snow-covered strip at about 1 pm, when he made a test touchdown, his wheels got caught in the six inches of […]]]></description>
+      <title>South Africa criticises Nigeria and Kenya over silence at G20 exclusion</title>
+      <link>https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">a13608dfee87b7db26800dad098c50bc29638b0a</guid>
+      <pubDate>Thu, 17 Dec 2026 09:14:43 GMT</pubDate>
+      <description><![CDATA[Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Christmas toy demand rises nationwide as nearly century-old Colorado nonprofit helps families in need</title>
+      <link>https://www.foxnews.com/family/denver-santa-claus-shop-christmas-toy-demand</link>
+      <guid isPermaLink="false">e5d57b09be8e3e1401002ba1903120b4990a60c3</guid>
+      <pubDate>Thu, 17 Dec 2026 09:03:39 GMT</pubDate>
+      <description><![CDATA[A nearly century-old Colorado nonprofit is stepping up to help thousands of struggling families as the Salvation Army reports a 6% rise in toy donation demand.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Trump vetoes Epstein files bill minutes before deadline</title>
+      <link>https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">10ec5b10369a0144c601bcd596ac5d6ac9363fd6</guid>
+      <pubDate>Thu, 17 Dec 2026 08:39:29 GMT</pubDate>
+      <description><![CDATA[The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Poundland saved in last-minute rescue deal</title>
+      <link>https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">175fcf022cbbc6a909b58238e3aa8847be262115</guid>
+      <pubDate>Thu, 17 Dec 2026 08:26:10 GMT</pubDate>
+      <description><![CDATA[The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Nigeria hit by nationwide blackout after power grid collapse</title>
+      <link>https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">520f6c06212ceeffb41c3b4e8ff95e39c9b22442</guid>
+      <pubDate>Thu, 17 Dec 2026 08:13:32 GMT</pubDate>
+      <description><![CDATA[Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>New Zealand mayor to undergo conflict resolution training after threat to kill journalist</title>
+      <link>https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">956570181df3dd87fd8efe37770d308211365472</guid>
+      <pubDate>Thu, 17 Dec 2026 07:58:48 GMT</pubDate>
+      <description><![CDATA[Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>FBI targets violent repeat offenders in NYC subway system with new federal crackdown</title>
+      <link>https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown</link>
+      <guid isPermaLink="false">9afb55c31bc45670220b93664d233a3e667f9538</guid>
+      <pubDate>Thu, 17 Dec 2026 07:53:33 GMT</pubDate>
+      <description><![CDATA[FBI Director Kash Patel says "Operation Safe Passage" will send federal prosecutors into the New York City subway system to crush violent crime.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Visitors can now carry firearms inside public areas of National Park Service buildings</title>
+      <link>https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings</link>
+      <guid isPermaLink="false">e18b12f802858f39094bff1a966a763ebe915a41</guid>
+      <pubDate>Thu, 17 Dec 2026 05:55:35 GMT</pubDate>
+      <description><![CDATA[The National Park Service will now allow lawfully carried firearms in visitor center lobbies and exhibit halls, although employee offices stay off limits.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Trump vetoes second Epstein transparency bill</title>
+      <link>https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein</link>
+      <guid isPermaLink="false">e395c1bc78c7b5d86cdc8b0d06bad89db868897e</guid>
+      <pubDate>Thu, 17 Dec 2026 05:26:09 GMT</pubDate>
+      <description><![CDATA[The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Trump vetoes Epstein files bill, calls legislation 'unconstitutional'</title>
+      <link>https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional</link>
+      <guid isPermaLink="false">983ea36ca0f8233e1f9cdda309163f9af972425e</guid>
+      <pubDate>Thu, 17 Dec 2026 05:25:34 GMT</pubDate>
+      <description><![CDATA[President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says</title>
+      <link>https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">c10984618c59d16ec0b6f4a90d769fceef3381d6</guid>
+      <pubDate>Thu, 17 Dec 2026 05:13:55 GMT</pubDate>
+      <description><![CDATA[The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was "taking Russia's side".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson</title>
+      <link>https://www.foxnews.com/us/dhs-urges-georgia-officials-honor-ice-detainer-illegal-immigrant-accused-nursing-home-arson</link>
+      <guid isPermaLink="false">2433e1319d8e0adc8055f7ea2f97b55364560b17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:11:34 GMT</pubDate>
+      <description><![CDATA[The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB</title>
+      <link>https://www.foxnews.com/us/florida-learjet-plunged-50000-feet-per-minute-deadly-crash-ntsb</link>
+      <guid isPermaLink="false">14f126880520c67710f1e1248365c8b8e37818a3</guid>
+      <pubDate>Thu, 17 Dec 2026 05:03:04 GMT</pubDate>
+      <description><![CDATA[The NTSB says the Learjet 60 plunged over 50,000 feet per minute after pilots reported ice and severe weather before a Mayday call in South Florida.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Unrestrained by Government Funding Bill, Trump Threatens New Assault on Iran</title>
-      <link>https://alaska-native-news.com/unrestrained-by-government-funding-bill-trump-threatens-new-assault-on-iran/87599/</link>
-      <guid isPermaLink="false">29a5100e323dcc6f0df4b7740291ced8972cdae4</guid>
-      <pubDate>Tue, 15 Dec 2026 14:02:33 GMT</pubDate>
-      <description><![CDATA[“We may go offensive and just finish it all up,” said President Donald Trump, shortly after signing legislation that included no restrictions on Iran war funding. US President Donald Trump on Sunday threatened to launch a new offensive against Iran, just a day after signing into law a government funding package that included no restrictions […]]]></description>
-      <category>local</category>
+      <title>Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says</title>
+      <link>https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">85d62c0eb5e45ba713a96c505e7ffe08009f529e</guid>
+      <pubDate>Thu, 17 Dec 2026 04:43:02 GMT</pubDate>
+      <description><![CDATA[The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’</title>
+      <link>https://www.foxnews.com/outkick-sports/damian-lillard-suggests-reports-new-blood-clot-premature-ill-speak-myself</link>
+      <guid isPermaLink="false">028f4ace0320f7bbd5670ec7c30e2ee9f789f02b</guid>
+      <pubDate>Thu, 17 Dec 2026 03:13:49 GMT</pubDate>
+      <description><![CDATA[Damian Lillard appeared to push back at premature reports about new blood clot concerns, saying on X, "I'll speak for myself on this matter."]]></description>
+      <category>world</category>
     </item>
     <item>
       <title>Former Giants coach Tom Coughlin relives Super Bowl XLII upset and the Week 17 game that changed everything</title>
@@ -279,6 +399,14 @@
       <category>world</category>
     </item>
     <item>
+      <title>Former Bachelor Australia star pleads guilty to strangling wife</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">aab60c6ea2abfb6d1929f9d3d2ff8213a058e7cd</guid>
+      <pubDate>Thu, 17 Dec 2026 02:00:49 GMT</pubDate>
+      <description><![CDATA[Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.]]></description>
+      <category>world</category>
+    </item>
+    <item>
       <title>Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas</title>
       <link>https://www.foxnews.com/politics/mamdani-backed-delivery-bill-vote-sparks-amazon-warning-5000-lost-jobs-days-before-christmas</link>
       <guid isPermaLink="false">f518e49ee9f31a45f0c3ef9c8cfbcab4ae8eeb8d</guid>
@@ -287,140 +415,12 @@
       <category>weather</category>
     </item>
     <item>
-      <title>Kylie Kelce shocked by husband Jason Kelce’s Christmas gift for their girls: ‘You’re out of your mind’</title>
-      <link>https://www.foxnews.com/outkick-sports/kylie-kelce-shocked-husband-jason-kelce-christmas-gift-girls-out-mind</link>
-      <guid isPermaLink="false">2c6371b04b431d0a4f83cca9f0c0c83e7c3c0571</guid>
-      <pubDate>Thu, 17 Dec 2026 01:26:16 GMT</pubDate>
-      <description><![CDATA[Jason Kelce revealed on the "New Heights" podcast that he bought professional-grade laser tag guns for his girls, and Kylie's reaction was not festive.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>American basketball player Jarred Shaw returns to the US after 19 months in Indonesian custody</title>
-      <link>https://www.foxnews.com/outkick-sports/american-basketball-player-jarred-shaw-returns-us-after-19-months-indonesian-custody</link>
-      <guid isPermaLink="false">e121228ffb46c62998d22be4f35582f917ed19ab</guid>
-      <pubDate>Thu, 17 Dec 2026 01:11:22 GMT</pubDate>
-      <description><![CDATA[Jarred Shaw lost 40 pounds and faced a hospital stay during 19 months in Indonesian custody over cannabis gummies he used for Crohn's disease.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Miscarriage of justice victims deserve payouts for failings, report urges</title>
-      <link>https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">60b7dab2d7d445687f00063abcfebaedbde6966c</guid>
-      <pubDate>Thu, 17 Dec 2026 01:09:39 GMT</pubDate>
-      <description><![CDATA[Wrongly convicted people have faced an almost impossible test by having to prove their innocence in order to get a payout, the Law Commission says.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge</title>
-      <link>https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge</link>
-      <guid isPermaLink="false">21b07a31e3c6dcf4a0f520c94f0d591cc52aa2c7</guid>
-      <pubDate>Thu, 17 Dec 2026 01:07:48 GMT</pubDate>
-      <description><![CDATA[Donald Trump's push to sell F-35 jets to Turkey faces years of delays, an Israeli defense expert said, warning it could erode Israel's military edge.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>‘Narnia’ trailer ignites debate over Meryl Streep voicing the lion Aslan</title>
-      <link>https://www.foxnews.com/entertainment/narnia-trailer-ignites-debate-over-meryl-streep-voicing-lion-aslan</link>
-      <guid isPermaLink="false">e12d5f9d9420af8ffa6710abe8277cbff3c69a0e</guid>
-      <pubDate>Thu, 17 Dec 2026 01:04:01 GMT</pubDate>
-      <description><![CDATA[Meryl Streep's voice as Aslan in the "Narnia: The Magician's Nephew" trailer sparked fierce fan backlash, though Greta Gerwig defended her casting choice.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Britain's tap water is overwhelmingly safe. So why are some people worried?</title>
-      <link>https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">f689760c5fdafd0d066769e148f7cd027bbdcc71</guid>
-      <pubDate>Thu, 17 Dec 2026 01:02:16 GMT</pubDate>
-      <description><![CDATA[Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Minnesota pastor refuses to back down after nearly a year of weekly anti-ICE harassment outside church</title>
-      <link>https://www.foxnews.com/culture/minnesota-pastor-refuses-back-down-after-nearly-year-weekly-anti-ice-harassment-outside-church</link>
-      <guid isPermaLink="false">f92d9f9b2ff7e49c179063bf845113d1be515f1a</guid>
-      <pubDate>Thu, 17 Dec 2026 01:00:09 GMT</pubDate>
-      <description><![CDATA[Cities Church Pastor Jonathan Parnell says weekly anti-ICE protests have forced new security measures and left children fearing another takeover.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal</title>
-      <link>https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">ea69d7ea08ff136a447ad053a57e8a1dcc248281</guid>
-      <pubDate>Thu, 17 Dec 2026 00:59:09 GMT</pubDate>
-      <description><![CDATA[New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>2026 will be warmest year ever for UK, Met Office says</title>
-      <link>https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e7e6dfc0bca1fc93b8d9404f373abebf0195ab21</guid>
-      <pubDate>Thu, 17 Dec 2026 00:51:09 GMT</pubDate>
-      <description><![CDATA[This year is expected to beat the record average annual temperature for the second year in a row.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Missouri’s $500K assistant coach to miss Indiana game after telling fans to ‘shut the f--- up’</title>
-      <link>https://www.foxnews.com/outkick-sports/missouris-500k-assistant-coach-miss-indiana-game-telling-fans-shut-f</link>
-      <guid isPermaLink="false">026a9b664d3cb2af850d6a114511e417d9e34c9a</guid>
-      <pubDate>Thu, 17 Dec 2026 00:42:12 GMT</pubDate>
-      <description><![CDATA[Jason Crowe Jr. missed three free throws with 0.3 seconds left in a tie game against Nebraska, but it’s his dad who’ll miss Missouri’s game at Indiana on Friday.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress</title>
-      <link>https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">193de4c2c4b18943db05e0dbcec6da0800affcf8</guid>
-      <pubDate>Thu, 17 Dec 2026 00:18:13 GMT</pubDate>
-      <description><![CDATA[It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Interest rate vote on knife-edge ahead of decision</title>
-      <link>https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7ac7150739528bc1e5bcc155841fb3cadd01a9c0</guid>
-      <pubDate>Thu, 17 Dec 2026 00:07:29 GMT</pubDate>
-      <description><![CDATA[Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>See it: Hiker rescued after becoming stranded in below-freezing temperatures in Utah's Adams Canyon</title>
       <link>https://www.foxweather.com/weather-news/hiker-rescued-stranded-freezing-temperatures-utah-canyon</link>
       <guid isPermaLink="false">a3211d8b0641b5fc9a3f5dcd456303fdd699e281</guid>
       <pubDate>Wed, 16 Dec 2026 23:11:05 GMT</pubDate>
       <description><![CDATA[First responders helped prevent a fatal outcome by locating and rescuing a stranded hiker in Utah amid freezing temperatures on Sunday.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>A Trump order led to an English-only federal voter registration form and a lawsuit</title>
-      <link>https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support</link>
-      <guid isPermaLink="false">d1d82e395f979240f45904551efa2ad2b7e3f009</guid>
-      <pubDate>Wed, 16 Dec 2026 22:57:06 GMT</pubDate>
-      <description><![CDATA[Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House</title>
-      <link>https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee</link>
-      <guid isPermaLink="false">c1e5ef9fe43a2009d1683d3b79f523bb4a1883e7</guid>
-      <pubDate>Wed, 16 Dec 2026 22:52:15 GMT</pubDate>
-      <description><![CDATA[The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in "impermissible payments" from foreign entities.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Q was deported before she could apply for asylum. Months later, she was fatally beaten</title>
-      <link>https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten</link>
-      <guid isPermaLink="false">d2574cafcfad0fdd4c0af657c0c7b71b13e17ac4</guid>
-      <pubDate>Wed, 16 Dec 2026 22:38:59 GMT</pubDate>
-      <description><![CDATA[A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.]]></description>
-      <category>culture</category>
-    </item>
-    <item>
-      <title>Burnham to unveil 10-year plan to 'put power back into people's hands'</title>
-      <link>https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">de417350c8ffd903542067dd378c3bd77e7589de</guid>
-      <pubDate>Wed, 16 Dec 2026 22:31:12 GMT</pubDate>
-      <description><![CDATA[The prime minister says the blueprint would be "the biggest change to running Britain in our lifetimes".]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Monarch butterfly habitats devastated by California floods as iconic species battles record-low numbers</title>
