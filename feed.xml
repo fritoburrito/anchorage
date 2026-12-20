@@ -15,18 +15,10 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Anchorage Weather: This Afternoon - Slight Chance Light Snow</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 20 Dec 2026 00:23:12 GMT</pubDate>
-      <description><![CDATA[19°F. Wind N 5 mph. A slight chance of snow. Cloudy. High near 19, with temperatures falling to around 14 in the afternoon. North wind around 5 mph. Chance of precipitation is 20%.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
       <title>Anchorage Weather: Tonight - Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 20 Dec 2026 00:23:12 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:51:11 GMT</pubDate>
       <description><![CDATA[4°F. Wind N 5 mph. A slight chance of snow before 3am. Cloudy, with a low around 4. North wind around 5 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
@@ -34,7 +26,7 @@
       <title>Anchorage Weather: Sunday - Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 20 Dec 2026 00:23:12 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:51:11 GMT</pubDate>
       <description><![CDATA[7°F. Wind N 0 to 5 mph. Partly sunny. High near 7, with temperatures falling to around 1 in the afternoon. North wind 0 to 5 mph.]]></description>
       <category>weather</category>
     </item>
@@ -42,7 +34,7 @@
       <title>Anchorage Weather: Sunday Night - Partly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 20 Dec 2026 00:23:12 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:51:11 GMT</pubDate>
       <description><![CDATA[-2°F. Wind NE 5 mph. Partly cloudy, with a low around -2. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
@@ -50,8 +42,16 @@
       <title>Anchorage Weather: Monday - Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Sun, 20 Dec 2026 00:23:12 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:51:11 GMT</pubDate>
       <description><![CDATA[14°F. Wind N 5 to 10 mph. Partly sunny, with a high near 14. North wind 5 to 10 mph.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Monday Night - Mostly Cloudy then Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Sun, 20 Dec 2026 05:51:11 GMT</pubDate>
+      <description><![CDATA[11°F. Wind NE 10 mph. A chance of snow after 3am. Mostly cloudy, with a low around 11. Northeast wind around 10 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -319,6 +319,134 @@
       <category>local</category>
     </item>
     <item>
+      <title>Dozens injured as Israel anti-government protests turn violent</title>
+      <link>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">e50a62df7837da993204c575b9029a61633d9407</guid>
+      <pubDate>Sun, 20 Dec 2026 05:48:41 GMT</pubDate>
+      <description><![CDATA[Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Australia's Home Affairs department hit in latest wave of cyber-attacks</title>
+      <link>https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">aa4576b9b719e4000e3e1e5b772494eaff9adf13</guid>
+      <pubDate>Sun, 20 Dec 2026 05:26:43 GMT</pubDate>
+      <description><![CDATA[A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot</title>
+      <link>https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot</link>
+      <guid isPermaLink="false">6231371bcf934fdbe37bfbf5568e5a0e90fe8894</guid>
+      <pubDate>Sun, 20 Dec 2026 05:10:17 GMT</pubDate>
+      <description><![CDATA[The potential Super Bowl preview delivered as the Buffalo Bills-Chicago Bears thriller ended with Josh Allen's four-touchdown night and a playoff berth.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Minnesota lawmakers restore Easter to legislative calendar after widespread backlash</title>
+      <link>https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash</link>
+      <guid isPermaLink="false">5522b926b663116529991f171939f7be1fa9c5ce</guid>
+      <pubDate>Sun, 20 Dec 2026 05:09:47 GMT</pubDate>
+      <description><![CDATA[Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Vance calls out hecklers as he's booed at conservative conference</title>
+      <link>https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">41b01f79cffce73d78a56a9b6681a9650c1b8ac4</guid>
+      <pubDate>Sun, 20 Dec 2026 04:15:07 GMT</pubDate>
+      <description><![CDATA[The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting</title>
+      <link>https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting</link>
+      <guid isPermaLink="false">53baaf91a72e34fb88815bdd90b90a81bebcf537</guid>
+      <pubDate>Sun, 20 Dec 2026 03:19:41 GMT</pubDate>
+      <description><![CDATA[Brandon Tatum ripped into "groypers" and the "woke right" at Turning Point USA's AmericaFest in Phoenix, while defending Erika Kirk against critics.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal</title>
+      <link>https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal</link>
+      <guid isPermaLink="false">8436b41287f62c0f26048d94c2c2ee2993237405</guid>
+      <pubDate>Sun, 20 Dec 2026 03:00:16 GMT</pubDate>
+      <description><![CDATA[The Milwaukee Bucks' deal with Gary Trent Jr. backfired as the NBA levied a $15 million fine and stripped first-round draft picks over cap circumvention.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'</title>
+      <link>https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics</link>
+      <guid isPermaLink="false">fc71d81e46b37ff838e3dae4142928b243506225</guid>
+      <pubDate>Sun, 20 Dec 2026 02:56:48 GMT</pubDate>
+      <description><![CDATA[Tulsi Gabbard says air marshals shadowed her every flight under the Biden administration's Quiet Skies program, calling it a "gross abuse of power."]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Chicago Cubs player Matt Shaw declares ‘Jesus has already won’ at TPUSA’s AmericaFest</title>
+      <link>https://www.foxnews.com/media/chicago-cubs-third-baseman-matt-shaw-declares-jesus-has-already-won-tpusa-americafest</link>
+      <guid isPermaLink="false">5cbd328ddc935b561379ca798f254309208cb2c3</guid>
+      <pubDate>Sun, 20 Dec 2026 02:47:44 GMT</pubDate>
+      <description><![CDATA[Chicago Cubs third baseman Matt Shaw made a rousing speech about faith at Turning Point USA's annual conference AmericaFest in Phoenix, Arizona.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh</title>
+      <link>https://www.foxnews.com/lifestyle/peta-wants-norad-give-rudolph-boot-replace-santas-reindeer-electric-sleigh</link>
+      <guid isPermaLink="false">c879afe0096c750e683f3f4a217641e9a81cad24</guid>
+      <pubDate>Sun, 20 Dec 2026 02:32:57 GMT</pubDate>
+      <description><![CDATA[People for the Ethical Treatment of Animals (PETA) is calling on NORAD to swap Santa's reindeer for an electric sleigh this Christmas Eve holiday season.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Serbia seeks international help to investigate factory explosion</title>
+      <link>https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">bf4e51de5e426756c0f9437403e10532faa309f4</guid>
+      <pubDate>Sun, 20 Dec 2026 02:00:53 GMT</pubDate>
+      <description><![CDATA[Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Violent clashes rock Tel Aviv as thousands rally against Israel's new government</title>
+      <link>https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government</link>
+      <guid isPermaLink="false">e0e7a754075fa1023d431a5609623423c04263db</guid>
+      <pubDate>Sun, 20 Dec 2026 01:56:42 GMT</pubDate>
+      <description><![CDATA[Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest</title>
+      <link>https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest</link>
+      <guid isPermaLink="false">65b117c8c5275937b3b5f41d0377b448204facb9</guid>
+      <pubDate>Sun, 20 Dec 2026 01:48:46 GMT</pubDate>
+      <description><![CDATA[France arrested 662 protesters as 70,000 officers policed cost of living protests on the last Saturday before Christmas, with 5,500 gathering in Paris.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention</title>
+      <link>https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention</link>
+      <guid isPermaLink="false">b27582ced6848bdbeee0fcbf43837d58419950c0</guid>
+      <pubDate>Sun, 20 Dec 2026 01:33:02 GMT</pubDate>
+      <description><![CDATA[Jaxon Smith-Njigba set a Seahawks franchise record with his 15th touchdown catch of the season as the Seattle Seahawks rallied late to beat the Philadelphia Eagles.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'</title>
+      <link>https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">6d9adb867f1db60bf485faaf8cf03c1d71e24551</guid>
+      <pubDate>Sun, 20 Dec 2026 00:51:47 GMT</pubDate>
+      <description><![CDATA[The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know</title>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket</link>
+      <guid isPermaLink="false">305e5975f5f853e2f332a8a5c758b3f6eb93ab89</guid>
+      <pubDate>Sun, 20 Dec 2026 00:38:41 GMT</pubDate>
+      <description><![CDATA[Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.]]></description>
+      <category>world</category>
+    </item>
+    <item>
       <title>Discovering birdsong's secret language during my painful year</title>
       <link>https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">2bd746e8f35097461c97f9c4fd4c8749351c5353</guid>
@@ -351,140 +479,12 @@
       <category>world</category>
     </item>
     <item>
-      <title>Florida man arrested over alleged online mass-attack threats after AK-style rifle seized: police</title>
-      <link>https://www.foxnews.com/us/florida-man-arrested-alleged-online-mass-attack-threats-ak-style-rifle-seized-police</link>
-      <guid isPermaLink="false">ee662c9ac5c0117a44c03c5843b351447eac7a1b</guid>
-      <pubDate>Sat, 19 Dec 2026 23:46:36 GMT</pubDate>
-      <description><![CDATA[Sean Leonard Allen, 26, allegedly posted antisemitic threats online targeting Tampa Bay's Jewish and Black residents, with photos of an AK-style rifle.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>7 holiday gifts for sports fans who already have enough jerseys</title>
-      <link>https://www.foxnews.com/lifestyle/7-holiday-gifts-sports-fans-already-have-enough-jerseys</link>
-      <guid isPermaLink="false">c31988de614eff7f7ef4342cc72eb3e8a688503e</guid>
-      <pubDate>Sat, 19 Dec 2026 23:22:33 GMT</pubDate>
-      <description><![CDATA[Whether they spend Sundays watching football or practice their jump shot every chance they get, sports fans will have something to enjoy with these gifts long after the holidays.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Briefings against King over Lords plan must stop, says No 10</title>
-      <link>https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">54a84042517e399759960baf0b39ce4231c3f412</guid>
-      <pubDate>Sat, 19 Dec 2026 23:21:26 GMT</pubDate>
-      <description><![CDATA[The Conservatives had called for an investigation after an unnamed government source criticised the monarch.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>Fast-moving storm could disrupt Christmas travel across Great Lakes, Northeast</title>
       <link>https://www.foxweather.com/weather-news/fast-moving-storm-could-disrupt-christmas-travel-across-great-lakes-northeast</link>
       <guid isPermaLink="false">efaaee77ab12a7c070c06a1ab6f1b36651f521e3</guid>
       <pubDate>Sat, 19 Dec 2026 23:11:47 GMT</pubDate>
       <description><![CDATA[A fast-moving storm system could bring holiday travel headaches across the Great Lakes and Northeast through Monday, with up to 10 inches of snow possible in parts of upstate New York.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Georgia manhunt underway after murder suspect flees hospital while in police custody</title>
-      <link>https://www.foxnews.com/us/georgia-manhunt-underway-murder-suspect-flees-hospital-police-custody</link>
-      <guid isPermaLink="false">a411d413fbae0027abc847d8daffeedb696ff7cc</guid>
-      <pubDate>Sat, 19 Dec 2026 23:08:29 GMT</pubDate>
-      <description><![CDATA[Eric Peppers, 20, fled Grady Memorial Hospital in Atlanta while in DeKalb County police custody, wearing blue scrubs before donning a black hoodie.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>His stunning exam results sparked suspicions of AI cheating - then he was found dead</title>
-      <link>https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">85b987025d7766b7fd59525ad5a3998c4fccb4b4</guid>
-      <pubDate>Sat, 19 Dec 2026 23:05:29 GMT</pubDate>
-      <description><![CDATA[Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Iowa walks into Tennessee's house, silences 100,000 fans and leaves with a Kirk Ferentz CFP masterpiece</title>
-      <link>https://www.foxnews.com/outkick-sports/iowa-walks-tennessee-house-silences-100000-fans-leaves-kirk-ferentz-cfp-masterpiece</link>
-      <guid isPermaLink="false">d764e8ccf9fff79f47e2db8ef22a91aa0031560f</guid>
-      <pubDate>Sat, 19 Dec 2026 22:50:49 GMT</pubDate>
-      <description><![CDATA[Hank Brown led Iowa on an 11-play, 77-yard drive past Tennessee at Neyland Stadium, and Kirk Ferentz's Hawkeyes now eye Notre Dame in the Cotton Bowl.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'</title>
-      <link>https://www.foxnews.com/entertainment/denis-villeneuve-robert-pattinson-rock-star-james-bond-inner-darkness</link>
-      <guid isPermaLink="false">f3ebbbe20ddc2b39c7dce1e62e33d39c8e0e2f34</guid>
-      <pubDate>Sat, 19 Dec 2026 22:40:36 GMT</pubDate>
-      <description><![CDATA[Denis Villeneuve says Robert Pattinson's James Bond will be a "rock star" with magnetic charm, inner darkness and a hint of humor in his eyes.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream</title>
-      <link>https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream</link>
-      <guid isPermaLink="false">e3d5dd41130a1dc2c01fd58da4b7a022d1ad343a</guid>
-      <pubDate>Sat, 19 Dec 2026 22:32:26 GMT</pubDate>
-      <description><![CDATA[JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>'Pack your patience,' DOT says, as storms threaten holiday travel</title>
-      <link>https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast</link>
-      <guid isPermaLink="false">5bcfa7391895f86750ac99a6a6de5af411ae5736</guid>
-      <pubDate>Sat, 19 Dec 2026 22:31:42 GMT</pubDate>
-      <description><![CDATA[Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown</title>
-      <link>https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown</link>
-      <guid isPermaLink="false">79066e36224930aa1f6581cdf096706f1180faee</guid>
-      <pubDate>Sat, 19 Dec 2026 22:22:29 GMT</pubDate>
-      <description><![CDATA[Can James Cook make NFL history? The Buffalo Bills star has scored in 12 straight games and faces the Chicago Bears with the record on the line.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report</title>
-      <link>https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report</link>
-      <guid isPermaLink="false">3b7df43b49caed7e094a2aa86fc75ee77e488d2e</guid>
-      <pubDate>Sat, 19 Dec 2026 22:05:18 GMT</pubDate>
-      <description><![CDATA[The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>King's Christmas message to come from Highgrove for first time</title>
-      <link>https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">bbf988a44635c86b01b50e836942e6ef40ede85a</guid>
-      <pubDate>Sat, 19 Dec 2026 22:02:29 GMT</pubDate>
-      <description><![CDATA[The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Strictly Come Dancing crowns its latest winner</title>
-      <link>https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">fbb9b2774f49d10523ea344b7bdbda9c99ef4435</guid>
-      <pubDate>Sat, 19 Dec 2026 21:49:01 GMT</pubDate>
-      <description><![CDATA[The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead</title>
-      <link>https://www.foxnews.com/us/officer-wounded-shooting-near-us-air-force-academy-colorado-springs-suspected-gunman-dead</link>
-      <guid isPermaLink="false">45888dbc3bead21aac6c6a85c6c1945d65661c5d</guid>
-      <pubDate>Sat, 19 Dec 2026 21:40:06 GMT</pubDate>
-      <description><![CDATA[The Colorado Springs Police Department says a suspect died after an officer-involved shooting near the United States Air Force Academy that hurt an officer.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help</title>
-      <link>https://www.foxnews.com/media/fbi-director-kash-patel-vows-crackdown-violent-nyc-subway-offenders-urges-cities-call-trump-help</link>
-      <guid isPermaLink="false">23e22baed851d11562d0fb5209567cfc008b248e</guid>
-      <pubDate>Sat, 19 Dec 2026 21:24:26 GMT</pubDate>
-      <description><![CDATA[FBI Director Kash Patel says Operation Safe Passage will target violent subway offenders in New York City, urging major cities to request federal help.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller</title>
-      <link>https://www.foxnews.com/outkick-sports/iowa-hawkeyes-shock-tennessee-volunteers-win-drama-filled-college-football-playoff-thriller</link>
-      <guid isPermaLink="false">b1557664b53c92e5b26a2c07f6200d0f41ad3cac</guid>
-      <pubDate>Sat, 19 Dec 2026 21:21:34 GMT</pubDate>
-      <description><![CDATA[The Iowa Hawkeyes survived a wild special teams battle with the Tennessee Volunteers in Knoxville, and a Cotton Bowl date with Notre Dame now awaits.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?</title>
