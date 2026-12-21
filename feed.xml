@@ -5,28 +5,12 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:06:07 GMT</lastBuildDate>
-    <item>
-      <title>Dangerous King Tides return to the West Coast just in time for Christmas after historic Thanksgiving flooding</title>
-      <link>https://www.foxweather.com/weather-news/dangerous-king-tides-return-west-coast-just-time-christmas</link>
-      <guid isPermaLink="false">123afcdab2fccc0d974e00618cd20a4b89ab4b8d</guid>
-      <pubDate>Fri, 18 Dec 2026 15:06:07 GMT</pubDate>
-      <description><![CDATA[The West Coast is bracing for yet another round of potentially historic King Tides, which are expected to peak right around Christmas Day.]]></description>
-      <category>breaking</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: This Afternoon - Partly Sunny</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 00:06:37 GMT</pubDate>
-      <description><![CDATA[12°F. Wind  0 mph. Partly sunny. High near 12, with temperatures falling to around 4 in the afternoon. North wind around 0 mph.]]></description>
-      <category>weather</category>
-    </item>
+    <lastBuildDate>Mon, 21 Dec 2026 06:47:08 GMT</lastBuildDate>
     <item>
       <title>Anchorage Weather: Tonight - Partly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 00:06:37 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 06:47:08 GMT</pubDate>
       <description><![CDATA[1°F. Wind N 0 to 5 mph. Partly cloudy, with a low around 1. North wind 0 to 5 mph.]]></description>
       <category>weather</category>
     </item>
@@ -34,7 +18,7 @@
       <title>Anchorage Weather: Monday - Partly Sunny</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 00:06:37 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 06:47:08 GMT</pubDate>
       <description><![CDATA[14°F. Wind N 5 to 10 mph. Partly sunny, with a high near 14. North wind 5 to 10 mph.]]></description>
       <category>weather</category>
     </item>
@@ -42,16 +26,24 @@
       <title>Anchorage Weather: Monday Night - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 00:06:37 GMT</pubDate>
-      <description><![CDATA[12°F. Wind N 10 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 12. North wind around 10 mph.]]></description>
+      <pubDate>Mon, 21 Dec 2026 06:47:08 GMT</pubDate>
+      <description><![CDATA[12°F. Wind N 10 mph. A slight chance of snow after 3am. Mostly cloudy. Low around 12, with temperatures rising to around 20 overnight. North wind around 10 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Tuesday - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 00:06:37 GMT</pubDate>
+      <pubDate>Mon, 21 Dec 2026 06:47:08 GMT</pubDate>
       <description><![CDATA[26°F. Wind N 10 to 15 mph. Snow likely. Cloudy, with a high near 26. North wind 10 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Tuesday Night - Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Mon, 21 Dec 2026 06:47:08 GMT</pubDate>
+      <description><![CDATA[23°F. Wind N 5 to 15 mph. A chance of snow. Mostly cloudy, with a low around 23. North wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -263,100 +255,172 @@
       <category>local</category>
     </item>
     <item>
-      <title>Skipping one everyday food could raise your disease risk, major study warns</title>
-      <link>https://www.foxnews.com/health/skipping-one-everyday-food-could-raise-disease-risk-study-warns</link>
-      <guid isPermaLink="false">cfa52c1f0bef26e9f6129368817440e879619c00</guid>
-      <pubDate>Sun, 20 Dec 2026 23:34:50 GMT</pubDate>
-      <description><![CDATA[A major Lancet Public Health study linked low fruit intake to the largest share of diet-related disease burden, with high sodium and low whole grains as risks as well.]]></description>
+      <title>Joanne Young says she will look ex-husband in the eye at sentencing over abuse</title>
+      <link>https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">ee657f38aa2377469ae589b161cc1bf946181e89</guid>
+      <pubDate>Mon, 21 Dec 2026 06:16:59 GMT</pubDate>
+      <description><![CDATA[Philip Young and five other men will be sentenced for sexually abusing Joanne Young over 13 years.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales</title>
-      <link>https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales</link>
-      <guid isPermaLink="false">8613bec5d08c1ea38d2ac2ff4e0b0fa002d86678</guid>
-      <pubDate>Sun, 20 Dec 2026 23:32:12 GMT</pubDate>
-      <description><![CDATA[New York City real estate is seeing its busiest quarter in five years, says attorney Pierre Debbas, as affluent buyers shift cash into condos and co-ops.]]></description>
+      <title>Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92</title>
+      <link>https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">d8d183613099915069d66b7286b2600efc6ce754</guid>
+      <pubDate>Mon, 21 Dec 2026 05:35:00 GMT</pubDate>
+      <description><![CDATA[The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Debbie Dingell warns Gavin Newsom's California record won't impress voters ahead of possible 2028 launch</title>
-      <link>https://www.foxnews.com/media/debbie-dingell-warns-gavin-newsoms-california-record-wont-impress-voters-ahead-possible-2028-launch</link>
-      <guid isPermaLink="false">8108135ff037c775096ac797d695970cc9bc045a</guid>
-      <pubDate>Sun, 20 Dec 2026 23:24:49 GMT</pubDate>
-      <description><![CDATA[Rep. Debbie Dingell, D-Mich., told CNN that Gov. Gavin Newsom, D-Calif., doesn't understand politics as 2028 tensions with Rep. Ro Khanna, D-Calif., grow.]]></description>
+      <title>European investigators to arrive in Serbia to help establish cause of deadly explosion</title>
+      <link>https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">143a2ec0a7049fed27dad8577fdd73792e13fe99</guid>
+      <pubDate>Mon, 21 Dec 2026 05:14:59 GMT</pubDate>
+      <description><![CDATA[A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms</title>
-      <link>https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms</link>
-      <guid isPermaLink="false">9e631ab8eca83b88909bce9821f0d6666f447785</guid>
-      <pubDate>Sun, 20 Dec 2026 23:24:18 GMT</pubDate>
-      <description><![CDATA[Turning Point USA confirmed it removed 19 adults from AmericaFest and paid hotel rooms after protesters disrupted JD Vance's speech in Phoenix.]]></description>
+      <title>Thai police launch trafficking probe as 240 foreigners found on islands</title>
+      <link>https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">02133ddefbb7cbb63d329695212264a960bb4647</guid>
+      <pubDate>Mon, 21 Dec 2026 04:56:57 GMT</pubDate>
+      <description><![CDATA[The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses</title>
-      <link>https://www.foxnews.com/outkick-sports/three-nfl-head-coaches-hot-seat-turn-heat-higher-day-brutal-inexplicable-losses</link>
-      <guid isPermaLink="false">a729bf09ad4ccb3b6a6034b522004f9ef6ae16d9</guid>
-      <pubDate>Sun, 20 Dec 2026 23:03:48 GMT</pubDate>
-      <description><![CDATA[Dan Quinn's Commanders blew three leads to Andy Dalton and the Falcons, while Shane Steichen's Colts were eliminated by the Titans in a brutal Sunday.]]></description>
+      <title>Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92</title>
+      <link>https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92</link>
+      <guid isPermaLink="false">30d6020279d795ec5a25a03e724bd78d24771fa8</guid>
+      <pubDate>Mon, 21 Dec 2026 04:40:43 GMT</pubDate>
+      <description><![CDATA[Frankie Valli battled otosclerosis that left him nearly deaf by the late 1970s, singing live from muscle memory until 1980 surgeries restored his hearing.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning</title>
-      <link>https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning</link>
-      <guid isPermaLink="false">9d62fe89987cbf1296438aaaf61b6c3eb098ee41</guid>
-      <pubDate>Sun, 20 Dec 2026 23:02:03 GMT</pubDate>
-      <description><![CDATA[A pickup truck explosion near Tehran killed two as Iran's Fars News Agency claims it was a targeted assassination, though a governor urged caution.]]></description>
+      <title>Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North</title>
+      <link>https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north</link>
+      <guid isPermaLink="false">7b5358778a4fc513b3fd5667e384a600c2f298c8</guid>
+      <pubDate>Mon, 21 Dec 2026 04:33:01 GMT</pubDate>
+      <description><![CDATA[Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores' defense, with seven sacks harassing Kirk Cousins.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing</title>
+      <link>https://www.foxnews.com/outkick-sports/dan-quinn-belongs-hot-seat-commanders-blow-another-game-no-business-losing</link>
+      <guid isPermaLink="false">b28999457a7b33d4a85e2d8f57e2c04f6070679f</guid>
+      <pubDate>Mon, 21 Dec 2026 03:43:57 GMT</pubDate>
+      <description><![CDATA[Is it asking too much of a defensive-minded head coach to protect a seven-point lead at home against Andy Dalton with just over two minutes left?]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers</title>
+      <link>https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers</link>
+      <guid isPermaLink="false">277f466e5fa1c5f00ce21a839689d75523fcb76f</guid>
+      <pubDate>Mon, 21 Dec 2026 03:40:50 GMT</pubDate>
+      <description><![CDATA[Micah Parsons refused to call Caleb Williams the best QB he's faced this year, pointing instead to Josh Allen and the Packers' recent loss to the Bills.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'</title>
+      <link>https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon</link>
+      <guid isPermaLink="false">d29a66ed381dd632f109a9337aac092340a6f0ea</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:48 GMT</pubDate>
+      <description><![CDATA[One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>California mayoral hopeful who touted election safeguards jailed after lying about where she lived</title>
+      <link>https://www.foxnews.com/us/california-mayoral-hopeful-who-touted-election-safeguards-jailed-after-lying-about-where-she-lived</link>
+      <guid isPermaLink="false">83e7d25becccb4ccbb9dfca6350f7ac24e4f5e24</guid>
+      <pubDate>Mon, 21 Dec 2026 03:07:32 GMT</pubDate>
+      <description><![CDATA[Gaea Edde Powell claimed a false Arroyo Grande address to run for mayor, then told her trial she would "do it again the exact same way," prosecutors said.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Stanford student charged with rape is back in class - many on campus want to know why</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">ddca3d90a04e8cc05ecf86d5ee598b67c7fbadc9</guid>
+      <pubDate>Mon, 21 Dec 2026 02:48:47 GMT</pubDate>
+      <description><![CDATA[It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Senate unanimously approves rule banning senator-staffer relationships</title>
+      <link>https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships</link>
+      <guid isPermaLink="false">430a1c0eecd27350a83c2caccfc5ca235c1aaa68</guid>
+      <pubDate>Mon, 21 Dec 2026 02:30:57 GMT</pubDate>
+      <description><![CDATA[Sens. Katie Britt and Adam Schiff won unanimous Senate approval for new rules banning senators from sexual relationships with staffers, interns and fellows.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding</title>
+      <link>https://www.foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding</link>
+      <guid isPermaLink="false">3a56be290df73df281073fe310195aa9e28103cf</guid>
+      <pubDate>Mon, 21 Dec 2026 02:30:40 GMT</pubDate>
+      <description><![CDATA[A powerful Christmas week storm is set to snarl travel across more than 35 states, bringing snow to the Plains and Midwest, severe weather and a flash flood risk across the Deep South, and heavy rain along the East Coast.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping</title>
-      <link>https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping</link>
-      <guid isPermaLink="false">b6f6a062a3237cca2f24c5f00be3a57de9e23e02</guid>
-      <pubDate>Sun, 20 Dec 2026 22:35:32 GMT</pubDate>
-      <description><![CDATA[Four men face charges after Carey Vinson was shot while camping along Florida's Blackwater River, as the FDLE launches an independent investigation.]]></description>
+      <title>Jerry Jones should make Mike Tomlin an offer he can’t refuse after another wasted Cowboys season</title>
+      <link>https://www.foxnews.com/outkick-sports/jerry-jones-make-mike-tomlin-offer-cant-refuse-wasted-cowboys-season</link>
+      <guid isPermaLink="false">4c929f39b4f59329d1b69f5d5415de4baa5fc91a</guid>
+      <pubDate>Mon, 21 Dec 2026 02:11:02 GMT</pubDate>
+      <description><![CDATA[Jerry Jones could make Mike Tomlin the NFL’s highest-paid coach, but what happens the first time the two disagree about who should play for the Cowboys?]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says</title>
-      <link>https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">daffa6237b6b9bc5d7b7853527957c18f015a00c</guid>
-      <pubDate>Sun, 20 Dec 2026 22:19:15 GMT</pubDate>
-      <description><![CDATA[Services across the bridge have been suspended as officials inspect the structure for damage.]]></description>
+      <title>Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules</title>
+      <link>https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">133f4f7fe2697aa32e011eb258772cbe50c318bb</guid>
+      <pubDate>Mon, 21 Dec 2026 02:10:32 GMT</pubDate>
+      <description><![CDATA[William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season</title>
-      <link>https://www.foxnews.com/outkick-sports/protect-college-sports-act-set-pass-2028-2027-mad-dash-last-true-wild-west-season</link>
-      <guid isPermaLink="false">3cdae83a46e935af86c7890aa7b0a210cc169fc2</guid>
-      <pubDate>Sun, 20 Dec 2026 22:13:16 GMT</pubDate>
-      <description><![CDATA[President Donald Trump now holds the keys to the Protect College Sports Act, and college football's last unregulated NIL offseason before 2028 looms.]]></description>
+      <title>US braces for storm that could bring Christmas travel disruption</title>
+      <link>https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">36ad2babf583ab721d7b0ed7f477c0adde7e968a</guid>
+      <pubDate>Mon, 21 Dec 2026 02:09:25 GMT</pubDate>
+      <description><![CDATA[Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims</title>
+      <link>https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims</link>
+      <guid isPermaLink="false">61e726eaa4b3c725c3bda63e86c013c8180d9439</guid>
+      <pubDate>Mon, 21 Dec 2026 01:51:23 GMT</pubDate>
+      <description><![CDATA[U.S. Central Command says 122 ships have cleared its Iran blockade on humanitarian grounds as Washington and Tehran clash over food and medicine access.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center</title>
-      <link>https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center</link>
-      <guid isPermaLink="false">abebff2ea0eaf2adf7bc137d59a51ddfdebc51f2</guid>
-      <pubDate>Sun, 20 Dec 2026 21:55:45 GMT</pubDate>
-      <description><![CDATA[Graham Grady, who leads the push to rename Jackson Park for Jesse Jackson, chairs a foundation that gave $1 million to the Obama Presidential Center.]]></description>
+      <title>Young cop killed by suspected DUI driver while responding to another DUI days before Christmas: police</title>
+      <link>https://www.foxnews.com/us/young-cop-killed-suspected-dui-driver-while-responding-another-dui-days-before-christmas-police</link>
+      <guid isPermaLink="false">0db58841c6b709e0aed9e85c768339dd397bc4c3</guid>
+      <pubDate>Mon, 21 Dec 2026 01:29:57 GMT</pubDate>
+      <description><![CDATA[Investigators are probing whether the Tesla that struck California Highway Patrol Officer Karson Wheeler was in self-driving mode, with heavy fog a factor.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Iowa's win over Tennessee is the latest final straw for Paul Finebaum's SEC-ESPN's marketing campaign</title>
-      <link>https://www.foxnews.com/outkick-sports/iowas-win-tennessee-latest-final-straw-paul-finebaums-sec-espn-marketing-campaign</link>
-      <guid isPermaLink="false">6035ece58b7c95e0fe7e3dd7f33d80a20bdeeecc</guid>
-      <pubDate>Sun, 20 Dec 2026 21:25:23 GMT</pubDate>
-      <description><![CDATA[Paul Finebaum declared the Big Ten would be done at 3:30, blasting Curt Cignetti before Iowa and Tennessee met in a College Football Playoff clash.]]></description>
+      <title>Drug-carrying drones leave India's Punjab gripped by fear and addiction</title>
+      <link>https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">c9413b14385bd60c18263b6f905061b4c7bff524</guid>
+      <pubDate>Mon, 21 Dec 2026 00:12:22 GMT</pubDate>
+      <description><![CDATA[As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
-      <link>https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1275fdb724419397a1f141dba46f74c7d5a9b944</guid>
-      <pubDate>Sun, 20 Dec 2026 21:06:14 GMT</pubDate>
-      <description><![CDATA[The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.]]></description>
+      <title>Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them</title>
+      <link>https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai</link>
+      <guid isPermaLink="false">5bd765f23ee3a7a3b425f8fcafe42b262ea99e1a</guid>
+      <pubDate>Mon, 21 Dec 2026 00:08:55 GMT</pubDate>
+      <description><![CDATA[The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.]]></description>
       <category>world</category>
+    </item>
+    <item>
+      <title>Watch: Tomasz Schafernaker presents his last forecast for BBC</title>
+      <link>https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">0f28758e803989a69ba852b66f60b4bad95b1ce6</guid>
+      <pubDate>Sun, 20 Dec 2026 23:52:22 GMT</pubDate>
+      <description><![CDATA[Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.]]></description>
+      <category>weather</category>
     </item>
     <item>
       <title>Christmas week storm begins in West with feet of snow possible as 35+ states brace for impacts</title>
@@ -365,70 +429,6 @@
       <pubDate>Sun, 20 Dec 2026 20:34:56 GMT</pubDate>
       <description><![CDATA[A sprawling Christmas week storm is getting underway in the Pacific Northwest, where up to 3 feet of snow could pile up in parts of Washington’s Cascades and make travel nearly impossible through some mountain passes.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Miami Hurricanes receiver Cooper Barkate went viral exchanging looks on sideline with female staffer</title>
-      <link>https://www.foxnews.com/outkick-sports/miami-hurricanes-receiver-cooper-barkate-went-viral-exchanging-looks-sideline-female-staffer</link>
-      <guid isPermaLink="false">76f3d88847eba83e38618fbc191873681a13babb</guid>
-      <pubDate>Sun, 20 Dec 2026 20:08:06 GMT</pubDate>
-      <description><![CDATA[Cooper Barkate had six catches and a score in Miami Hurricanes' double overtime College Football Playoff win, but his sideline moment is going viral.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>John Harbaugh goes from saint to sinner with a profane sideline outburst following a questionable penalty</title>
-      <link>https://www.foxnews.com/outkick-sports/john-harbaugh-goes-saint-sinner-profane-sideline-outburst-following-questionable-penalty</link>
-      <guid isPermaLink="false">c3749e33529719765729aec79f991c5007e6beb7</guid>
-      <pubDate>Sun, 20 Dec 2026 19:48:54 GMT</pubDate>
-      <description><![CDATA[Giants coach John Harbaugh unleashed a profane sideline rant at officials after a questionable Deonte Banks penalty extended a Browns drive.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul</title>
-      <link>https://www.foxnews.com/media/martin-scorsese-saints-returns-new-episodes-st-christopher-st-paul</link>
-      <guid isPermaLink="false">fae17d6f5613cee3ef2cc0e45cba5b3260d2a373</guid>
-      <pubDate>Sun, 20 Dec 2026 19:37:42 GMT</pubDate>
-      <description><![CDATA[Martin Scorsese's "The Saints" returns for Season 3 with new episodes on Saint Christopher and Paul the Apostle as Advent episodes arrive.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>One simple weekly habit could cut dementia risk by up to 67%, study finds</title>
-      <link>https://www.foxnews.com/health/one-simple-weekly-habit-could-cut-dementia-risk-up-67-study-finds</link>
-      <guid isPermaLink="false">44fbd8b732d13e31b573573bd2012300a0a1ff0a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:08:23 GMT</pubDate>
-      <description><![CDATA[Cooking at home just once a week may cut dementia risk by 25% for older adults, a Japan study finds, with experts citing brain health and social benefits.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now</title>
-      <link>https://www.foxnews.com/entertainment/home-alone-sequel-macaulay-culkin-works-where-original-cast-now</link>
-      <guid isPermaLink="false">db7933ab3e4f7994075f1e6890055852c5e3c701</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 GMT</pubDate>
-      <description><![CDATA[Macaulay Culkin is reportedly returning as Kevin McCallister in a Home Alone sequel from Seth Rogen and Evan Goldberg at Disney and 20th Century Studios.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>MJF captures AEW world title for 4th time, Jon Moxley delivers pointed promo at Worlds End</title>
-      <link>https://www.foxnews.com/outkick-sports/mjf-captures-aew-world-title-4th-time-jon-moxley-delivers-pointed-promo-worlds-end</link>
-      <guid isPermaLink="false">662a31c237ebd6298db182c2f3edf1a9524e6c5e</guid>
-      <pubDate>Sun, 20 Dec 2026 18:45:01 GMT</pubDate>
-      <description><![CDATA[MJF bloodied Kyle Fletcher in a brutal ladder war at AEW Worlds End, using mind games and a tombstone piledriver to capture the AEW World Championship.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails</title>
-      <link>https://www.foxnews.com/entertainment/timothee-chalamet-drops-f-bomb-saturday-night-live-unscripted-plea-ai-guardrails</link>
-      <guid isPermaLink="false">95881bb3f09cff182dd7358d3797653fa48606bc</guid>
-      <pubDate>Sun, 20 Dec 2026 18:32:18 GMT</pubDate>
-      <description><![CDATA[Timothée Chalamet went off-script during Saturday Night Live's goodnights, demanding AI guardrails before dropping an uncensored F-bomb live on air.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Tens of thousands of Hezbollah supporters stage mass protest in central Beirut</title>
-      <link>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">0f99f101285dc6249e8a5febc53c66180455834e</guid>
-      <pubDate>Sun, 20 Dec 2026 17:57:08 GMT</pubDate>
-      <description><![CDATA[The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Virginia highway partially reopens after massive rockslide flips cars, with weeks of repairs ahead</title>
