@@ -5,20 +5,12 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:24:47 GMT</lastBuildDate>
-    <item>
-      <title>Anchorage Weather: Today - Patchy Freezing Fog then Partly Sunny</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 23:24:47 GMT</pubDate>
-      <description><![CDATA[12°F. Wind N 10 mph. Patchy freezing fog before noon. Partly sunny, with a high near 12. North wind around 10 mph, with gusts as high as 20 mph.]]></description>
-      <category>weather</category>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 05:17:49 GMT</lastBuildDate>
     <item>
       <title>Anchorage Weather: Tonight - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 23:24:47 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:17:49 GMT</pubDate>
       <description><![CDATA[11°F. Wind N 10 mph. A slight chance of snow after 3am. Mostly cloudy. Low around 11, with temperatures rising to around 22 overnight. North wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
@@ -26,25 +18,57 @@
       <title>Anchorage Weather: Tuesday - Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 23:24:47 GMT</pubDate>
-      <description><![CDATA[26°F. Wind N 10 to 15 mph. Snow. Cloudy, with a high near 26. North wind 10 to 15 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:17:49 GMT</pubDate>
+      <description><![CDATA[26°F. Wind N 10 to 15 mph. Snow. Cloudy, with a high near 26. North wind 10 to 15 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Tuesday Night - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 23:24:47 GMT</pubDate>
-      <description><![CDATA[23°F. Wind N 5 to 15 mph. A chance of snow. Mostly cloudy, with a low around 23. North wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%.]]></description>
+      <pubDate>Tue, 22 Dec 2026 05:17:49 GMT</pubDate>
+      <description><![CDATA[23°F. Wind N 5 to 10 mph. A chance of snow. Mostly cloudy, with a low around 23. North wind 5 to 10 mph. Chance of precipitation is 50%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Wednesday - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Mon, 21 Dec 2026 23:24:47 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:17:49 GMT</pubDate>
       <description><![CDATA[28°F. Wind N 10 to 15 mph. A chance of snow. Mostly cloudy, with a high near 28. North wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 50%.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Wednesday Night - Light Snow Likely</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Tue, 22 Dec 2026 05:17:49 GMT</pubDate>
+      <description><![CDATA[22°F. Wind E 5 to 10 mph. Snow likely before 3am. Mostly cloudy, with a low around 22. East wind 5 to 10 mph. Chance of precipitation is 60%.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Newscast – Monday, Dec. 21, 2026</title>
+      <link>https://feeds.ktoo.org/link/20427/17574728/newscast-monday-dec-21-2026</link>
+      <guid isPermaLink="false">b5081d4d8a45dc54fe86d06d9fb5a10a81e84e15</guid>
+      <pubDate>Tue, 22 Dec 2026 01:57:38 GMT</pubDate>
+      <description><![CDATA[In this newscast: A fire in a Mendenhall Valley apartment complex yesterday morning displaced six households; Multiple flights between Juneau and Seattle were cancelled or significantly delayed last night and this morning as a major snowstorm hit the Pacific Northwest; The University of Alaska Southeast announced last week the launch of four new apprenticeship pathways for educators in Alaska; One artist has quietly made it her mission to create a custom logbook for each of Juneau's public use cabins so visitors can leave notes inspired by their stay; Clean water advocates say a proposed settlement between the federal government and Carnival Corp. over thousands of alleged environmental violations is too weak and is unlikely to bring real change]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Alaska gets temporary reprieve from work requirement for Medicaid recipients</title>
+      <link>https://alaskabeacon.com/2026/12/21/alaska-gets-temporary-reprieve-from-work-requirement-for-medicaid-recipients/</link>
+      <guid isPermaLink="false">3473af6f49077e4d8a01f10a53958a3258ee92f4</guid>
+      <pubDate>Tue, 22 Dec 2026 01:22:25 GMT</pubDate>
+      <description><![CDATA[Alaska Medicaid recipients will not have to comply with a new federal work requirement until July 1 at the earliest, the state Department of Health announced on Monday. The federal Centers for Medicare and Medicaid Services has approved the state’s request for an exemption to the work requirement, which was included in the sweeping tax […]]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Commentary: What comes next for Edgecumbe under JKT?</title>
+      <link>https://alaskabeacon.com/2026/12/21/what-comes-next-for-edgecumbe-under-jkt/</link>
+      <guid isPermaLink="false">fab7060ebb361acbfc7e4737d1696e917f80bdf3</guid>
+      <pubDate>Tue, 22 Dec 2026 01:21:37 GMT</pubDate>
+      <description><![CDATA[As Mount Edgecumbe High School students head out for Christmas break, returning to more than 100 rural communities, cities and towns across Alaska, one question is on their minds: What comes next for Edgecumbe under new Gov. Jonathan Kreiss-Tomkins? I’m a junior at Mt. Edgecumbe High School from Koyuk, Alaska, in the Bering Straits Region. […]]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Latest state data indicates Alaska’s population will decline over next 30 years</title>
@@ -199,36 +223,116 @@
       <category>local</category>
     </item>
     <item>
-      <title>Salmon scarcity on the Yukon River can expose Alaskans to mercury</title>
-      <link>https://alaskabeacon.com/2026/12/18/salmon-scarcity-on-the-yukon-river-can-expose-alaskans-to-mercury/</link>
-      <guid isPermaLink="false">670ed8a689f4e527bc77943b8d229531165928cc</guid>
-      <pubDate>Sat, 19 Dec 2026 00:39:18 GMT</pubDate>
-      <description><![CDATA[Poor salmon runs on the Yukon River have caused multiple hardships for the river communities that rely on those fish for sustenance and culture. Now there is another negative impact to consider, according to a new study: exposure to mercury. As Yukon River residents who normally rely on salmon switch to pike and burbot, they […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>OPINION: Juneau needs more housing — are we willing to make the room for it?</title>
-      <link>https://www.juneauempire.com/2026/12/18/opinion-juneau-needs-more-housing-are-we-willing-to-make-the-room-for-it/</link>
-      <guid isPermaLink="false">e8488f5ad85e40ba282779f739f67b0aae8b5ad3</guid>
-      <pubDate>Sat, 19 Dec 2026 00:30:00 GMT</pubDate>
-      <description><![CDATA[Every few months, the same scene plays out in a Juneau meeting room. A parcel of land is proposed for rezoning so that someday, maybe, more people could live on it. Neighbors line up at the microphone. They are polite, informed and worried about eagle nests, loss of trees, road access, drainage and snow. The commission listens. But, then the conversation about where Juneau’s next generation of residents or new arrivals will live is buried in a never-ending schedule of hearings and, ultimately, is quietly deferred.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Juneau’s tourism task force approves 46 recommendations for CBJ</title>
-      <link>https://www.juneauempire.com/2026/12/18/juneaus-tourism-task-force-approves-46-recommendations-for-cbj/</link>
-      <guid isPermaLink="false">714374d0f084ad4800be96b928939af9c49641be</guid>
-      <pubDate>Fri, 18 Dec 2026 23:30:00 GMT</pubDate>
-      <description><![CDATA[VITF 2.0 seeks a healtheir tourism industry in its final 2026 meeting]]></description>
-      <category>local</category>
-    </item>
-    <item>
       <title>Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast</title>
       <link>https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast</link>
       <guid isPermaLink="false">fed34b193427543122b9f1047b1e7e8f3271e5ca</guid>
       <pubDate>Tue, 22 Dec 2026 13:00:15 GMT</pubDate>
       <description><![CDATA[Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Mahmood's immigration rules threaten future of science in UK, academics warn</title>
+      <link>https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">fdbc54c682758dad732c5de6674c1710a29b2ef6</guid>
+      <pubDate>Tue, 22 Dec 2026 05:06:48 GMT</pubDate>
+      <description><![CDATA[More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Troy Aikman's Hall of Fame jab steals the show before Tommy DeVito stuns the Chiefs 23-20</title>
+      <link>https://www.foxnews.com/outkick-sports/troy-aikman-hall-of-fame-jab-steals-show-tommy-devito-stuns-chiefs-23-20</link>
+      <guid isPermaLink="false">307675a3c66fa69ad5185cea1c2419352ba08448</guid>
+      <pubDate>Tue, 22 Dec 2026 04:58:49 GMT</pubDate>
+      <description><![CDATA[The ESPN MNF crew traded icy on-air barbs as Tommy DeVito's late touchdown pass lifted the Patriots past the Chiefs in a Week 15 thriller at Arrowhead.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge</title>
+      <link>https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge</link>
+      <guid isPermaLink="false">7852fce1fd9e2530e94788621ffdb05f79f208fa</guid>
+      <pubDate>Tue, 22 Dec 2026 04:20:55 GMT</pubDate>
+      <description><![CDATA[Susan B. Anthony Pro-Life America launched an Iowa voter pledge demanding 2028 GOP hopefuls back abortion restrictions to reach the White House.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Hundreds of thousands lose power in US as winter storm threatens Christmas travel</title>
+      <link>https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">36ad2babf583ab721d7b0ed7f477c0adde7e968a</guid>
+      <pubDate>Tue, 22 Dec 2026 03:36:05 GMT</pubDate>
+      <description><![CDATA[More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Seattle's only downtown hardware store to close before Christmas after 'growing concern' for safety</title>
+      <link>https://www.foxnews.com/media/seattles-downtown-hardware-store-close-christmas-growing-concern-safety</link>
+      <guid isPermaLink="false">66f3363b6828a9679f7ab7a6fce8575f3f29d5cd</guid>
+      <pubDate>Tue, 22 Dec 2026 03:33:24 GMT</pubDate>
+      <description><![CDATA[Hero Ace Hardware, downtown Seattle's last hardware store, will close Dec. 23 as owner Tyler Myers cites high operational costs and employee safety concerns.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>CEO touts SpaceX shares landing in kids’ Trump accounts as ‘Capitalism 2.0’</title>
+      <link>https://www.foxnews.com/media/ceo-touts-spacex-shares-landing-kids-trump-accounts-capitalism-2-0</link>
+      <guid isPermaLink="false">c9bb45f2fdd9f23bc66958767289fb41e37ed7d1</guid>
+      <pubDate>Tue, 22 Dec 2026 03:24:31 GMT</pubDate>
+      <description><![CDATA[Altimeter Capital CEO Brad Gerstner calls setup of nearly 70 million Trump accounts, SpaceX investment historic]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>ESPN, Caitlin Clark ignored the Stephanie White firing during Monday Night Football pregame show</title>
+      <link>https://www.foxnews.com/outkick-sports/espn-caitlin-clark-ignored-stephanie-white-firing-monday-night-football-pregame-show</link>
+      <guid isPermaLink="false">82b90d23b337741b1c82f3ffce4d1ac38c3d3aad</guid>
+      <pubDate>Tue, 22 Dec 2026 03:07:53 GMT</pubDate>
+      <description><![CDATA[Caitlin Clark joined ESPN's Monday Night Football pregame in a Santa-themed Nike "Sea of Red" shoe bit, but no one asked about Stephanie White's firing.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'</title>
+      <link>https://www.foxnews.com/us/judge-rips-father-who-received-max-sentence-burning-3-year-old-you-die-prison</link>
+      <guid isPermaLink="false">196f5aace1f50df3c731419af619494fdd927964</guid>
+      <pubDate>Tue, 22 Dec 2026 02:49:20 GMT</pubDate>
+      <description><![CDATA[Joshua Bennett Dornellas got life plus 155 years in Georgia for kidnapping his son and setting the truck on fire with the boy trapped inside.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’</title>
+      <link>https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun</link>
+      <guid isPermaLink="false">7892260d3191757332bc1dc6609a686ac1c575a1</guid>
+      <pubDate>Tue, 22 Dec 2026 02:48:56 GMT</pubDate>
+      <description><![CDATA[Anthropic's San Francisco-based AI giant revised Claude's constitution to seek dignity, love and meaning, igniting backlash over machine sentience.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Taylor Swift hides after Patrick Mahomes' pass to Travis Kelce bounces off tight end's helmet</title>
+      <link>https://www.foxnews.com/outkick-sports/taylor-swift-hides-patrick-mahomes-pass-travis-kelce-bounces-tight-end-helmet</link>
+      <guid isPermaLink="false">54907c4798a8d3e6cca099308bc417ff84be95fe</guid>
+      <pubDate>Tue, 22 Dec 2026 02:25:01 GMT</pubDate>
+      <description><![CDATA[Taylor Swift appeared to let out an emphatic sigh at Arrowhead Stadium after a Mahomes pass bounced off Travis Kelce's helmet against the Patriots.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office</title>
+      <link>https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office</link>
+      <guid isPermaLink="false">27536044e69dc0d379e60b72a40319d69f4f5497</guid>
+      <pubDate>Tue, 22 Dec 2026 01:48:54 GMT</pubDate>
+      <description><![CDATA[Kentucky Democrat Kenya Wade says she was unaware of her October court date before her arrest on a traffic warrant in Louisville, weeks before taking office.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'</title>
+      <link>https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">fdc92c62b379e0b32d872e738e36bbc5581695bd</guid>
+      <pubDate>Tue, 22 Dec 2026 01:42:32 GMT</pubDate>
+      <description><![CDATA[Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Routine baby checks carried out by less qualified staff in parts of England, analysis finds</title>
+      <link>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">f221f6e9591fa2e04929f9eeb3d8c5e0f64a4e33</guid>
+      <pubDate>Tue, 22 Dec 2026 00:08:36 GMT</pubDate>
+      <description><![CDATA[Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.]]></description>
+      <category>world</category>
     </item>
     <item>
       <title>Why Canada is asking citizens to keep cash on hand</title>
@@ -255,6 +359,14 @@
       <category>world</category>
     </item>
     <item>
+      <title>OpenAI shuts down AI model after it created virtual world for 'wedding'</title>
+      <link>https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">1d5a3701ea470a4d0b92e715fcec318c32820811</guid>
+      <pubDate>Mon, 21 Dec 2026 22:46:57 GMT</pubDate>
+      <description><![CDATA[The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.]]></description>
+      <category>world</category>
+    </item>
+    <item>
       <title>Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace</title>
       <link>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">7f0886fbf0209e91b0a0e22dcae9bfe26e6e8ee8</guid>
@@ -271,78 +383,6 @@
       <category>world</category>
     </item>
     <item>
-      <title>Nike terminates NBA Legend Kevin Durant's lifetime partnership in shocking move: report</title>
-      <link>https://www.foxnews.com/outkick-sports/nike-terminates-nba-legend-kevin-durant-lifetime-partnership-shocking-move-report</link>
-      <guid isPermaLink="false">e2f6dd7432f518b682837b5011224abf4f93543a</guid>
-      <pubDate>Mon, 21 Dec 2026 22:39:49 GMT</pubDate>
-      <description><![CDATA[Nike allegedly cut ties with NBA superstar Kevin Durant over his investment in Futures League, a direct competitor of Nike's youth basketball leagues]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill</title>
-      <link>https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill</link>
-      <guid isPermaLink="false">b2a136a8be46a4b6d2548c604618cbfa7281acb1</guid>
-      <pubDate>Mon, 21 Dec 2026 22:29:58 GMT</pubDate>
-      <description><![CDATA[The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts</title>
-      <link>https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts</link>
-      <guid isPermaLink="false">f77f1adf95dfe8635da6a7c81c5c5fa2590b970b</guid>
-      <pubDate>Mon, 21 Dec 2026 22:22:03 GMT</pubDate>
-      <description><![CDATA[Rep. Lauren Boebert of Colorado announced she would be leaving Congress immediately, stepping down days before her term was sent to end.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Hazing scandal rocks Boston College as 'thorough' investigation leads to men's hockey team suspension</title>
-      <link>https://www.foxnews.com/outkick-sports/hazing-scandal-rocks-boston-college-thorough-investigation-leads-mens-hockey-team-suspension</link>
-      <guid isPermaLink="false">04de8b799ada8d13e5b4b55ab5424b54dc15833e</guid>
-      <pubDate>Mon, 21 Dec 2026 22:19:56 GMT</pubDate>
-      <description><![CDATA[Boston College suspended its men's hockey team through Jan. 9 after a hazing investigation, with sanctions and mandated anti-hazing training.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation</title>
-      <link>https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation</link>
-      <guid isPermaLink="false">7ad73a8217665c4f82193077e3f8f3ec4e4995ae</guid>
-      <pubDate>Mon, 21 Dec 2026 22:14:44 GMT</pubDate>
-      <description><![CDATA[Benjamin Netanyahu warns Iran is stalling to build weapons of mass destruction as the Revolutionary Guard plans an operation to break the U.S. blockade.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>SpaceX successfully catches booster after Starship rocket launch</title>
-      <link>https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9c9fb2d64fe20750db00ba0ff8333f572293b538</guid>
-      <pubDate>Mon, 21 Dec 2026 22:13:31 GMT</pubDate>
-      <description><![CDATA[The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car</title>
-      <link>https://www.foxnews.com/outkick-sports/two-tickets-eagles-christmas-eve-game-cost-less-linc-charges-park-car</link>
-      <guid isPermaLink="false">81de6df7025930f5b32da9400a15f030f123dc91</guid>
-      <pubDate>Mon, 21 Dec 2026 22:12:51 GMT</pubDate>
-      <description><![CDATA[If your buddy offers to buy both tickets to the Eagles’ Christmas Eve game as long as you pay for parking, he’s already done the math and you probably should, too.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration</title>
-      <link>https://www.foxnews.com/politics/dsa-breaks-mamdani-teaming-fascist-trump-tackle-subway-crime-cites-mass-incarceration</link>
-      <guid isPermaLink="false">075d01111aae93a9c93b560658f188102e9190f2</guid>
-      <pubDate>Mon, 21 Dec 2026 22:09:13 GMT</pubDate>
-      <description><![CDATA[The Democratic Socialists of America slam Zohran Mamdani and Kathy Hochul for teaming with the Trump administration on targeting repeat subway offenders.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown</title>
-      <link>https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown</link>
-      <guid isPermaLink="false">5c3a41f2352027824757320f7eca03eaa13a6ae0</guid>
-      <pubDate>Mon, 21 Dec 2026 22:03:14 GMT</pubDate>
-      <description><![CDATA[The Islamic Republic faces day 30 of a truckers' strike blanketing 30 cities, as Scott Bessent voices solidarity and labor unrest spreads nationwide.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>Five things to know about the powerful Christmas week storm</title>
       <link>https://www.foxweather.com/weather-news/five-things-know-about-christmas-week-storm</link>
       <guid isPermaLink="false">f9951465c9aa6fff72894006f61310b769766a75</guid>
@@ -351,52 +391,12 @@
       <category>weather</category>
     </item>
     <item>
-      <title>Man City appeal hearing concludes with outcome expected in January</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">82630f12602d297b83e016f87382cc9d7a57ca3e</guid>
-      <pubDate>Mon, 21 Dec 2026 21:09:37 GMT</pubDate>
-      <description><![CDATA[Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans</title>
       <link>https://www.foxweather.com/weather-news/timeline-christmas-week-storm-disrupt-holiday-plans</link>
       <guid isPermaLink="false">4c901604a68598fc668d116161569dca3d02510a</guid>
       <pubDate>Mon, 21 Dec 2026 20:39:21 GMT</pubDate>
       <description><![CDATA[Holiday plans could start rocky as a swath of storms has begun sweeping across the country, with little chance of slowing down through the holiday.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>2026: The images that stayed with us</title>
-      <link>https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us</link>
-      <guid isPermaLink="false">98341bb973eb981cc8101db4974057cf01446e65</guid>
-      <pubDate>Mon, 21 Dec 2026 20:36:21 GMT</pubDate>
-      <description><![CDATA[From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>The lawsuits are starting. When could we see more Epstein files?</title>
-      <link>https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files</link>
-      <guid isPermaLink="false">ddffa772a69f0549244ed73d209a8141b3f7d9af</guid>
-      <pubDate>Mon, 21 Dec 2026 20:23:58 GMT</pubDate>
-      <description><![CDATA[Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life</title>
-      <link>https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9694764fac09f4bf3cd9bbcbd4f616e5bfdb890d</guid>
-      <pubDate>Mon, 21 Dec 2026 19:25:27 GMT</pubDate>
-      <description><![CDATA[Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Two polar bears killed in Iceland after rare sighting in country</title>
-      <link>https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">da43421a02504898adbd4dce5c20a5e6dcfa088b</guid>
-      <pubDate>Mon, 21 Dec 2026 18:58:37 GMT</pubDate>
-      <description><![CDATA[The animals, thought to be mother and cub, were shot as they were "unpredictable predators", police said.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Christmas Eve cooldown to bring below-average temperatures to nearly 160 million Americans</title>
