@@ -5,46 +5,70 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:56:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:29:46 GMT</lastBuildDate>
     <item>
-      <title>Anchorage Weather: Tonight - Mostly Cloudy then Chance Light Snow</title>
+      <title>From historic storms to record extremes, 10 weather events that defined 2026</title>
+      <link>https://www.foxweather.com/weather-news/look-back-significant-weather-events-during-2026</link>
+      <guid isPermaLink="false">5f1058acd11d32113ce4b6002afaa0a425623c22</guid>
+      <pubDate>Wed, 30 Dec 2026 16:29:46 GMT</pubDate>
+      <description><![CDATA[From historic storms to record-breaking extremes, 2026 delivered a year of unforgettable weather. As 2027 approaches, we look back at 10 of the year’s most significant weather events.]]></description>
+      <category>breaking</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Today - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 08:56:06 GMT</pubDate>
-      <description><![CDATA[7°F. Wind NE 0 to 5 mph. A chance of snow after 3am. Mostly cloudy, with a low around 7. Northeast wind 0 to 5 mph. Chance of precipitation is 30%.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:48:05 GMT</pubDate>
+      <description><![CDATA[15°F. Wind N 0 to 5 mph. Snow likely. Cloudy, with a high near 15. North wind 0 to 5 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Wednesday - Light Snow Likely</title>
+      <title>Anchorage Weather: Tonight - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 08:56:06 GMT</pubDate>
-      <description><![CDATA[15°F. Wind NE 0 to 5 mph. Snow likely. Cloudy, with a high near 15. Northeast wind 0 to 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:48:05 GMT</pubDate>
+      <description><![CDATA[7°F. Wind N 5 mph. A chance of snow. Mostly cloudy, with a low around 7. North wind around 5 mph. Chance of precipitation is 30%.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Wednesday Night - Chance Light Snow then Mostly Cloudy</title>
+      <title>Anchorage Weather: Thursday - Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 08:56:06 GMT</pubDate>
-      <description><![CDATA[11°F. Wind N 5 mph. A chance of snow before 9pm. Mostly cloudy, with a low around 11. North wind around 5 mph. Chance of precipitation is 30%.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Thursday - Slight Chance Light Snow</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 08:56:06 GMT</pubDate>
-      <description><![CDATA[16°F. Wind NE 5 mph. A slight chance of snow after 9am. Mostly cloudy, with a high near 16. Northeast wind around 5 mph.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:48:05 GMT</pubDate>
+      <description><![CDATA[15°F. Wind N 5 mph. A chance of snow before 3pm. Mostly cloudy, with a high near 15. North wind around 5 mph. Chance of precipitation is 50%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Thursday Night - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 08:56:06 GMT</pubDate>
-      <description><![CDATA[16°F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 16. Northeast wind around 5 mph.]]></description>
+      <pubDate>Wed, 30 Dec 2026 16:48:05 GMT</pubDate>
+      <description><![CDATA[12°F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 12. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: New Year's Day - Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Wed, 30 Dec 2026 16:48:05 GMT</pubDate>
+      <description><![CDATA[23°F. Wind NE 5 mph. A slight chance of snow. Partly sunny, with a high near 23. Northeast wind around 5 mph.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Austerity and windfalls: A look back at Alaska’s top education stories in 2026</title>
+      <link>https://alaskabeacon.com/2026/12/30/austerity-and-windfalls-a-look-back-at-alaskas-top-education-stories-in-2026/</link>
+      <guid isPermaLink="false">970f12cefbb27b46d4e7a1af05909419d29332b5</guid>
+      <pubDate>Wed, 30 Dec 2026 14:30:18 GMT</pubDate>
+      <description><![CDATA[After years of austerity funding for Alaska’s public education system, districts grappled with severe budget cuts resulting in a record number of school closures across the state and a wave of disenrollments at the state-run boarding school, Mt. Edgecumbe High School. The advent of the U.S. war on Iran in February brought a surge in […]]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>‘Our kids want help’: Kenai Peninsula adults urged to intervene sooner</title>
+      <link>https://www.homernews.com/2026/12/30/our-kids-want-help-kenai-peninsula-adults-urged-to-intervene-sooner/</link>
+      <guid isPermaLink="false">1a405a9c033a7331d01990e75277af1a4bc7744a</guid>
+      <pubDate>Wed, 30 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[Homer, Seward coalitions stress early mental health support amid funding cuts]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Trump threatens more US strikes against Cuba as Dems slam overnight attack</title>
@@ -175,196 +199,172 @@
       <category>local</category>
     </item>
     <item>
-      <title>I Went to the Woods: Ode to tendons</title>
-      <link>https://www.juneauempire.com/2026/12/26/i-went-to-the-woods-ode-to-tendons/</link>
-      <guid isPermaLink="false">64f25ae86b2c71e7cc06f6f0ef96dddb0f521667</guid>
-      <pubDate>Sat, 26 Dec 2026 15:30:00 GMT</pubDate>
-      <description><![CDATA[I was talking to a friend about the hunting season and the conversation took on a general, recap tone. Interactions with fellow hunters sometimes resonate as much as an experience itself.]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Governor Kreiss-Tomkins Announces 2027 Holiday Card Competition</title>
-      <link>https://alaska-native-news.com/governor-kreiss-tomkins-announces-2027-holiday-card-competition/87824/</link>
-      <guid isPermaLink="false">be5935b9bfac9897f2d08d199803ce436e6f520e</guid>
-      <pubDate>Sat, 26 Dec 2026 14:43:02 GMT</pubDate>
-      <description><![CDATA[The art displayed on the governor’s 2027 holiday card will be selected in a statewide competition and showcase Alaskan artists JUNEAU, Alaska — Monday, Governor Jonathan Kreiss-Tomkins announced the administration’s first annual Holiday Card Competition. The governor will select a winner from statewide entrants whose art will be featured on his 2027 holiday card and […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Homer Electric proposes 3% rate hike</title>
-      <link>https://www.homernews.com/2026/12/26/homer-electric-proposes-3-rate-hike/</link>
-      <guid isPermaLink="false">314020a598c1a7d24052f4cd0c018edf1dd573d9</guid>
-      <pubDate>Sat, 26 Dec 2026 14:30:00 GMT</pubDate>
-      <description><![CDATA[117 days of grid separation could put further pressure on electricity bills]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>MY TURN: The tide doesn’t stop at the lease line</title>
-      <link>https://www.juneauempire.com/2026/12/26/my-turn-the-tide-doesnt-stop-at-the-lease-line/</link>
-      <guid isPermaLink="false">f55b3fff9f4c4f62cccb08d2b817e9c019472b9a</guid>
-      <pubDate>Sat, 26 Dec 2026 14:30:00 GMT</pubDate>
-      <description><![CDATA[The most important signature on the West Douglas cruise port may not be on the lease. In its preliminary decision for Goldbelt Aaní , the state proposes a three-year entry authorization that could allow development before the 25-year lease is issued. The state would first have to make its final decision, and the developer would still need other required approvals. But the order matters: ground could be broken before the lease is signed. Before Alaska lets that happen, ask where the drinking water for a two-berth port will come from and where its waste will go.]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>'Giant of Northern Soul' Russ Winstanley dies</title>
-      <link>https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">75e9dc1ed5067f46116824bc4272c86e0cfd882e</guid>
-      <pubDate>Wed, 30 Dec 2026 08:32:08 GMT</pubDate>
-      <description><![CDATA[Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.]]></description>
+      <title>Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes</title>
+      <link>https://www.foxnews.com/media/mike-waltz-clashes-cnn-host-laughable-idea-cuba-wasnt-threat-before-strikes</link>
+      <guid isPermaLink="false">f962bc9d78213d51910f07435dce590efe216ac3</guid>
+      <pubDate>Wed, 30 Dec 2026 16:40:02 GMT</pubDate>
+      <description><![CDATA[UN Ambassador Mike Waltz called the idea that Cuba's drones were purely defensive "laughable," citing a State Department report spanning decades on CNN.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>New UK-funded French task force to target small boat crossings from remote spots</title>
-      <link>https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">6abdb57534f37ff06b2ab60ed25c9be8dc570a9a</guid>
-      <pubDate>Wed, 30 Dec 2026 08:27:38 GMT</pubDate>
-      <description><![CDATA[The unit has been created to stop boats in remote areas amid fears that gangs will move operations.]]></description>
+      <title>Cyclist calls cops on driver, then dashcam changes everything</title>
+      <link>https://www.foxnews.com/tech/cyclist-calls-cops-driver-dash-cam-changes-everything</link>
+      <guid isPermaLink="false">a1f0008b513852d3eb2eeb8ed343aab7500d8aff</guid>
+      <pubDate>Wed, 30 Dec 2026 16:36:58 GMT</pubDate>
+      <description><![CDATA[Dashcam footage helped Park City's Pierce Kempton get his $130 traffic ticket dismissed after cyclist Gary Peacock opened his car door three times.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>South Korea set to end year with no foreign adoptions, for first time in 70 years</title>
-      <link>https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">b7ed4f3e877011edcf4551dfcc5ad89f6f8fa487</guid>
-      <pubDate>Wed, 30 Dec 2026 08:25:19 GMT</pubDate>
-      <description><![CDATA[Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.]]></description>
+      <title>Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells</title>
+      <link>https://www.foxnews.com/deals/bowflex-adjustable-dumbbells-deal</link>
+      <guid isPermaLink="false">f67f2c25dee9cd88c7b3340788c5dc6231fc2275</guid>
+      <pubDate>Wed, 30 Dec 2026 16:33:41 GMT</pubDate>
+      <description><![CDATA[BowFlex SelectTech 552 adjustable dumbbells are $71 off for the New Year, dropping to their lowest price of the year with 15 weight settings.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Trump says US talking to Cuba 'on daily basis' after strikes</title>
-      <link>https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7928b3009395ca7da39aeb8ef2bfa4b0887f1476</guid>
-      <pubDate>Wed, 30 Dec 2026 07:34:28 GMT</pubDate>
-      <description><![CDATA[The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in "violation of international law".]]></description>
+      <title>Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet</title>
+      <link>https://www.foxnews.com/us/lawyer-oregon-cop-killed-woman-traveling-holidays-says-key-facts-havent-released</link>
+      <guid isPermaLink="false">d9576a16f600c0eb73a4aa822efc58313d2fdcf6</guid>
+      <pubDate>Wed, 30 Dec 2026 16:27:54 GMT</pubDate>
+      <description><![CDATA[Burns Police officer Dustin Beers' lawyer says key facts in the Katie Timmerman shooting remain undisclosed as the Oregon State Police probe continues.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>AI allegations against award-winning Australian writer prompt magazine to remove stories</title>
-      <link>https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">573f1d7ea42d8d6fed718966fa744f2f99d7daa6</guid>
-      <pubDate>Wed, 30 Dec 2026 07:09:20 GMT</pubDate>
-      <description><![CDATA[The journal says it pulled stories by Kailum Graves due to "troubling" claims they were AI-generated.]]></description>
+      <title>Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</title>
+      <link>https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">d05e1ab8c16520978c57e604ffc559957e6662e5</guid>
+      <pubDate>Wed, 30 Dec 2026 16:27:31 GMT</pubDate>
+      <description><![CDATA[Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Monster storms take aim at California with huge amounts of rain and snow possible</title>
-      <link>https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california</link>
-      <guid isPermaLink="false">a042c42f8a5153d67243c710347ef8df2565fa77</guid>
-      <pubDate>Wed, 30 Dec 2026 06:06:05 GMT</pubDate>
-      <description><![CDATA[A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.]]></description>
+      <title>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</title>
+      <link>https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">afc08a7ef38fb5a69a25d2763f736dd49fd69d65</guid>
+      <pubDate>Wed, 30 Dec 2026 16:25:19 GMT</pubDate>
+      <description><![CDATA[The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Cuba 'will not kneel before the empire', President Díaz-Canel says</title>
+      <link>https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">29f7d0f631e7fb8e61921f93236e6a4900af2018</guid>
+      <pubDate>Wed, 30 Dec 2026 16:12:12 GMT</pubDate>
+      <description><![CDATA[The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal</title>
+      <link>https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal</link>
+      <guid isPermaLink="false">46d5b13466efc96c0059640abb14bd24d5cdb68d</guid>
+      <pubDate>Wed, 30 Dec 2026 16:04:25 GMT</pubDate>
+      <description><![CDATA[Kim Jong Un vowed to expand North Korea's nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings</title>
+      <link>https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings</link>
+      <guid isPermaLink="false">fa3b300321a13b7630197dfa5997d2b0ee68e999</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:58 GMT</pubDate>
+      <description><![CDATA[Alexandria Ocasio-Cortez's Soros-funded Latin America trip included luxury hotels and meetings with Communist Party officials, congressional filings show.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair</title>
+      <link>https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair</link>
+      <guid isPermaLink="false">1ab8ac7edc4cbb31220b941e22a15b4afe5a49fd</guid>
+      <pubDate>Wed, 30 Dec 2026 16:00:24 GMT</pubDate>
+      <description><![CDATA[Monica Lewinsky opens up about "very dark times," resilience and healing nearly three decades after the Clinton White House scandal reshaped her life.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties</title>
+      <link>https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties</link>
+      <guid isPermaLink="false">3866dfe99299c010ae91d70a58ffcaf49e0db24f</guid>
+      <pubDate>Wed, 30 Dec 2026 15:56:51 GMT</pubDate>
+      <description><![CDATA[James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump's Cuba strikes hit missile sites near Key West.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>‘Game of Thrones’ star defends joining Harry Potter, calls for ‘nuance’ in Rowling trans debate</title>
+      <link>https://www.foxnews.com/media/game-of-thrones-star-defends-joining-harry-potter-calls-nuance-rowling-trans-debate</link>
+      <guid isPermaLink="false">cc5f93a5df4b046824028109a6c086725248e27e</guid>
+      <pubDate>Wed, 30 Dec 2026 15:54:05 GMT</pubDate>
+      <description><![CDATA[Kit Harington, cast as Gilderoy Lockhart in HBO's "Harry Potter" series, calls for compassion and nuance over J.K. Rowling's views on transgender issues.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Guilty pleas pile up across MLB and NBA as FBI gambling investigations reach sentencing phase</title>
+      <link>https://www.foxnews.com/outkick-sports/guilty-pleas-pile-up-across-mlb-nba-fbi-gambling-investigations-reach-sentencing-phase</link>
+      <guid isPermaLink="false">bb1e68b3faffe2cfe9fec4c45e1a9245e1f04c0b</guid>
+      <pubDate>Wed, 30 Dec 2026 15:53:06 GMT</pubDate>
+      <description><![CDATA[From Emmanuel Clase's conviction to Malik Beasley's guilty plea and a CBA fixing scheme, 2025's sports betting scandals ended with jail time looming.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
+      <link>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">18877b4eeb806f3131c94dbeebab91c71394fb42</guid>
+      <pubDate>Wed, 30 Dec 2026 15:35:16 GMT</pubDate>
+      <description><![CDATA[The latest attacks have drawn condemnation from countries around the world.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Man charged with murder of his mother in south-east London</title>
+      <link>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">8fc633897734c83384b6eca31fa33f729e5494dc</guid>
+      <pubDate>Wed, 30 Dec 2026 15:34:27 GMT</pubDate>
+      <description><![CDATA[Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio</title>
+      <link>https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b994a2d4b3c9a94a0b1c6fd7877a084a3048d92b</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:19 GMT</pubDate>
+      <description><![CDATA[Alexandr Wang apologised for his language and said his comments had been taken "out of context".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Meta's chief AI officer apologises for using slur and calling humans 'stupid'</title>
+      <link>https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b994a2d4b3c9a94a0b1c6fd7877a084a3048d92b</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:19 GMT</pubDate>
+      <description><![CDATA[Alexandr Wang apologised for his language and said his comments had been taken "out of context".]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>27 ways to change your life in 2027</title>
+      <link>https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027</link>
+      <guid isPermaLink="false">37a1373040ea8a925069cd1e0aeff17409d0439f</guid>
+      <pubDate>Wed, 30 Dec 2026 15:18:47 GMT</pubDate>
+      <description><![CDATA[A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'</title>
+      <link>https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">dd1400c1241aec12e05002126d7abd6cfaf9bb01</guid>
+      <pubDate>Wed, 30 Dec 2026 13:37:22 GMT</pubDate>
+      <description><![CDATA[David Parkes, together with his wife and son, are indefinitely banned from keeping animals.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Storm Eric to bring New Year's Day snow to parts of England and Wales</title>
+      <link>https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">c03f88ef4ef0bad1b9cfa1eb33cdf1edd8e68cc3</guid>
+      <pubDate>Wed, 30 Dec 2026 13:29:04 GMT</pubDate>
+      <description><![CDATA[Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional</title>
-      <link>https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional</link>
-      <guid isPermaLink="false">d8f6bfaf9646c7f1f501187e87c24f35b7146c8c</guid>
-      <pubDate>Wed, 30 Dec 2026 05:42:09 GMT</pubDate>
-      <description><![CDATA[Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Adoption rights campaigner Philomena Lee dies</title>
-      <link>https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e26d74fc19aa58c140d6a19dc232f5233271e0f5</guid>
-      <pubDate>Wed, 30 Dec 2026 05:07:00 GMT</pubDate>
-      <description><![CDATA[Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Philomena Lee, whose 50-year search for son inspired Oscar-nominated film, dies aged 93</title>
-      <link>https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e26d74fc19aa58c140d6a19dc232f5233271e0f5</guid>
-      <pubDate>Wed, 30 Dec 2026 05:07:00 GMT</pubDate>
-      <description><![CDATA[Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants</title>
-      <link>https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants</link>
-      <guid isPermaLink="false">c15ebc71166abfe3992b75465ee515a6751a938c</guid>
-      <pubDate>Wed, 30 Dec 2026 04:40:04 GMT</pubDate>
-      <description><![CDATA[Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max</title>
-      <link>https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max</link>
-      <guid isPermaLink="false">5d54adebef5172e2ff826ffae07853c008f510c6</guid>
-      <pubDate>Wed, 30 Dec 2026 04:26:43 GMT</pubDate>
-      <description><![CDATA[Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside</title>
-      <link>https://www.foxnews.com/outkick-sports/kentucky-mearah-oneal-daughter-shaquille-oneal-drops-career-high-hall-fame-father-courtside</link>
-      <guid isPermaLink="false">e76baa527733da2be420035e9ccb8781d17f7650</guid>
-      <pubDate>Wed, 30 Dec 2026 04:00:47 GMT</pubDate>
-      <description><![CDATA[Me'Arah O'Neal dropped a career-high 27 points as Shaquille O'Neal watched courtside, powering the Kentucky Wildcats to an 81-42 rout of Kent State.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Google says cutting-edge AI code stolen in Christmas hack</title>
-      <link>https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7b91e58084bef88974105a5a31fbc77571487404</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:45 GMT</pubDate>
-      <description><![CDATA[The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US</title>
-      <link>https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us</link>
-      <guid isPermaLink="false">741ab4bbc7ea82e59cd9e053a5111e8056042719</guid>
-      <pubDate>Wed, 30 Dec 2026 03:07:41 GMT</pubDate>
-      <description><![CDATA[Cuba is declared the "capital of twenty-first century communism" in a State Department report warning the island is a global hub for foreign influence and propaganda.]]></description>
+      <title>Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions</title>
+      <link>https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions</link>
+      <guid isPermaLink="false">93c14d03084f49164f32da052a2facfb1328d787</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:09 GMT</pubDate>
+      <description><![CDATA[California is in the midst of a four-day barrage of atmospheric river storms causing flash flooding, heavy downpours and life-threatening blizzard conditions in the mountains.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'</title>
-      <link>https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still</link>
-      <guid isPermaLink="false">bbb09fab8fe35644ba2a99f2ebdbb07d64a39099</guid>
-      <pubDate>Wed, 30 Dec 2026 03:02:20 GMT</pubDate>
-      <description><![CDATA[Chevy Chase says he's on the mend after a heart issue caused weight loss, as wife Jayni Chase revealed he's enjoying a new medical marijuana prescription.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters</title>
-      <link>https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters</link>
-      <guid isPermaLink="false">a16e15c5cf3b2b1e60a43a4a5301ec3320ce622f</guid>
-      <pubDate>Wed, 30 Dec 2026 02:42:19 GMT</pubDate>
-      <description><![CDATA[Democratic voters argue leftist activists who join "No Kings" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce</title>
-      <link>https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce</link>
-      <guid isPermaLink="false">722ae5f84b28236f0c918563527bb472a6d1d489</guid>
-      <pubDate>Wed, 30 Dec 2026 02:40:06 GMT</pubDate>
-      <description><![CDATA[Former Atlanta Falcons linebacker Jonathan Massaquoi died Tuesday at 38, the team announced. A cause of death has not been made public as tributes pour in.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Four dead after storms in US northeast as West Coast braces for severe weather</title>
-      <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">4bd7ddb8203db449e9d23a0aa5763c068f26f92b</guid>
-      <pubDate>Wed, 30 Dec 2026 02:28:36 GMT</pubDate>
-      <description><![CDATA[After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Bucky Irving hints at NFL return after saying he would not play for Buccaneers again: 'Personal'</title>
-      <link>https://www.foxnews.com/outkick-sports/bucky-irving-hints-nfl-return-after-saying-would-not-play-buccaneers-again-personal</link>
-      <guid isPermaLink="false">bd3cfbac8fc22f1020d10a66adcc5d10c08dd1cc</guid>
-      <pubDate>Wed, 30 Dec 2026 02:23:34 GMT</pubDate>
-      <description><![CDATA[Bucky Irving's new Instagram post says "this next season is personal" as Todd Bowles says the Buccaneers may have seen his last snap of the 2026 season.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Eleven-year-old becomes Mongolia's top Buddhist leader</title>
-      <link>https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">7d0ec30e46aaff5e214fc31a8e43b70bc46c83d3</guid>
-      <pubDate>Wed, 30 Dec 2026 02:07:07 GMT</pubDate>
-      <description><![CDATA[The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>From midnight countdowns to New Year’s Day plans, where weather could disrupt celebrations across US</title>
@@ -404,6 +404,14 @@
       <guid isPermaLink="false">44708544f0166d81b4a5b9db8ed4c33277eccaed</guid>
       <pubDate>Tue, 29 Dec 2026 19:09:03 GMT</pubDate>
       <description><![CDATA[The 113th Rose Bowl football game is almost here as the iconic parade looks to kick things off with a bang, but not without a high chance of weather dampening the festivities.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Evacuation orders lifted as firefighters continue to contain 1,200 acre Kona Fire on Hawaii's Big Island</title>
+      <link>https://www.foxweather.com/weather-news/hawaii-mandatory-evacuations-kona-fire-big-island</link>
+      <guid isPermaLink="false">c8549adb995d114594c750ebd941728bed45a806</guid>
+      <pubDate>Tue, 29 Dec 2026 12:13:43 GMT</pubDate>
+      <description><![CDATA[Hawaii County officials lifted mandatory evacuations as firefighters continue to contain a brush fire in North Kona.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -516,14 +524,6 @@
       <guid isPermaLink="false">f07b59da9383a6f8aefa137a36dfc22a6bbd989f</guid>
       <pubDate>Sat, 26 Dec 2026 16:11:55 GMT</pubDate>
       <description><![CDATA[The latest Super El Niño-fueled nor'easter is churning off the East Coast this weekend, threatening more holiday travel disruptions as a fresh round of heavy rain returns to the Mid-Atlantic and Northeast coasts starting today, while snow falls across the interior Northeast and northern New England.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Super El Niño-fueled nor'easter targets 60M+ with rain, snow as forecasters monitor bomb cyclone potential</title>
-      <link>https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026</link>
-      <guid isPermaLink="false">f07b59da9383a6f8aefa137a36dfc22a6bbd989f</guid>
-      <pubDate>Sat, 26 Dec 2026 16:11:55 GMT</pubDate>
-      <description><![CDATA[The latest Super El Niño-fueled nor'easter is expected to form off the East Coast this weekend, threatening more holiday travel disruptions as a fresh round of heavy rain returns to the Mid-Atlantic and Northeast coasts starting Sunday, while snow falls across the interior Northeast and northern New England.]]></description>
       <category>weather</category>
     </item>
   </channel>
