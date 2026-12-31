@@ -5,7 +5,23 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:29:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:59:34 GMT</lastBuildDate>
+    <item>
+      <title>Newscast – Wednesday, Dec. 30, 2026</title>
+      <link>https://feeds.ktoo.org/link/20427/17579070/newscast-wednesday-dec-30-2026</link>
+      <guid isPermaLink="false">4d4e17a2855b75b28b186208156a5935bd001804</guid>
+      <pubDate>Thu, 31 Dec 2026 01:59:34 GMT</pubDate>
+      <description><![CDATA[In this newscast: The Alaska Federation of Natives wants the state to create a Feather Alert. It would be like an Amber Alert, but focused on Indigenous people; There's a slew of new state laws set to take effect Jan. 1; Skagway’s Ports and Harbors seeks more information before recommending mining transport plan]]></description>
+      <category>breaking</category>
+    </item>
+    <item>
+      <title>England's record-breaking coastal path facing rerouting in battle with sea</title>
+      <link>https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">ebf12dab47a20fdfc6c3049c8e3535c9777b4085</guid>
+      <pubDate>Thu, 31 Dec 2026 00:10:50 GMT</pubDate>
+      <description><![CDATA[The world's longest managed coastal path is having to be moved inland because of the forces of nature.]]></description>
+      <category>breaking</category>
+    </item>
     <item>
       <title>From historic storms to record extremes, 10 weather events that defined 2026</title>
       <link>https://www.foxweather.com/weather-news/look-back-significant-weather-events-during-2026</link>
@@ -15,52 +31,44 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Anchorage Weather: Today - Light Snow</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 22:39:05 GMT</pubDate>
-      <description><![CDATA[18°F. Wind N 5 mph. Snow. Cloudy, with a high near 18. North wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
       <title>Anchorage Weather: Tonight - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 22:39:05 GMT</pubDate>
-      <description><![CDATA[12°F. Wind N 5 mph. Snow likely. Mostly cloudy, with a low around 12. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.]]></description>
+      <pubDate>Thu, 31 Dec 2026 03:22:07 GMT</pubDate>
+      <description><![CDATA[12°F. Wind N 5 mph. Snow likely. Mostly cloudy, with a low around 12. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Thursday - Chance Light Snow</title>
+      <title>Anchorage Weather: Thursday - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 22:39:05 GMT</pubDate>
-      <description><![CDATA[15°F. Wind N 5 mph. A chance of snow before 3pm. Mostly cloudy, with a high near 15. North wind around 5 mph. Chance of precipitation is 50%.]]></description>
+      <pubDate>Thu, 31 Dec 2026 03:22:07 GMT</pubDate>
+      <description><![CDATA[15°F. Wind N 5 mph. Snow likely before 3pm. Mostly cloudy, with a high near 15. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Thursday Night - Mostly Cloudy then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 22:39:05 GMT</pubDate>
-      <description><![CDATA[12°F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 12. Northeast wind around 5 mph.]]></description>
+      <pubDate>Thu, 31 Dec 2026 03:22:07 GMT</pubDate>
+      <description><![CDATA[14°F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy. Low around 14, with temperatures rising to around 19 overnight. Northeast wind around 5 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: New Year's Day - Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Wed, 30 Dec 2026 22:39:05 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 03:22:07 GMT</pubDate>
       <description><![CDATA[23°F. Wind NE 5 mph. A slight chance of snow. Partly sunny, with a high near 23. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'</title>
-      <link>https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans</link>
-      <guid isPermaLink="false">2eddfed4584fa86c0a0e39ac5b9e94e698eb054b</guid>
-      <pubDate>Wed, 30 Dec 2026 22:21:33 GMT</pubDate>
-      <description><![CDATA[Cuban President Miguel Díaz-Canel says the Havana strikes stoked anti-imperialist feelings, dismissing Trump's drone threat claims as ridiculed by experts.]]></description>
-      <category>local</category>
+      <title>Anchorage Weather: Friday Night - Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Thu, 31 Dec 2026 03:22:07 GMT</pubDate>
+      <description><![CDATA[19°F. Wind NE 5 mph. A slight chance of snow. Mostly cloudy, with a low around 19. Northeast wind around 5 mph.]]></description>
+      <category>weather</category>
     </item>
     <item>
       <title>Juneau’s food bank receives $50,000 donation for food purchasing</title>
@@ -215,12 +223,148 @@
       <category>local</category>
     </item>
     <item>
-      <title>Gimme a Smile: Please and thank you</title>
-      <link>https://www.juneauempire.com/2026/12/27/gimme-a-smile-please-and-thank-you/</link>
-      <guid isPermaLink="false">093853448a702a8c1454252ab1a46ab90c11fb04</guid>
-      <pubDate>Sun, 27 Dec 2026 09:30:00 GMT</pubDate>
-      <description><![CDATA[“Say please.” “Don’t forget to say thank you.” “What’s the magic word?”]]></description>
-      <category>local</category>
+      <title>Rams QB Stetson Bennett IV suspended for violating NFL's substances policy, Sean McVay cites 'honest mistake'</title>
+      <link>https://www.foxnews.com/outkick-sports/rams-qb-stetson-bennett-iv-suspended-violating-nfl-substances-policy-sean-mcvay-cites-honest-mistake</link>
+      <guid isPermaLink="false">b252ff12cc0724de5a0bbc23dd8474c4a89fb73a</guid>
+      <pubDate>Thu, 31 Dec 2026 03:00:13 GMT</pubDate>
+      <description><![CDATA[Rams coach Sean McVay calls Stetson Bennett IV's NFL suspension an honest mistake from a medication mix-up, with rookie Ty Simpson stepping in as backup.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Chicago mayor faces backlash over remarks Jewish leaders call antisemitic</title>
+      <link>https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic</link>
+      <guid isPermaLink="false">f9665620320ad138abef489bfffab0b2a689f11b</guid>
+      <pubDate>Thu, 31 Dec 2026 02:45:01 GMT</pubDate>
+      <description><![CDATA[Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a "supremacist view" claim at a Chicago budget news conference.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Biden administration let deported Uber driver fly back into US before teen assault charges: DHS</title>
+      <link>https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs</link>
+      <guid isPermaLink="false">1a393e37a2662b6f464be01f547688e3d9429f9d</guid>
+      <pubDate>Thu, 31 Dec 2026 02:32:49 GMT</pubDate>
+      <description><![CDATA[DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>California's Rose Parade postponed for first time ever over relentless storm</title>
+      <link>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">64abe42cc1cb332f1bfb16e786e39a7ef86ac1a2</guid>
+      <pubDate>Thu, 31 Dec 2026 02:19:56 GMT</pubDate>
+      <description><![CDATA[It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports</title>
+      <link>https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports</link>
+      <guid isPermaLink="false">510dd0e53a721701ad39cd0c1739915042b348fd</guid>
+      <pubDate>Thu, 31 Dec 2026 02:12:55 GMT</pubDate>
+      <description><![CDATA[Dallas Cowboys star wide receiver George Pickens becomes the first player since 2014 to be fined for violating the league's media policy, according to multiple reports.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident</title>
+      <link>https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident</link>
+      <guid isPermaLink="false">611162e63f52896b46bf3c2a8e1fe72086a37e01</guid>
+      <pubDate>Thu, 31 Dec 2026 02:12:32 GMT</pubDate>
+      <description><![CDATA[Santos FC goalkeeper Diogenes Vinicius da Silva died at 25 in a boating accident off Buzios, Rio de Janeiro, as police arrested the boat's driver.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for</title>
+      <link>https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote</link>
+      <guid isPermaLink="false">0c17dc314efd3dc734a37497d2a8ce93a27fc216</guid>
+      <pubDate>Thu, 31 Dec 2026 01:58:18 GMT</pubDate>
+      <description><![CDATA[Stephen A. Smith said he would vote for Michelle Obama but pushed back on her 2024 election remark that a vote for President Donald Trump was "a vote against us."]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Australian supermarket giant Woolworths says cyber-attack cost it $647m</title>
+      <link>https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b8248b618db0c82e0a64019911ac30b3d45f43a8</guid>
+      <pubDate>Thu, 31 Dec 2026 01:52:39 GMT</pubDate>
+      <description><![CDATA[The retailer shut down its website earlier this month after hackers gained access to its systems.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs</title>
+      <link>https://www.foxnews.com/outkick-sports/three-teams-ap-top-25-went-25-0-home-ditching-adidas-basketballs</link>
+      <guid isPermaLink="false">8d007e88903284bdef33654e827daad9841f4069</guid>
+      <pubDate>Thu, 31 Dec 2026 01:40:01 GMT</pubDate>
+      <description><![CDATA[Texas Tech, Texas A&M and Tennessee won all 25 home games they played with Adidas basketballs this season and apparently decided that was enough of that.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard</title>
+      <link>https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard</link>
+      <guid isPermaLink="false">f9a4cae4d15f200512963e1f0bb1c8483eeba2a7</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:12 GMT</pubDate>
+      <description><![CDATA[Marco Rubio warned Raúl Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Dramatic video shows military plane slamming into buildings near Ecuador airport</title>
+      <link>https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport</link>
+      <guid isPermaLink="false">4bb40d66c78cf08cffaf6d2d33b3bfb8a95b4893</guid>
+      <pubDate>Thu, 31 Dec 2026 01:25:04 GMT</pubDate>
+      <description><![CDATA[Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Bishop says more than 30 Christians beheaded in Mozambique</title>
+      <link>https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">18877b4eeb806f3131c94dbeebab91c71394fb42</guid>
+      <pubDate>Thu, 31 Dec 2026 01:16:09 GMT</pubDate>
+      <description><![CDATA[The latest attacks have drawn condemnation from countries around the world.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap</title>
+      <link>https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap</link>
+      <guid isPermaLink="false">c8a45de2d73664a16e374358aeedbf728614d717</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:49 GMT</pubDate>
+      <description><![CDATA[The Rose Parade faces its first postponement in its 137-year history as an atmospheric river brings heavy rain, a flood watch and gusty winds to Pasadena.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on</title>
+      <link>https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">86d2688b078d4d2238aec4a420efab6e527f5f64</guid>
+      <pubDate>Thu, 31 Dec 2026 00:07:05 GMT</pubDate>
+      <description><![CDATA[Questions are being raised about Britain's energy security and the system's increasing cost.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Rose Parade postponed in a historic first as powerful atmospheric river targets iconic college football game</title>
+      <link>https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game</link>
+      <guid isPermaLink="false">96a60225addced1e69eeda4de37c3fb183ad3313</guid>
+      <pubDate>Thu, 31 Dec 2026 00:03:45 GMT</pubDate>
+      <description><![CDATA[The 2027 Rose Parade is postponed due to weather for the first time as a major atmospheric river threatens flooding in Pasadena, California.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>The dogs that survived a house of 'horror' and found loving homes</title>
+      <link>https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">220023d2ada596bbfecdbe65faf3747f1c106dce</guid>
+      <pubDate>Thu, 31 Dec 2026 00:03:27 GMT</pubDate>
+      <description><![CDATA[Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Wallace &amp; Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list</title>
+      <link>https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">8d19a4878fe32c3bbcba7ad4e5b7ab249172546d</guid>
+      <pubDate>Wed, 30 Dec 2026 23:56:58 GMT</pubDate>
+      <description><![CDATA[Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows</title>
+      <link>https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch</link>
+      <guid isPermaLink="false">2bc0c5a45cfd2dce58cf7fd925e24f44bda8f936</guid>
+      <pubDate>Wed, 30 Dec 2026 22:44:09 GMT</pubDate>
+      <description><![CDATA[A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.]]></description>
+      <category>world</category>
     </item>
     <item>
       <title>Mums who pushed for online safety changes get New Year Honours</title>
@@ -239,99 +383,11 @@
       <category>world</category>
     </item>
     <item>
-      <title>Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism</title>
-      <link>https://www.foxnews.com/media/carville-demands-dems-impeach-trump-pronto-he-destroy-country-despite-previous-skepticism</link>
-      <guid isPermaLink="false">0daabf31ba68217e6b81441bbd97face04828e51</guid>
-      <pubDate>Wed, 30 Dec 2026 22:24:24 GMT</pubDate>
-      <description><![CDATA[James Carville said Democrats must impeach Donald Trump "pronto" and rally Republicans in the Senate, warning the country cannot last two more years under him.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>USA Hockey voices support for Protect College Sports Act that will have a massive impact on college hockey</title>
-      <link>https://www.foxnews.com/outkick-sports/usa-hockey-voices-support-protect-college-sports-act-massive-impact-college-hockey</link>
-      <guid isPermaLink="false">7f7440c208f06965e42c115a6b379d7d718e6b1f</guid>
-      <pubDate>Wed, 30 Dec 2026 22:23:26 GMT</pubDate>
-      <description><![CDATA[USA Hockey backs the Protect College Sports Act despite a 20% international player cap, saying more US players will get chances to play college hockey.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Aaron Glenn shuts down calls to start Cade Klubnik over Geno Smith for Jets: 'Why would we disrespect him?'</title>
-      <link>https://www.foxnews.com/outkick-sports/aaron-glenn-shuts-down-calls-start-cade-klubnik-over-geno-smith-jets-why-would-we-disrespect-him</link>
-      <guid isPermaLink="false">34eb05e202206d3a486eaf73361cc3447d6d9df6</guid>
-      <pubDate>Wed, 30 Dec 2026 22:22:31 GMT</pubDate>
-      <description><![CDATA[Aaron Glenn said Geno Smith will play if ready, pushing back on calls for Cade Klubnik after the rookie's 260-yard, two-touchdown day vs the Patriots.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Ex-lawyer at elite firm WilmerHale targeted US officials for Chinese intelligence, whereabouts unknown</title>
-      <link>https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown</link>
-      <guid isPermaLink="false">ea0274f4c5fac8f2d0995f469fc8b2e0fda01741</guid>
-      <pubDate>Wed, 30 Dec 2026 22:12:40 GMT</pubDate>
-      <description><![CDATA[Tingting Liu, the WilmerHale lawyer suspected of being a Chinese spy, is on the run as a Justice Department probe unfolds, possibly hiding in China.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Incredibly rare white humpback whale puts on a spectacular show off the coast of Hawaii</title>
-      <link>https://www.foxnews.com/outkick-sports/incredibly-rare-white-humpback-whale-spectacular-show-coast-hawaii</link>
-      <guid isPermaLink="false">1bd318c42f4cda611c8f65ae85bb7fe66129dc58</guid>
-      <pubDate>Wed, 30 Dec 2026 22:04:29 GMT</pubDate>
-      <description><![CDATA[Somewhere, Captain Ahab is kicking himself as a rare white humpback whale breached off Hawaii's Big Island, swimming alongside bottlenose dolphins.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Malik Beasley, already facing jail time for rigging own NBA performances, hit with new seven-figure lawsuit</title>
-      <link>https://www.foxnews.com/outkick-sports/malik-beasley-facing-jail-time-rigging-nba-performances-hit-new-seven-figure-lawsuit</link>
-      <guid isPermaLink="false">ae9a11eb2a9389f66d7d8b7b8412f6ee80718700</guid>
-      <pubDate>Wed, 30 Dec 2026 22:02:37 GMT</pubDate>
-      <description><![CDATA[Malik Beasley is being sued for nearly $1.7 million in unpaid loans on a Minnesota property, deepening the money woes behind his wire fraud case.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Two NFL brothers having respective breakout seasons both tear their ACL in the same week</title>
-      <link>https://www.foxnews.com/outkick-sports/two-nfl-brothers-breakout-seasons-tear-acl-same-week</link>
-      <guid isPermaLink="false">c2acab7b11d1f92c950139b632f0272edb2e5768</guid>
-      <pubDate>Wed, 30 Dec 2026 21:45:08 GMT</pubDate>
-      <description><![CDATA[Josiah Trotter and Jeremiah Trotter Jr. both tore their ACLs in Week 16, ending standout seasons for the sons of Philadelphia Eagles legend Jeremiah Trotter.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Oregon State’s Jesse Legree re-signing ceremony backfires as star receiver heads for chaotic transfer portal</title>
-      <link>https://www.foxnews.com/outkick-sports/oregon-state-jesse-legree-re-signing-ceremony-backfires-star-receiver-heads-chaotic-transfer-portal</link>
-      <guid isPermaLink="false">fff097a07899640ba9cb33794fd3259bb65c9aa1</guid>
-      <pubDate>Wed, 30 Dec 2026 21:44:56 GMT</pubDate>
-      <description><![CDATA[Jesse Legree re-signed with Oregon State in October, but the All-American receiver now plans to enter the transfer portal after Braden Atkinson's exit.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians</title>
-      <link>https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians</link>
-      <guid isPermaLink="false">ca20db6e08bf96493a3fc84e6fec1c2e80186aff</guid>
-      <pubDate>Wed, 30 Dec 2026 21:33:28 GMT</pubDate>
-      <description><![CDATA[Pope Leo XIV urged peace after President Trump's Cuba strikes, but critics say he ignored the beheading of 34 Christians in Mozambique before Christmas.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Second 48-hour ceasefire between Ukraine and Russia takes effect</title>
-      <link>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">201de138a446744d96eff32e1cfc6503accc9389</guid>
-      <pubDate>Wed, 30 Dec 2026 21:03:27 GMT</pubDate>
-      <description><![CDATA[The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.]]></description>
-      <category>world</category>
-    </item>
-    <item>
       <title>Where will it snow on New Year’s Eve as millions prepare to ring in 2027?</title>
       <link>https://www.foxweather.com/weather-news/where-snow-new-years-eve-kalshi</link>
       <guid isPermaLink="false">b8f0b15be8c5da24ac819ea38a3350e1a1f2c2b8</guid>
       <pubDate>Wed, 30 Dec 2026 20:16:02 GMT</pubDate>
       <description><![CDATA[With New Year’s Eve finally here on Thursday, millions of Americans will head outdoors to celebrate, hoping for a pretty snowfall.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>California will ring in the New Year with heavy rain and snow</title>
-      <link>https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather</link>
-      <guid isPermaLink="false">9010dae079dce3f5ba02c4fac2a20407f086207e</guid>
-      <pubDate>Wed, 30 Dec 2026 19:57:31 GMT</pubDate>
-      <description><![CDATA[A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -341,54 +397,6 @@
       <pubDate>Wed, 30 Dec 2026 19:40:42 GMT</pubDate>
       <description><![CDATA[As winter is in full swing across the U.S., the northeast is expected to see snow by the end of this week for the holiday weekend.]]></description>
       <category>weather</category>
-    </item>
-    <item>
-      <title>Bonding at Bite Club: The shark attack survivor group you hope to never join</title>
-      <link>https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">4ef7716b79f4d1127c6f670ac2494f2ff9d2cbd6</guid>
-      <pubDate>Wed, 30 Dec 2026 19:17:46 GMT</pubDate>
-      <description><![CDATA[Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack</title>
-      <link>https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">fc088c593613c3e50f0d489ab13f55222e198e41</guid>
-      <pubDate>Wed, 30 Dec 2026 18:49:24 GMT</pubDate>
-      <description><![CDATA[The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Watch: Ukrainians hope for respite as two-day ceasefire begins</title>
-      <link>https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">3347062398b19ee47101d234f9a56cfc32845c5e</guid>
-      <pubDate>Wed, 30 Dec 2026 18:33:47 GMT</pubDate>
-      <description><![CDATA[Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>California reels from another winter storm as New Year's parade faces uncertainty</title>
-      <link>https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">64abe42cc1cb332f1bfb16e786e39a7ef86ac1a2</guid>
-      <pubDate>Wed, 30 Dec 2026 18:09:22 GMT</pubDate>
-      <description><![CDATA[Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Snapchat owner agrees to pay up to $500m in US child safety settlement</title>
-      <link>https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">6ab29b8ffef4640c746c7bb21bee9583e613ef89</guid>
-      <pubDate>Wed, 30 Dec 2026 18:02:06 GMT</pubDate>
-      <description><![CDATA[The firm said it would introduce features such as daily screen-time limits to teens in some US states.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Greetings from Iraq's central marshes, where water is returning after drought</title>
-      <link>https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought</link>
-      <guid isPermaLink="false">2d415d5c40a69307ed5349bbcdafc4b707b15db5</guid>
-      <pubDate>Wed, 30 Dec 2026 17:31:40 GMT</pubDate>
-      <description><![CDATA[After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.]]></description>
-      <category>world</category>
     </item>
     <item>
       <title>Intense atmospheric river slams California with dangerous flash flooding, feet of snow and blizzard conditions</title>
@@ -516,14 +524,6 @@
       <guid isPermaLink="false">3b551ade946f1db150279623b57342c1fde73326</guid>
       <pubDate>Sun, 27 Dec 2026 15:45:01 GMT</pubDate>
       <description><![CDATA[The West Coast is bracing for a multi-day weather onslaught as three back-to-back storms take aim at California, threatening to trigger dangerous mudslides across recent burn scars and bury the Sierra Nevada under feet of snow.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Landslide shuts down iconic Pacific Coast Highway indefinitely as new storm threatens California</title>
-      <link>https://www.foxweather.com/weather-news/landslide-shuts-down-pacific-coast-highway-storm-california</link>
-      <guid isPermaLink="false">4e4e9ad4177f909aa3d145af5e2a63824a552f4b</guid>
-      <pubDate>Sat, 26 Dec 2026 23:56:56 GMT</pubDate>
-      <description><![CDATA[A stretch of California's iconic Pacific Coast Highway remains closed indefinitely after a Christmas Eve landslide buried all lanes of the roadway, with another approaching storm threatening to make conditions worse heading into the new year.]]></description>
       <category>weather</category>
     </item>
   </channel>

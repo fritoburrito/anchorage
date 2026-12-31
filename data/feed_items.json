@@ -1,5 +1,25 @@
 [
   {
+    "title": "Newscast \u2013 Wednesday, Dec. 30, 2026",
+    "link": "https://feeds.ktoo.org/link/20427/17579070/newscast-wednesday-dec-30-2026",
+    "description": "In this newscast: The Alaska Federation of Natives wants the state to create a Feather Alert. It would be like an Amber Alert, but focused on Indigenous people; There's a slew of new state laws set to take effect Jan. 1; Skagway\u2019s Ports and Harbors seeks more information before recommending mining transport plan",
+    "pubDate": "Thu, 31 Dec 2026 01:59:34 GMT",
+    "category": "southeast",
+    "tag": "alaska",
+    "source": "KTOO",
+    "rank": 100
+  },
+  {
+    "title": "Rose Parade postponed in a historic first as powerful atmospheric river targets iconic college football game",
+    "link": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game",
+    "description": "The 2027 Rose Parade is postponed due to weather for the first time as a major atmospheric river threatens flooding in Pasadena, California.",
+    "pubDate": "Thu, 31 Dec 2026 00:03:45 GMT",
+    "category": "weather",
+    "tag": "weather",
+    "source": "FOX Weather",
+    "rank": 100
+  },
+  {
     "title": "Juneau\u2019s food bank receives $50,000 donation for food purchasing",
     "link": "https://www.juneauempire.com/2026/12/30/juneaus-food-bank-receives-50000-donation-for-food-purchasing/",
     "description": "Rasmuson Foundation pledges $1 million to 40 Alaska communities",
@@ -380,24 +400,184 @@
     "rank": 100
   },
   {
-    "title": "Gimme a Smile: Please and thank you",
-    "link": "https://www.juneauempire.com/2026/12/27/gimme-a-smile-please-and-thank-you/",
-    "description": "\u201cSay please.\u201d \u201cDon\u2019t forget to say thank you.\u201d \u201cWhat\u2019s the magic word?\u201d",
-    "pubDate": "Sun, 27 Dec 2026 09:30:00 GMT",
-    "category": "local",
-    "tag": "alaska",
-    "source": "Juneau Empire",
-    "rank": 100
+    "title": "Rams QB Stetson Bennett IV suspended for violating NFL's substances policy, Sean McVay cites 'honest mistake'",
+    "link": "https://www.foxnews.com/outkick-sports/rams-qb-stetson-bennett-iv-suspended-violating-nfl-substances-policy-sean-mcvay-cites-honest-mistake",
+    "description": "Rams coach Sean McVay calls Stetson Bennett IV's NFL suspension an honest mistake from a medication mix-up, with rookie Ty Simpson stepping in as backup.",
+    "pubDate": "Thu, 31 Dec 2026 03:00:13 GMT",
+    "category": "politics",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
   },
   {
-    "title": "Landslide shuts down iconic Pacific Coast Highway indefinitely as new storm threatens California",
-    "link": "https://www.foxweather.com/weather-news/landslide-shuts-down-pacific-coast-highway-storm-california",
-    "description": "A stretch of California's iconic Pacific Coast Highway remains closed indefinitely after a Christmas Eve landslide buried all lanes of the roadway, with another approaching storm threatening to make conditions worse heading into the new year.",
-    "pubDate": "Sat, 26 Dec 2026 23:56:56 GMT",
+    "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+    "link": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+    "description": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+    "pubDate": "Thu, 31 Dec 2026 02:45:01 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+    "link": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+    "description": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+    "pubDate": "Thu, 31 Dec 2026 02:32:49 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+    "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT",
     "category": "weather",
-    "tag": "weather",
-    "source": "FOX Weather",
-    "rank": 100
+    "tag": "world",
+    "source": "BBC World",
+    "rank": 10
+  },
+  {
+    "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+    "link": "https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports",
+    "description": "Dallas Cowboys star wide receiver George Pickens becomes the first player since 2014 to be fined for violating the league's media policy, according to multiple reports.",
+    "pubDate": "Thu, 31 Dec 2026 02:12:55 GMT",
+    "category": "politics",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident",
+    "link": "https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident",
+    "description": "Santos FC goalkeeper Diogenes Vinicius da Silva died at 25 in a boating accident off Buzios, Rio de Janeiro, as police arrested the boat's driver.",
+    "pubDate": "Thu, 31 Dec 2026 02:12:32 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
+    "link": "https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote",
+    "description": "Stephen A. Smith said he would vote for Michelle Obama but pushed back on her 2024 election remark that a vote for President Donald Trump was \"a vote against us.\"",
+    "pubDate": "Thu, 31 Dec 2026 01:58:18 GMT",
+    "category": "politics",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "description": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "pubDate": "Thu, 31 Dec 2026 01:52:39 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC World",
+    "rank": 10
+  },
+  {
+    "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
+    "link": "https://www.foxnews.com/outkick-sports/three-teams-ap-top-25-went-25-0-home-ditching-adidas-basketballs",
+    "description": "Texas Tech, Texas A&M and Tennessee won all 25 home games they played with Adidas basketballs this season and apparently decided that was enough of that.",
+    "pubDate": "Thu, 31 Dec 2026 01:40:01 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+    "link": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+    "description": "Marco Rubio warned Ra\u00fal Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+    "pubDate": "Thu, 31 Dec 2026 01:26:12 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+    "link": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+    "description": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+    "pubDate": "Thu, 31 Dec 2026 01:25:04 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "description": "The latest attacks have drawn condemnation from countries around the world.",
+    "pubDate": "Thu, 31 Dec 2026 01:16:09 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC World",
+    "rank": 10
+  },
+  {
+    "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
+    "link": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap",
+    "description": "The Rose Parade faces its first postponement in its 137-year history as an atmospheric river brings heavy rain, a flood watch and gusty winds to Pasadena.",
+    "pubDate": "Thu, 31 Dec 2026 01:14:49 GMT",
+    "category": "weather",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+    "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+    "pubDate": "Thu, 31 Dec 2026 00:10:50 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    "description": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    "pubDate": "Thu, 31 Dec 2026 00:07:05 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "The dogs that survived a house of 'horror' and found loving homes",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+    "description": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+    "pubDate": "Thu, 31 Dec 2026 00:03:27 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+    "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+    "pubDate": "Wed, 30 Dec 2026 23:56:58 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+    "description": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+    "pubDate": "Wed, 30 Dec 2026 22:44:09 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "NPR News",
+    "rank": 10
   },
   {
     "title": "Mums who pushed for online safety changes get New Year Honours",
@@ -420,210 +600,20 @@
     "rank": 10
   },
   {
-    "title": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
-    "link": "https://www.foxnews.com/media/carville-demands-dems-impeach-trump-pronto-he-destroy-country-despite-previous-skepticism",
-    "description": "James Carville said Democrats must impeach Donald Trump \"pronto\" and rally Republicans in the Senate, warning the country cannot last two more years under him.",
-    "pubDate": "Wed, 30 Dec 2026 22:24:24 GMT",
-    "category": "weather",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "USA Hockey voices support for Protect College Sports Act that will have a massive impact on college hockey",
-    "link": "https://www.foxnews.com/outkick-sports/usa-hockey-voices-support-protect-college-sports-act-massive-impact-college-hockey",
-    "description": "USA Hockey backs the Protect College Sports Act despite a 20% international player cap, saying more US players will get chances to play college hockey.",
-    "pubDate": "Wed, 30 Dec 2026 22:23:26 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Aaron Glenn shuts down calls to start Cade Klubnik over Geno Smith for Jets: 'Why would we disrespect him?'",
-    "link": "https://www.foxnews.com/outkick-sports/aaron-glenn-shuts-down-calls-start-cade-klubnik-over-geno-smith-jets-why-would-we-disrespect-him",
-    "description": "Aaron Glenn said Geno Smith will play if ready, pushing back on calls for Cade Klubnik after the rookie's 260-yard, two-touchdown day vs the Patriots.",
-    "pubDate": "Wed, 30 Dec 2026 22:22:31 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
-    "link": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
-    "description": "Cuban President Miguel D\u00edaz-Canel says the Havana strikes stoked anti-imperialist feelings, dismissing Trump's drone threat claims as ridiculed by experts.",
-    "pubDate": "Wed, 30 Dec 2026 22:21:33 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Ex-lawyer at elite firm WilmerHale targeted US officials for Chinese intelligence, whereabouts unknown",
-    "link": "https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown",
-    "description": "Tingting Liu, the WilmerHale lawyer suspected of being a Chinese spy, is on the run as a Justice Department probe unfolds, possibly hiding in China.",
-    "pubDate": "Wed, 30 Dec 2026 22:12:40 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Incredibly rare white humpback whale puts on a spectacular show off the coast of Hawaii",
-    "link": "https://www.foxnews.com/outkick-sports/incredibly-rare-white-humpback-whale-spectacular-show-coast-hawaii",
-    "description": "Somewhere, Captain Ahab is kicking himself as a rare white humpback whale breached off Hawaii's Big Island, swimming alongside bottlenose dolphins.",
-    "pubDate": "Wed, 30 Dec 2026 22:04:29 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Malik Beasley, already facing jail time for rigging own NBA performances, hit with new seven-figure lawsuit",
-    "link": "https://www.foxnews.com/outkick-sports/malik-beasley-facing-jail-time-rigging-nba-performances-hit-new-seven-figure-lawsuit",
-    "description": "Malik Beasley is being sued for nearly $1.7 million in unpaid loans on a Minnesota property, deepening the money woes behind his wire fraud case.",
-    "pubDate": "Wed, 30 Dec 2026 22:02:37 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Two NFL brothers having respective breakout seasons both tear their ACL in the same week",
-    "link": "https://www.foxnews.com/outkick-sports/two-nfl-brothers-breakout-seasons-tear-acl-same-week",
-    "description": "Josiah Trotter and Jeremiah Trotter Jr. both tore their ACLs in Week 16, ending standout seasons for the sons of Philadelphia Eagles legend Jeremiah Trotter.",
-    "pubDate": "Wed, 30 Dec 2026 21:45:08 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Oregon State\u2019s Jesse Legree re-signing ceremony backfires as star receiver heads for chaotic transfer portal",
-    "link": "https://www.foxnews.com/outkick-sports/oregon-state-jesse-legree-re-signing-ceremony-backfires-star-receiver-heads-chaotic-transfer-portal",
-    "description": "Jesse Legree re-signed with Oregon State in October, but the All-American receiver now plans to enter the transfer portal after Braden Atkinson's exit.",
-    "pubDate": "Wed, 30 Dec 2026 21:44:56 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
-    "link": "https://www.foxnews.com/world/pope-faces-backlash-over-cuba-remarks-critics-spotlight-slaughtered-christians",
-    "description": "Pope Leo XIV urged peace after President Trump's Cuba strikes, but critics say he ignored the beheading of 34 Christians in Mozambique before Christmas.",
-    "pubDate": "Wed, 30 Dec 2026 21:33:28 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "pubDate": "Wed, 30 Dec 2026 21:03:27 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "California will ring in the New Year with heavy rain and snow",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-    "description": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
-    "pubDate": "Wed, 30 Dec 2026 19:57:31 GMT",
-    "category": "weather",
-    "tag": "world",
-    "source": "NPR News",
-    "rank": 10
-  },
-  {
-    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-    "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "pubDate": "Wed, 30 Dec 2026 19:17:46 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-    "description": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base.",
-    "pubDate": "Wed, 30 Dec 2026 18:49:24 GMT",
-    "category": "politics",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
-    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-    "description": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "pubDate": "Wed, 30 Dec 2026 18:33:47 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC News",
-    "rank": 10
-  },
-  {
-    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT",
-    "category": "weather",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-    "description": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-    "pubDate": "Wed, 30 Dec 2026 18:02:06 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-    "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-    "description": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-    "pubDate": "Wed, 30 Dec 2026 17:31:40 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "NPR News",
-    "rank": 10
-  },
-  {
-    "title": "Anchorage Weather: Today - Light Snow",
-    "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "18\u00b0F. Wind N 5 mph. Snow. Cloudy, with a high near 18. North wind around 5 mph. Chance of precipitation is 90%. New snow accumulation of 2 to 4 inches possible.",
-    "pubDate": "Wed, 30 Dec 2026 22:39:05 GMT",
-    "category": "weather",
-    "tag": "weather",
-    "source": "National Weather Service Anchorage",
-    "rank": 0
-  },
-  {
     "title": "Anchorage Weather: Tonight - Light Snow Likely",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "12\u00b0F. Wind N 5 mph. Snow likely. Mostly cloudy, with a low around 12. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.",
-    "pubDate": "Wed, 30 Dec 2026 22:39:05 GMT",
+    "description": "12\u00b0F. Wind N 5 mph. Snow likely. Mostly cloudy, with a low around 12. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+    "pubDate": "Thu, 31 Dec 2026 03:22:07 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
     "rank": 0
   },
   {
-    "title": "Anchorage Weather: Thursday - Chance Light Snow",
+    "title": "Anchorage Weather: Thursday - Light Snow Likely",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "15\u00b0F. Wind N 5 mph. A chance of snow before 3pm. Mostly cloudy, with a high near 15. North wind around 5 mph. Chance of precipitation is 50%.",
-    "pubDate": "Wed, 30 Dec 2026 22:39:05 GMT",
+    "description": "15\u00b0F. Wind N 5 mph. Snow likely before 3pm. Mostly cloudy, with a high near 15. North wind around 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.",
+    "pubDate": "Thu, 31 Dec 2026 03:22:07 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
@@ -632,8 +622,8 @@
   {
     "title": "Anchorage Weather: Thursday Night - Mostly Cloudy then Slight Chance Light Snow",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "12\u00b0F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy, with a low around 12. Northeast wind around 5 mph.",
-    "pubDate": "Wed, 30 Dec 2026 22:39:05 GMT",
+    "description": "14\u00b0F. Wind NE 5 mph. A slight chance of snow after 3am. Mostly cloudy. Low around 14, with temperatures rising to around 19 overnight. Northeast wind around 5 mph. Chance of precipitation is 20%.",
+    "pubDate": "Thu, 31 Dec 2026 03:22:07 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
@@ -643,7 +633,17 @@
     "title": "Anchorage Weather: New Year's Day - Slight Chance Light Snow",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
     "description": "23\u00b0F. Wind NE 5 mph. A slight chance of snow. Partly sunny, with a high near 23. Northeast wind around 5 mph.",
-    "pubDate": "Wed, 30 Dec 2026 22:39:05 GMT",
+    "pubDate": "Thu, 31 Dec 2026 03:22:07 GMT",
+    "category": "weather",
+    "tag": "weather",
+    "source": "National Weather Service Anchorage",
+    "rank": 0
+  },
+  {
+    "title": "Anchorage Weather: Friday Night - Slight Chance Light Snow",
+    "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
+    "description": "19\u00b0F. Wind NE 5 mph. A slight chance of snow. Mostly cloudy, with a low around 19. Northeast wind around 5 mph.",
+    "pubDate": "Thu, 31 Dec 2026 03:22:07 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
