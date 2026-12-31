@@ -5,13 +5,29 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:59:34 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:31:00 GMT</lastBuildDate>
+    <item>
+      <title>OPINION: Cuba broke the silence</title>
+      <link>https://www.homernews.com/2026/12/31/opinion-cuba-broke-the-silence/</link>
+      <guid isPermaLink="false">7a2658691087a63b745e8fd15baf242a9655cf06</guid>
+      <pubDate>Thu, 31 Dec 2026 18:31:00 GMT</pubDate>
+      <description><![CDATA[The Havana strike makes an independent assessment of presidential fitness urgent]]></description>
+      <category>breaking</category>
+    </item>
     <item>
       <title>Newscast – Wednesday, Dec. 30, 2026</title>
       <link>https://feeds.ktoo.org/link/20427/17579070/newscast-wednesday-dec-30-2026</link>
       <guid isPermaLink="false">4d4e17a2855b75b28b186208156a5935bd001804</guid>
       <pubDate>Thu, 31 Dec 2026 01:59:34 GMT</pubDate>
       <description><![CDATA[In this newscast: The Alaska Federation of Natives wants the state to create a Feather Alert. It would be like an Amber Alert, but focused on Indigenous people; There's a slew of new state laws set to take effect Jan. 1; Skagway’s Ports and Harbors seeks more information before recommending mining transport plan]]></description>
+      <category>breaking</category>
+    </item>
+    <item>
+      <title>2026 was the year that AI became impossible to ignore</title>
+      <link>https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai</link>
+      <guid isPermaLink="false">35fdb2702e99614a4189b763996003ebf78cf9e6</guid>
+      <pubDate>Thu, 31 Dec 2026 17:31:03 GMT</pubDate>
+      <description><![CDATA[From AI agents going "rogue" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.]]></description>
       <category>breaking</category>
     </item>
     <item>
@@ -23,26 +39,18 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Anchorage Weather: Overnight - Chance Light Snow</title>
+      <title>Anchorage Weather: Today - Light Snow Likely</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 31 Dec 2026 11:52:39 GMT</pubDate>
-      <description><![CDATA[13°F. Wind N 5 mph. A chance of snow. Mostly cloudy, with a low around 13. North wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.]]></description>
+      <pubDate>Thu, 31 Dec 2026 19:26:26 GMT</pubDate>
+      <description><![CDATA[17°F. Wind N 0 to 5 mph. Snow likely before 3pm. Mostly cloudy, with a high near 17. North wind 0 to 5 mph. Chance of precipitation is 60%. New snow accumulation of less than one inch possible.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Thursday - Light Snow Likely then Mostly Cloudy</title>
+      <title>Anchorage Weather: Tonight - Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 31 Dec 2026 11:52:39 GMT</pubDate>
-      <description><![CDATA[17°F. Wind N 0 to 5 mph. Snow likely before noon. Mostly cloudy, with a high near 17. North wind 0 to 5 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Anchorage Weather: Thursday Night - Mostly Cloudy</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 31 Dec 2026 11:52:39 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 19:26:26 GMT</pubDate>
       <description><![CDATA[16°F. Wind NE 0 to 5 mph. Mostly cloudy, with a low around 16. Northeast wind 0 to 5 mph.]]></description>
       <category>weather</category>
     </item>
@@ -50,17 +58,57 @@
       <title>Anchorage Weather: New Year's Day - Partly Sunny then Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 31 Dec 2026 11:52:39 GMT</pubDate>
-      <description><![CDATA[24°F. Wind N 5 to 10 mph. A slight chance of snow after noon. Partly sunny, with a high near 24. North wind 5 to 10 mph.]]></description>
+      <pubDate>Thu, 31 Dec 2026 19:26:26 GMT</pubDate>
+      <description><![CDATA[24°F. Wind N 5 to 10 mph. A slight chance of snow after noon. Partly sunny, with a high near 24. North wind 5 to 10 mph. Chance of precipitation is 20%.]]></description>
       <category>weather</category>
     </item>
     <item>
       <title>Anchorage Weather: Friday Night - Slight Chance Light Snow</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Thu, 31 Dec 2026 11:52:39 GMT</pubDate>
+      <pubDate>Thu, 31 Dec 2026 19:26:26 GMT</pubDate>
       <description><![CDATA[24°F. Wind NE 5 mph. A slight chance of snow. Mostly cloudy, with a low around 24. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
+    </item>
+    <item>
+      <title>Anchorage Weather: Saturday - Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Thu, 31 Dec 2026 19:26:26 GMT</pubDate>
+      <description><![CDATA[26°F. Wind N 5 mph. A slight chance of snow after 9am. Mostly cloudy, with a high near 26. North wind around 5 mph.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>The Namesake of Cooper Landing — Part 3</title>
+      <link>https://www.homernews.com/2026/12/31/the-namesake-of-cooper-landing-part-3/</link>
+      <guid isPermaLink="false">5fc28e41711d3be5b829de92957798abe568bba0</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[AUTHOR’S NOTE: The story of Joseph M. Cooper, namesake of Cooper Landing, is not widely known, but it is important to the history of the Kenai Peninsula. Cooper spent more than a decade and a half in Alaska, and in that time, he created a large family and was instrumental in starting three mining districts. His name lives on through several central peninsula landmarks and through his numerous Alaskan descendants.]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>‘I’m serving as a catalyst’: Micciche looks toward final term</title>
+      <link>https://www.homernews.com/2026/12/31/im-serving-as-a-catalyst-micciche-looks-toward-final-term/</link>
+      <guid isPermaLink="false">926c6250dc181c065347a59edd4574013c106a53</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[Housing affordability and tax relief shape Kenai Peninsula mayor’s final term]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>A taste of home</title>
+      <link>https://www.homernews.com/2026/12/31/a-taste-of-home/</link>
+      <guid isPermaLink="false">dd4a748f8478094213a37ad4c4b8a8280a140d88</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[A recipe for pecan tassies]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Juneau Assembly members optimistic for new year after productive 2026</title>
+      <link>https://www.juneauempire.com/2026/12/31/juneau-assembly-members-optimistic-for-new-year-after-productive-2026/</link>
+      <guid isPermaLink="false">17ed03aa683969df1ea51d7adba32f0b86481582</guid>
+      <pubDate>Thu, 31 Dec 2026 13:30:00 GMT</pubDate>
+      <description><![CDATA[Flood prevention, housing and waste all saw success in 2027 according to assembly members]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Mary Joan Schneider</title>
@@ -183,195 +231,171 @@
       <category>local</category>
     </item>
     <item>
-      <title>‘We’re doing something right’: Homer’s new mayor reflects on 2026</title>
-      <link>https://www.homernews.com/2026/12/28/were-doing-something-right-homers-new-mayor-reflects-on-2026/</link>
-      <guid isPermaLink="false">2626ab994a7be1ed727377554a8b4ba85aa11189</guid>
-      <pubDate>Mon, 28 Dec 2026 14:30:00 GMT</pubDate>
-      <description><![CDATA[Erickson looks to strengthen infrastructure and build for the next generation]]></description>
-      <category>local</category>
+      <title>Sudden cardiac arrest symptoms are missed by most people, doctors warn</title>
+      <link>https://www.foxnews.com/health/sudden-cardiac-arrest-symptoms-missed-most-people-doctors-warn</link>
+      <guid isPermaLink="false">6e5adb2a6f723636deb85181878f59a5c59a5342</guid>
+      <pubDate>Thu, 31 Dec 2026 19:05:58 GMT</pubDate>
+      <description><![CDATA[Fewer than one in four people who felt warning signs before sudden cardiac arrest called 911, new research from Cedars-Sinai Health Sciences University finds.]]></description>
+      <category>weather</category>
     </item>
     <item>
-      <title>Chamber exec says housing key to Juneau’s economic success</title>
-      <link>https://www.juneauempire.com/2026/12/28/chamber-exec-says-housing-key-to-juneaus-economic-success/</link>
-      <guid isPermaLink="false">2c175386e81b7cd6e4e420eed73a5d2be0bbe9f4</guid>
-      <pubDate>Mon, 28 Dec 2026 09:30:00 GMT</pubDate>
-      <description><![CDATA[Despite stagnant population trend, Juneau still requires almost 1,000 new housing units]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>This Day in Alaska History-December 27th, 1909</title>
-      <link>https://alaska-native-news.com/december-27th-1909/46600/</link>
-      <guid isPermaLink="false">46025200a28f11afce9902ee3258a1ca8ef0a2e3</guid>
-      <pubDate>Sun, 27 Dec 2026 14:00:54 GMT</pubDate>
-      <description><![CDATA[On December 27th, 1909, Dr Frederick Cook was expelled from The Explorers Club. Cook in 1908 claimed to have made it to the North Pole a full year ahead of Peary. Many found his claim to be unfounded. Cook’s account of scaling Denali was also discredited. After being booted from the club, Cook thought seclusion […]]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Four rural Kenai Peninsula schools could lose counselor visits</title>
-      <link>https://www.homernews.com/2026/12/27/four-rural-kenai-peninsula-schools-could-lose-counselor-visits/</link>
-      <guid isPermaLink="false">040554c3cbb8e7ef142e0224c255c528bf1d15a7</guid>
-      <pubDate>Sun, 27 Dec 2026 13:30:00 GMT</pubDate>
-      <description><![CDATA[Homer nonprofit seeks to replace a $134,100 grant set to expire in June]]></description>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Caitlin Clark is the face of the WNBA, but many in the sports media wish it were Paige Bueckers</title>
-      <link>https://www.foxnews.com/outkick-sports/caitlin-clark-face-wnba-sports-media-wish-paige-bueckers</link>
-      <guid isPermaLink="false">1eed2f125acf8cdad48fa1c422413e031db67472</guid>
-      <pubDate>Thu, 31 Dec 2026 11:41:35 GMT</pubDate>
-      <description><![CDATA[The WNBA had the nerve to play an entire season between two predictions that Paige Bueckers would win MVP, and Caitlin Clark made pretty good use of it.]]></description>
+      <title>Lindsey Vonn trades in hard launch bikini for PDA on the slopes, New Year's Eve red flag &amp; surprise divorces</title>
+      <link>https://www.foxnews.com/outkick-sports/lindsey-vonn-trades-hard-launch-bikini-pda-slopes-new-years-eve-red-flag-surprise-divorces</link>
+      <guid isPermaLink="false">8a004f27e758406289f6753c1453bca5a6598ac5</guid>
+      <pubDate>Thu, 31 Dec 2026 19:05:34 GMT</pubDate>
+      <description><![CDATA[Lindsey Vonn and boyfriend Matthieu Bailet shared PDA on the slopes in Italy, proving the Olympic great's September bikini hard launch was the real deal.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</title>
-      <link>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">201de138a446744d96eff32e1cfc6503accc9389</guid>
-      <pubDate>Thu, 31 Dec 2026 11:25:36 GMT</pubDate>
-      <description><![CDATA[The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.]]></description>
+      <title>'Dune: Part Three' star Anya Taylor-Joy sizzles in sheer black dress during NYC outing</title>
+      <link>https://www.foxnews.com/entertainment/dune-part-three-star-anya-taylor-joy-sizzles-sheer-black-dress-during-nyc-outing</link>
+      <guid isPermaLink="false">8e26997462a3c7a13f8dca5842ccf2b1ac80bdee</guid>
+      <pubDate>Thu, 31 Dec 2026 19:03:51 GMT</pubDate>
+      <description><![CDATA[Anya Taylor-Joy stunned in a sheer striped dress at a "Saturday Night Live" after party, supporting "Dune: Part Three" co-star Timothée Chalamet.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>At least 28 dead and dozens missing after avalanche buries Kashmir village</title>
+      <title>Megadeth frontman Dave Mustaine discovered throat cancer after dentist visit for mouth pain</title>
+      <link>https://www.foxnews.com/entertainment/megadeth-frontman-dave-mustaine-discovered-throat-cancer-dentist-visit-mouth-pain</link>
+      <guid isPermaLink="false">1faed4538c0a1631ef0d94b5642897e58431cecd</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:25 GMT</pubDate>
+      <description><![CDATA[Dave Mustaine expected a quick fox for a nagging pain in his mouth, until a dentist visit later revealed squamous cell carcinoma at the base of his tongue.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>The politicians who lost their careers to scandal in 2026</title>
+      <link>https://www.foxnews.com/politics/politicians-lost-careers-scandal-2026</link>
+      <guid isPermaLink="false">1c793ec068a4175ef9e4d45f65d16389c6bbe849</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:17 GMT</pubDate>
+      <description><![CDATA[Graham Platner abandoned his Maine Senate campaign in July in response to sexual assault allegations he denies after allies like Ro Khanna withdrew endorsements.]]></description>
+      <category>politics</category>
+    </item>
+    <item>
+      <title>Bryan Kohberger's family questioned whether he committed Idaho college murders before arrest: FBI interview</title>
+      <link>https://www.foxnews.com/us/bryan-kohberger-family-questioned-whether-committed-idaho-college-murders-before-arrest-fbi-interview</link>
+      <guid isPermaLink="false">4237dba13ba1daac9c5ec101e23d9dd6d303f92e</guid>
+      <pubDate>Thu, 31 Dec 2026 18:53:04 GMT</pubDate>
+      <description><![CDATA[Amanda Kohberger told FBI agents the family fought over Bryan Kohberger's white Hyundai Elantra days before his arrest in the Idaho student murders case.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Where will it rain for New Year's weekend? What to know as 2027 nears</title>
+      <link>https://www.foxweather.com/weather-news/where-rain-new-years-weekend-kalshi</link>
+      <guid isPermaLink="false">e17638f79f3e8580dd8b3c1debdc1137505a83b9</guid>
+      <pubDate>Thu, 31 Dec 2026 18:37:35 GMT</pubDate>
+      <description><![CDATA[As 2026 comes to an end, the new year will start wet, with storms expected to bring rain to some cities over the holiday weekend.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Save money on grocery waste with this hands-free vacuum sealer that’s on sale</title>
+      <link>https://www.foxnews.com/deals/fresko-vacuum-sealer-deal</link>
+      <guid isPermaLink="false">bb9772b29a6d1d19682c404de819e388cffb42f1</guid>
+      <pubDate>Thu, 31 Dec 2026 18:32:32 GMT</pubDate>
+      <description><![CDATA[Save money and stick to your New Years goals by cooking in bulk and freezing individual portions with this hands-free vacuum sealer, now on sale.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Incoming socialist Dem blames US bombs for East LA’s scorching summers amid Cuba strikes</title>
+      <link>https://www.foxnews.com/media/incoming-socialist-dem-blames-us-bombs-east-la-scorching-summers-amid-cuba-strikes</link>
+      <guid isPermaLink="false">10f64557e7b801894a8e459fa7f4652e44ff44c5</guid>
+      <pubDate>Thu, 31 Dec 2026 18:31:50 GMT</pubDate>
+      <description><![CDATA[Rep.-elect Angela Gonzales-Torres blamed overseas bombing for record East LA summer heat and called for military spending to fund schools instead.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Teen dies and eight in hospital after Dudley car and bus crash</title>
+      <link>https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">3f6b4687a8bf42c1bc7b8be9467f66f534c1b407</guid>
+      <pubDate>Thu, 31 Dec 2026 18:24:35 GMT</pubDate>
+      <description><![CDATA[The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Michelle Pfeiffer loves loose black turtlenecks — we found one for $20</title>
+      <link>https://www.foxnews.com/deals/michelle-pfeiffer-black-turtleneck-deal</link>
+      <guid isPermaLink="false">9e655ffcd5c123dba8d1ef3537dafb19f6595a76</guid>
+      <pubDate>Thu, 31 Dec 2026 18:23:10 GMT</pubDate>
+      <description><![CDATA[Michelle Pfeiffer is often spotted in a black turtleneck sweater, and we found a $20 lookalike on Amazon with 6,000 five-star reviews, plus five other options to shop.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies</title>
+      <link>https://www.foxnews.com/outkick-sports/memoriam-2026-honoring-mike-ditka-lou-holtz-tom-jackson-sports-legends-left-legacies</link>
+      <guid isPermaLink="false">7e2eed905072307cd2cae84ee43474af29f70a5c</guid>
+      <pubDate>Thu, 31 Dec 2026 18:20:46 GMT</pubDate>
+      <description><![CDATA[From Mike Ditka's Super Bowl glory to Chuck Norris' martial arts dominance, 30 unforgettable sports figures who shaped American competition died in 2026.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>At least 31 dead and dozens missing after avalanche buries Kashmir village</title>
       <link>https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="false">3107503c5639ecc092c7591e7eafe4d876b2a345</guid>
-      <pubDate>Thu, 31 Dec 2026 11:19:18 GMT</pubDate>
-      <description><![CDATA[At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.]]></description>
+      <pubDate>Thu, 31 Dec 2026 17:53:40 GMT</pubDate>
+      <description><![CDATA[Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir</title>
-      <link>https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir</link>
-      <guid isPermaLink="false">6cbe4322e63f34ec0a32ce2c48104a58bf80dc86</guid>
-      <pubDate>Thu, 31 Dec 2026 11:13:35 GMT</pubDate>
-      <description><![CDATA[At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.]]></description>
+      <title>'This is no way to live': Cubans call for change after US strikes</title>
+      <link>https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">a2e4cbb0e9f92dff59cdbe0b1cbaad23192236ca</guid>
+      <pubDate>Thu, 31 Dec 2026 17:51:20 GMT</pubDate>
+      <description><![CDATA[Cubans in Havana tell the BBC about what change they wish to see in their country.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Tour bus crashes in Turkey, killing 23 and injuring 25</title>
-      <link>https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">9a6fa192484fd3c9336bf6c6aa3c2d00cfce776d</guid>
-      <pubDate>Thu, 31 Dec 2026 11:08:35 GMT</pubDate>
-      <description><![CDATA[The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.]]></description>
+      <title>In Greece, efforts grow to revive the craft of traditional wooden boat-building</title>
+      <link>https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing</link>
+      <guid isPermaLink="false">8b8cd508a126298ba6cb5d24d130b42c3dfa134e</guid>
+      <pubDate>Thu, 31 Dec 2026 17:24:51 GMT</pubDate>
+      <description><![CDATA[The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>How to avoid a New Year's Day hangover — and the drinks experts say to skip</title>
-      <link>https://www.foxnews.com/food-drink/how-avoid-new-years-day-hangover-drinks-experts-say-skip</link>
-      <guid isPermaLink="false">ef941d79e525ec8e280c95c4d47ba55d51321931</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:46 GMT</pubDate>
-      <description><![CDATA[Canned cocktails and seltzers may hide ingredients that fuel a hangover, experts warn, sharing New Year's Eve advice on sugary drinks, hydration and food.]]></description>
+      <title>Actor sues over Grand Theft Auto 6 character's resemblance to him</title>
+      <link>https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">917879f5e6147035db951963d0f8b75be7a2cf59</guid>
+      <pubDate>Thu, 31 Dec 2026 17:09:13 GMT</pubDate>
+      <description><![CDATA[George Anthony Richardson says images of Boobie Ike are "substantially" similar to his own likeness.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Peacekeeping mission ends on New Year’s Eve with terrorists still armed half a century later</title>
-      <link>https://www.foxnews.com/world/peacekeeping-mission-ends-new-years-eve-terrorists-still-armed-half-century-later</link>
-      <guid isPermaLink="false">5f1f969d11926db13d0075bc836ddf7dc7e2084b</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:35 GMT</pubDate>
-      <description><![CDATA[Israel's military opposes any United Nations successor force in southern Lebanon, saying decades of international intervention failed to disarm Hezbollah.]]></description>
+      <title>Family of 4 tragically killed in carbon monoxide leak at their Virginia home just days after Christmas</title>
+      <link>https://www.foxweather.com/weather-news/family-killed-carbon-monoxide-leak-virginia-days-after-christmas</link>
+      <guid isPermaLink="false">c0b10b3cfdac9b51084674630500d6695da10432</guid>
+      <pubDate>Thu, 31 Dec 2026 16:52:09 GMT</pubDate>
+      <description><![CDATA[A family of four was tragically killed after a carbon monoxide leak inside their home just days after Christmas and a surprise snowstorm for many.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Mother found dead at Dulwich home helped women flee violence, family say</title>
+      <link>https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">fbc112f311d24ee64ae4fca42093200187a381b9</guid>
+      <pubDate>Thu, 31 Dec 2026 15:45:42 GMT</pubDate>
+      <description><![CDATA[Melanie Carew's family say she "always believed in the best of people", after her death on Monday.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Most iconic New Year's staple actually got cheaper this year as other prices continue to surge</title>
-      <link>https://www.foxnews.com/politics/most-iconic-new-years-staple-actually-got-cheaper-year-other-prices-continue-surge</link>
-      <guid isPermaLink="false">3b43c6ef6e7e9a107e238275aef822f90771b8fd</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:29 GMT</pubDate>
-      <description><![CDATA[At-home alcohol prices fell 0.7% over the year through November as CPI data show spirits and wine cost less while beer and grocery prices keep rising.]]></description>
+      <title>Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way</title>
+      <link>https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">201de138a446744d96eff32e1cfc6503accc9389</guid>
+      <pubDate>Thu, 31 Dec 2026 14:55:56 GMT</pubDate>
+      <description><![CDATA[A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Eleven Forbes 30 Under 30 honorees trade early stardom for criminal charges, convictions or prison time</title>
-      <link>https://www.foxnews.com/us/eleven-forbes-30-under-30-honorees-trade-early-stardom-criminal-charges-convictions-prison-time</link>
-      <guid isPermaLink="false">d0e870e335eed8db2375e0373a4f0595e1eaf7fb</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:17 GMT</pubDate>
-      <description><![CDATA[Caroline Ellison, Sam Bankman-Fried and Martin Shkreli all made Forbes' 30 Under 30 lists before criminal convictions and prison sentences derailed them.]]></description>
-      <category>world</category>
+      <title>Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK</title>
+      <link>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">c998674d292d457a0796555ac662f74e89c24fab</guid>
+      <pubDate>Thu, 31 Dec 2026 12:34:04 GMT</pubDate>
+      <description><![CDATA[Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.]]></description>
+      <category>weather</category>
     </item>
     <item>
-      <title>‘Historic moments’: María Corina Machado credits Trump's foreign policy for opening to free Cuba, Venezuela</title>
-      <link>https://www.foxnews.com/media/historic-moments-maria-corina-machado-credits-trump-foreign-policy-opening-free-cuba-venezuela</link>
-      <guid isPermaLink="false">fa9a1d1880f176b77ae14454820e3139782cef0e</guid>
-      <pubDate>Thu, 31 Dec 2026 11:00:13 GMT</pubDate>
-      <description><![CDATA[María Corina Machado says the U.S. strike on Havana's naval shipyard creates a real opening for Cuban freedom after 70 years of dictatorship.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Al Jazeera cameraman killed in drone strike on hotel in Sudan</title>
-      <link>https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">1e6b3f29fffb4b5f76b5cfddc69706ea615c0e81</guid>
-      <pubDate>Thu, 31 Dec 2026 10:52:37 GMT</pubDate>
-      <description><![CDATA[Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Nigerian singer surrenders to police after concert no-show sparks deadly rampage</title>
-      <link>https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">97525aedf2900318fe6b23efff174934cb063caa</guid>
-      <pubDate>Thu, 31 Dec 2026 10:26:02 GMT</pubDate>
-      <description><![CDATA[There have been several deadly crowd-related incidents in Nigeria during the festive season.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>UK woman trafficked to Epstein ranch, New Mexico investigation alleges</title>
-      <link>https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">05b936ca1803988d7b40bc77aa872618aa3897be</guid>
-      <pubDate>Thu, 31 Dec 2026 10:11:44 GMT</pubDate>
-      <description><![CDATA[The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes</title>
-      <link>https://www.foxnews.com/world/cuba-residents-describe-life-communist-rule-see-hope-trumps-airstrikes</link>
-      <guid isPermaLink="false">5ba1bf0605e0903a476b68cc6865ca6bedbeb255</guid>
-      <pubDate>Thu, 31 Dec 2026 10:03:00 GMT</pubDate>
-      <description><![CDATA[Cubans weigh in following Trump administration's strikes on Havana, under the pretext of destroying offensive drone capabilities.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock</title>
-      <link>https://www.foxnews.com/opinion/elon-musks-greatest-gift-americas-children-didnt-come-spacex-stock</link>
-      <guid isPermaLink="false">9a24d1ecdf0b07ca14093d513919171e52ec8ee7</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:55 GMT</pubDate>
-      <description><![CDATA[SpaceX began depositing shares into Trump Accounts for 9 million American kids, with CEO Elon Musk matching each gift, totaling roughly $300 per child.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Mamdani picks a fight with Amazon. New Yorkers could get the legal bill</title>
-      <link>https://www.foxnews.com/opinion/mamdani-picks-fight-amazon-new-yorkers-could-get-legal-bill</link>
-      <guid isPermaLink="false">05eac5b949b6e027633e2aedcf337afe3f06e3cc</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
-      <description><![CDATA[Mamdani is set to sign a bill targeting Amazon's delivery network, but federal law and Supreme Court precedent suggest the city may not have the power to enforce it.]]></description>
-      <category>politics</category>
-    </item>
-    <item>
-      <title>Jazz historian Kevin Whitehead remembers a few musicians who died in 2026</title>
-      <link>https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026</link>
-      <guid isPermaLink="false">5d69130c0d4d68444592c91f45b7cd1d52b6933f</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
-      <description><![CDATA[We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>4 tiny tweaks to help you get back into an old hobby</title>
-      <link>https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby</link>
-      <guid isPermaLink="false">591e706bdf13e68a97dbd7fa30359e3633aaf61d</guid>
-      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
-      <description><![CDATA[Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners</title>
-      <link>https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire</link>
-      <guid isPermaLink="false">9ef3835bb9c0acd52ae9c4b77ef1739210642fb1</guid>
-      <pubDate>Thu, 31 Dec 2026 09:56:52 GMT</pubDate>
-      <description><![CDATA[Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>From heaven or right next door? Why a stranger could be your angel</title>
-      <link>https://www.foxnews.com/opinion/heaven-or-right-next-door-why-stranger-could-be-your-angel</link>
-      <guid isPermaLink="false">8ecad8362d66aba4a0ebadd63fe753fe34f9a723</guid>
-      <pubDate>Thu, 31 Dec 2026 09:50:52 GMT</pubDate>
-      <description><![CDATA[Dr. Marc Siegel explores how faith, angels and everyday human messengers bring comfort, hope and healing in our darkest hours.]]></description>
+      <title>Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes</title>
+      <link>https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">fea2c35370b9a461b635d78a9b2c79485d154a76</guid>
+      <pubDate>Thu, 31 Dec 2026 12:33:17 GMT</pubDate>
+      <description><![CDATA[Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.]]></description>
       <category>world</category>
     </item>
     <item>
@@ -396,6 +420,14 @@
       <guid isPermaLink="false">afca472c4d00f79c6a0b0a5ee8afbc625298ac76</guid>
       <pubDate>Wed, 30 Dec 2026 19:40:42 GMT</pubDate>
       <description><![CDATA[As winter is in full swing across the U.S., the northeast is expected to see snow by the end of this week for the holiday weekend.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>Atmospheric river unleashes dangerous flooding, heavy snow and blizzard conditions across California</title>
+      <link>https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions</link>
+      <guid isPermaLink="false">93c14d03084f49164f32da052a2facfb1328d787</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:09 GMT</pubDate>
+      <description><![CDATA[California is in the midst of a four-day barrage of atmospheric river storms causing flash flooding, heavy downpours and life-threatening blizzard conditions in the mountains.]]></description>
       <category>weather</category>
     </item>
     <item>
@@ -492,38 +524,6 @@
       <guid isPermaLink="false">fa0564d93fbfa1886efb294317d05b371723c4bd</guid>
       <pubDate>Mon, 28 Dec 2026 15:55:34 GMT</pubDate>
       <description><![CDATA[A hiker that was reported missing during severe weather while climbing Mount Washington has been found dead after a 40-hour-long search. Officials said they received an emergency notification from New Hampshire State Police about an overdue and missing hiker on Christmas Eve.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Rare December tropical disturbance designated Invest 95L in open Atlantic just days before 2027</title>
-      <link>https://www.foxweather.com/weather-news/rare-december-tropical-disturbance-designated-open-atlantic</link>
-      <guid isPermaLink="false">4185192db1327038d25a73f308644471fad569d4</guid>
-      <pubDate>Sun, 27 Dec 2026 23:14:38 GMT</pubDate>
-      <description><![CDATA[The National Hurricane Center has designated Invest 95L in the open Atlantic basin — but it comes with a rare twist. It's happening nearly a month outside of hurricane season.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>New Year's weather outlook: Super El Niño keeps West Coast slammed and East Coast bracing for storms</title>
-      <link>https://www.foxweather.com/weather-news/new-year-weather-outlook-super-el-nino-2027</link>
-      <guid isPermaLink="false">2a253ad052c62f600c961e38b9eeaf1141a2c76a</guid>
-      <pubDate>Sun, 27 Dec 2026 21:44:51 GMT</pubDate>
-      <description><![CDATA[As the new year approaches, get ready for more frigid temperatures and nasty storms across the country. As a Super El Niño continues to affect most of the U.S., it could trigger an interesting weather pattern for millions of Americans in January.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Intense atmospheric river to hammer California with relentless downpours, feet of snow and dangerous travel</title>
-      <link>https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow</link>
-      <guid isPermaLink="false">3b551ade946f1db150279623b57342c1fde73326</guid>
-      <pubDate>Sun, 27 Dec 2026 15:45:01 GMT</pubDate>
-      <description><![CDATA[A major El Niño-fueled, multiday storm onslaught is unleashing four straight days of Level 3 out of 4 flash flood threats, violent wind gusts and extreme snow for the Sierra Nevada across the Golden State into New Year’s Day.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel</title>
-      <link>https://www.foxweather.com/weather-news/atmospheric-rivers-slam-california-relentless-downpours-mountain-snow</link>
-      <guid isPermaLink="false">3b551ade946f1db150279623b57342c1fde73326</guid>
-      <pubDate>Sun, 27 Dec 2026 15:45:01 GMT</pubDate>
-      <description><![CDATA[The West Coast is bracing for a multi-day weather onslaught as three back-to-back storms take aim at California, threatening to trigger dangerous mudslides across recent burn scars and bury the Sierra Nevada under feet of snow.]]></description>
       <category>weather</category>
     </item>
   </channel>
