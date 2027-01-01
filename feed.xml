@@ -5,7 +5,15 @@
     <link>https://akpulselive.com/</link>
     <description>A custom WEB/RSS feed published by a Bot.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Letter: How our world is changing from climate change</title>
+      <link>https://www.juneauempire.com/2027/01/01/letter-how-our-world-is-changing-from-climate-change/</link>
+      <guid isPermaLink="false">e8510e56daf32f5f3f2e20aac3ccf99c603c20c2</guid>
+      <pubDate>Fri, 01 Jan 2027 13:30:00 GMT</pubDate>
+      <description><![CDATA[Our world is changing at an unprecedented pace due to climate change, and the signs are now impossible to ignore. From record-breaking summer temperatures to increasingly severe weather, the environmental shifts we once spoke of as future threats are happening right now, with record high tides devastating the West Coast and the massive storms wreaking havoc on the East Coast.]]></description>
+      <category>breaking</category>
+    </item>
     <item>
       <title>OPINION: Cuba broke the silence</title>
       <link>https://www.homernews.com/2026/12/31/opinion-cuba-broke-the-silence/</link>
@@ -23,14 +31,6 @@
       <category>breaking</category>
     </item>
     <item>
-      <title>Woman has to wear stoma bag after developing E. coli following Egypt holiday</title>
-      <link>https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">d2dcc9e35af097a8eea89ae207ebf5419e459d73</guid>
-      <pubDate>Fri, 01 Jan 2027 07:05:31 GMT</pubDate>
-      <description><![CDATA[Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.]]></description>
-      <category>breaking</category>
-    </item>
-    <item>
       <title>From historic storms to record extremes, 10 weather events that defined 2026</title>
       <link>https://www.foxweather.com/weather-news/look-back-significant-weather-events-during-2026</link>
       <guid isPermaLink="false">5f1058acd11d32113ce4b6002afaa0a425623c22</guid>
@@ -39,44 +39,68 @@
       <category>breaking</category>
     </item>
     <item>
+      <title>Anchorage Weather: New Year's Day - Slight Chance Light Snow</title>
+      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
+      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
+      <pubDate>Fri, 01 Jan 2027 17:54:24 GMT</pubDate>
+      <description><![CDATA[22°F. Wind NE 5 to 10 mph. A slight chance of snow after 9am. Partly sunny, with a high near 22. Northeast wind 5 to 10 mph. Chance of precipitation is 20%.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
       <title>Anchorage Weather: Tonight - Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Fri, 01 Jan 2027 09:12:52 GMT</pubDate>
-      <description><![CDATA[12°F. Wind NE 0 to 5 mph. Mostly cloudy, with a low around 12. Northeast wind 0 to 5 mph.]]></description>
+      <pubDate>Fri, 01 Jan 2027 17:54:24 GMT</pubDate>
+      <description><![CDATA[21°F. Wind NE 5 mph. Mostly cloudy, with a low around 21. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: New Year's Day - Partly Sunny then Slight Chance Light Snow</title>
+      <title>Anchorage Weather: Saturday - Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Fri, 01 Jan 2027 09:12:52 GMT</pubDate>
-      <description><![CDATA[21°F. Wind N 5 to 10 mph. A slight chance of snow after noon. Partly sunny, with a high near 21. North wind 5 to 10 mph. Chance of precipitation is 20%.]]></description>
+      <pubDate>Fri, 01 Jan 2027 17:54:24 GMT</pubDate>
+      <description><![CDATA[26°F. Wind N 5 mph. Mostly cloudy, with a high near 26. North wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Friday Night - Slight Chance Light Snow</title>
+      <title>Anchorage Weather: Saturday Night - Slight Chance Light Snow then Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Fri, 01 Jan 2027 09:12:52 GMT</pubDate>
-      <description><![CDATA[21°F. Wind NE 5 mph. A slight chance of snow. Mostly cloudy, with a low around 21. Northeast wind around 5 mph. Chance of precipitation is 20%.]]></description>
+      <pubDate>Fri, 01 Jan 2027 17:54:24 GMT</pubDate>
+      <description><![CDATA[23°F. Wind NE 5 mph. A slight chance of snow between 9pm and midnight. Mostly cloudy, with a low around 23. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Saturday - Slight Chance Light Snow</title>
+      <title>Anchorage Weather: Sunday - Mostly Cloudy</title>
       <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
       <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Fri, 01 Jan 2027 09:12:52 GMT</pubDate>
-      <description><![CDATA[26°F. Wind N 5 mph. A slight chance of snow after 9am. Mostly cloudy, with a high near 26. North wind around 5 mph.]]></description>
+      <pubDate>Fri, 01 Jan 2027 17:54:24 GMT</pubDate>
+      <description><![CDATA[27°F. Wind NE 5 mph. Mostly cloudy, with a high near 27. Northeast wind around 5 mph.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Anchorage Weather: Saturday Night - Mostly Cloudy</title>
-      <link>https://forecast.weather.gov/MapClick.php?lat=61.2176&amp;lon=-149.8997</link>
-      <guid isPermaLink="false">0bc479eb111808dfc35adc0185e75c3c6244b287</guid>
-      <pubDate>Fri, 01 Jan 2027 09:12:52 GMT</pubDate>
-      <description><![CDATA[23°F. Wind NE 5 mph. Mostly cloudy, with a low around 23. Northeast wind around 5 mph.]]></description>
-      <category>weather</category>
+      <title>‘Unaffordable for a lot of people’: Kenai Peninsula rents climb 12.4%</title>
+      <link>https://www.homernews.com/2027/01/01/unaffordable-for-a-lot-of-people-kenai-peninsula-rents-climb-12-4/</link>
+      <guid isPermaLink="false">f225297d11ad81ea0d2619d999ffd6ccf9692f80</guid>
+      <pubDate>Fri, 01 Jan 2027 14:30:00 GMT</pubDate>
+      <description><![CDATA[A local nonprofit hopes to expand its affordable housing supply by 27%]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Homer chamber seeks longer stays as tour bus visits nearly double</title>
+      <link>https://www.homernews.com/2027/01/01/homer-chamber-seeks-longer-stays-as-tour-bus-visits-nearly-double/</link>
+      <guid isPermaLink="false">acc3ce8963346070e1d68b17bca7549c99960fa6</guid>
+      <pubDate>Fri, 01 Jan 2027 14:30:00 GMT</pubDate>
+      <description><![CDATA[Taxable sales rose 5.5% through September despite signs of weaker spending]]></description>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Children’s Exploration Center set to open in Juneau</title>
+      <link>https://www.juneauempire.com/2027/01/01/childrens-exploration-center-set-to-open-in-juneau/</link>
+      <guid isPermaLink="false">24941e361fef190596e705cd1f34c65d9b3ebf87</guid>
+      <pubDate>Fri, 01 Jan 2027 12:30:00 GMT</pubDate>
+      <description><![CDATA[Open house set for Jan. 8 for center designed to promote lifelong learning among young Alaskans]]></description>
+      <category>local</category>
     </item>
     <item>
       <title>Temporary Protected Status for Ukrainians extended by Trump administration until April 19</title>
@@ -223,171 +247,163 @@
       <category>local</category>
     </item>
     <item>
-      <title>Diesel price spike boosts monthly rural Alaska electric bills above $1,000</title>
-      <link>https://alaskabeacon.com/2026/12/29/shock-outrage-and-fear-diesel-price-spike-boosts-monthly-rural-alaska-electric-bills-above-1000/</link>
-      <guid isPermaLink="false">aaed3b44a3956697396fee69702f44e5d7912926</guid>
-      <pubDate>Tue, 29 Dec 2026 14:10:24 GMT</pubDate>
-      <description><![CDATA[Morgan Johnson got a painful surprise when he saw his most recent monthly electric bill: it had more than tripled — to some $1,400 from the usual $400, he said. Others in Ambler, the off-road-system village in Northwest Alaska where Johnson lives, got similar bills. “People were just outraged, wondering how they’re going to pay […]]]></description>
-      <category>local</category>
+      <title>Kashmir villagers tell BBC they dug for avalanche survivors for days</title>
+      <link>https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">02eb53c2e05f15987df5f9f28472b0a5ae8c1562</guid>
+      <pubDate>Fri, 01 Jan 2027 17:37:50 GMT</pubDate>
+      <description><![CDATA[Local people were left to search for survivors on their own as mobile networks were down and roads blocked.]]></description>
+      <category>world</category>
     </item>
     <item>
-      <title>OPINION: Show up for the losses you can’t see</title>
-      <link>https://www.homernews.com/2026/12/29/opinion-show-up-for-the-losses-you-cant-see/</link>
-      <guid isPermaLink="false">15f3c30a3b45e5307271adc7f77c57d59d2d925a</guid>
-      <pubDate>Tue, 29 Dec 2026 12:30:00 GMT</pubDate>
-      <description><![CDATA[Approximately 1 in 5 pregnancies end in miscarriage, and yet, it’s seldom spoken of]]></description>
-      <category>local</category>
+      <title>3 injured after reported box truck explosion in Manhattan, FDNY says</title>
+      <link>https://www.foxnews.com/us/injured-after-reported-box-truck-explosion-manhattan-fdny-says</link>
+      <guid isPermaLink="false">1f5d6682e1f2b53ee9d1867c29774be218bec163</guid>
+      <pubDate>Fri, 01 Jan 2027 17:33:33 GMT</pubDate>
+      <description><![CDATA[Three people were injured after a box truck exploded in Manhattan on Friday, firefighters announced in a statement.]]></description>
+      <category>world</category>
     </item>
     <item>
-      <title>Storm Eric brings New Year's Day snow and wind warnings for parts of UK</title>
-      <link>https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">c998674d292d457a0796555ac662f74e89c24fab</guid>
-      <pubDate>Fri, 01 Jan 2027 09:03:55 GMT</pubDate>
-      <description><![CDATA[Some snow, ice and strong winds are in the forecast as people celebrate the new year.]]></description>
+      <title>New Year's storm batters California with more drenching rains and a blizzard in the mountains</title>
+      <link>https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california</link>
+      <guid isPermaLink="false">7fd5a8f3e528bd5dff64c14009846f316d285150</guid>
+      <pubDate>Fri, 01 Jan 2027 17:24:12 GMT</pubDate>
+      <description><![CDATA[Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.]]></description>
       <category>weather</category>
     </item>
     <item>
-      <title>Morning news brief</title>
-      <link>https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief</link>
-      <guid isPermaLink="false">54f1a93ebb1d7c7695c9d6d1f06e98a2a9bbedd5</guid>
-      <pubDate>Fri, 01 Jan 2027 09:03:42 GMT</pubDate>
-      <description><![CDATA[Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.]]></description>
+      <title>Common day-one treadmill mistake could derail your New Year's workout</title>
+      <link>https://www.foxnews.com/health/common-day-one-treadmill-mistake-could-derail-new-years-workout</link>
+      <guid isPermaLink="false">059071340233e9defb0715dcc85586a26a89f614</guid>
+      <pubDate>Fri, 01 Jan 2027 17:21:00 GMT</pubDate>
+      <description><![CDATA[Beginners starting a new treadmill routine in a new year are warned to skip steep inclines on day one, even as a 2025 study weighs the viral 12-3-30 workout against running.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>More than 30 dead and dozens missing in Kashmir avalanche that buried village</title>
-      <link>https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">e044c17659b4afc6b5c8315841e91323e47cf0d0</guid>
-      <pubDate>Fri, 01 Jan 2027 07:50:49 GMT</pubDate>
-      <description><![CDATA[The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.]]></description>
+      <title>Watch: BBC reports from inside Havana shipyard targeted by US strikes</title>
+      <link>https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">707866bd52277998b1fd618225db79140e4e7c7d</guid>
+      <pubDate>Fri, 01 Jan 2027 17:12:38 GMT</pubDate>
+      <description><![CDATA[BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban</title>
-      <link>https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban</link>
-      <guid isPermaLink="false">68d84359ffdc60277aaa0da0f87e6f1ffc82fe66</guid>
-      <pubDate>Fri, 01 Jan 2027 07:00:15 GMT</pubDate>
-      <description><![CDATA[The Second Amendment Foundation seeks summary judgment against New York's public transit gun ban, arguing the law leaves law-abiding riders defenseless.]]></description>
+      <title>Elizabeth Hurley, Heidi Klum and Sofía Vergara draw praise for ageless looks in 2026 swimsuit photos</title>
+      <link>https://www.foxnews.com/entertainment/elizabeth-hurley-heidi-klum-sofia-vergara-draw-praise-ageless-looks-2026-swimsuit-photos</link>
+      <guid isPermaLink="false">adeb4c6061c1d5eea5c479886ac014ff0b550d97</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:21 GMT</pubDate>
+      <description><![CDATA[Elizabeth Hurley, 61, shared a yellow string bikini photo for her birthday, while Heidi Klum and Sofía Vergara stunned fans with swimsuit posts.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Two arrested after man dies in Slough triple stabbing</title>
-      <link>https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">c0a20f8d7cdc0c1cb5e56d630e26f197abccfee6</guid>
-      <pubDate>Fri, 01 Jan 2027 06:39:10 GMT</pubDate>
-      <description><![CDATA[Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.]]></description>
+      <title>Texas Longhorns favored over Wake Forest Demon Deacons in Rose Bowl with serious rain concerns</title>
+      <link>https://www.foxnews.com/outkick-betting/texas-longhorns-favored-wake-forest-demon-deacons-rose-bowl-serious-rain-concerns</link>
+      <guid isPermaLink="false">107f7a72e6bfd1f61142a65bc60d36e0a1f14187</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:12 GMT</pubDate>
+      <description><![CDATA[Happy New Year brings the Rose Bowl as the Texas Longhorns face the Wake Forest Demon Deacons, with rain expected to impact the point spread.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes</title>
-      <link>https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">0f7c6d1f6b9f04f2c97643d073cebc4839ec003d</guid>
-      <pubDate>Fri, 01 Jan 2027 06:13:43 GMT</pubDate>
-      <description><![CDATA[President Trump accuses Iran of "misbehaving" after Tehran said it was "locked and loaded" to confront any new aggression.]]></description>
+      <title>Powerful storm threatens second tornado near Los Angeles</title>
+      <link>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">f33bc30257184dfc0c8cfc6f49b64c4978155821</guid>
+      <pubDate>Fri, 01 Jan 2027 16:37:30 GMT</pubDate>
+      <description><![CDATA[Southern California grappling with excessive rainfall, high winds, and potential flooding.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
+      <title>From midnight grapes to smashed pomegranates: 3 foods said to bring good luck in a new year</title>
+      <link>https://www.foxnews.com/food-drink/from-midnight-grapes-smashed-pomegranates-3-foods-bring-luck-new-year</link>
+      <guid isPermaLink="false">e4fc9e0e8b88a78d9e1227b6b06b17d0efcc18b1</guid>
+      <pubDate>Fri, 01 Jan 2027 16:35:19 GMT</pubDate>
+      <description><![CDATA[For many people across the U.S., a new year is a time for fresh starts, fun goals and exciting promises. Some of those include eating unique, nutritious foods with interesting histories.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>New Year’s twice: 37 flights cross the clock from 2027 back to 2026</title>
-      <link>https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026</link>
-      <guid isPermaLink="false">8d9b00fa1482c9bfa86adedf51412549f79a73ef</guid>
-      <pubDate>Fri, 01 Jan 2027 06:11:47 GMT</pubDate>
-      <description><![CDATA[Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.]]></description>
+      <title>Inside BYU’s Atlanta invasion: Family, football, a Waffle House and a dream of taking down Georgia</title>
+      <link>https://www.foxnews.com/outkick-sports/inside-byus-atlanta-invasion-family-football-waffle-house-dream-taking-down-georgia</link>
+      <guid isPermaLink="false">e0366c36d0ad328545ddf4872ab80b8353f1e27b</guid>
+      <pubDate>Fri, 01 Jan 2027 16:33:18 GMT</pubDate>
+      <description><![CDATA[BYU fans flooded Atlanta's Waffle House and team hotel before the College Football Playoff clash, believing the Cougars can shock Georgia on New Years Day.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>California high court rejects governor's request to commute hundreds of death row sentences</title>
-      <link>https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences</link>
-      <guid isPermaLink="false">b4c96393ef75dc80dbf344bd4ad0b4afa6a73de1</guid>
-      <pubDate>Fri, 01 Jan 2027 05:22:10 GMT</pubDate>
-      <description><![CDATA[The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.]]></description>
+      <title>Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique</title>
+      <link>https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique</link>
+      <guid isPermaLink="false">4279fc2c7139db50f0f75df9cd5de07aa1fa1aeb</guid>
+      <pubDate>Fri, 01 Jan 2027 16:31:01 GMT</pubDate>
+      <description><![CDATA[Pope Leo XIV expressed deep sorrow over attacks on Christian communities in northern Mozambique, appealing to authorities to protect religious freedom.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Georgia Bulldogs' dominant defense makes them the team to beat in the College Football Playoffs</title>
+      <link>https://www.foxnews.com/outkick-betting/georgia-bulldogs-dominant-defense-makes-them-team-beat-college-football-playoffs</link>
+      <guid isPermaLink="false">5b88bd71ca145daeeda52e613dbec3bb8e7f00f4</guid>
+      <pubDate>Fri, 01 Jan 2027 16:29:16 GMT</pubDate>
+      <description><![CDATA[The BYU Cougars face Georgia in the College Football Playoffs, but a soft schedule and a dominant Bulldogs defense make the pick easy for one bettor.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</title>
+      <link>https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b03f61a693594ed22b0b7446ae8abf0ec554cad7</guid>
+      <pubDate>Fri, 01 Jan 2027 16:22:45 GMT</pubDate>
+      <description><![CDATA[There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.]]></description>
+      <category>world</category>
+    </item>
+    <item>
+      <title>Five bold predictions for 2027, from Bill Belichick coaching the Cowboys to an alien betting scandal</title>
+      <link>https://www.foxnews.com/outkick-sports/five-bold-predictions-2027-bill-belichick-coaching-cowboys-alien-betting-scandal</link>
+      <guid isPermaLink="false">201dd391929039f220b98ff2b06ccdf332f5b7bf</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:59 GMT</pubDate>
+      <description><![CDATA[A crystal-ball column predicts Bill Belichick coaching the Dallas Cowboys, Connor McDavid to the LA Kings and an alien betting scandal in 2027.]]></description>
       <category>politics</category>
     </item>
     <item>
-      <title>The year ahead: What the world can expect in 2027</title>
-      <link>https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027</link>
-      <guid isPermaLink="false">474e49f92a18db55520c2a9e69ab3695ce78eba1</guid>
-      <pubDate>Fri, 01 Jan 2027 05:00:00 GMT</pubDate>
-      <description><![CDATA[2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?]]></description>
+      <title>Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes</title>
+      <link>https://www.foxnews.com/politics/top-5-capitol-hill-immigration-blowups-2026-republican-infighting-sanctuary-city-clashes</link>
+      <guid isPermaLink="false">beb9e50742ccf2e35044a8d87e6599a33f477a25</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:23 GMT</pubDate>
+      <description><![CDATA[Markwayne Mullin and Rand Paul clashed at his DHS confirmation hearing, as Paul questioned the Oklahoma senator's fitness to lead over 250,000 employees.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve</title>
-      <link>https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve</link>
-      <guid isPermaLink="false">b9b1da08fb81b027a10c82529049663ddbfd5b6d</guid>
-      <pubDate>Fri, 01 Jan 2027 04:55:14 GMT</pubDate>
-      <description><![CDATA[Ja'Marr Chase caught two touchdowns from Joe Burrow on New Year's Eve as the Bengals and Ravens battled with the AFC North title on the line.]]></description>
+      <title>Man arrested over attempted rape of girl, 14</title>
+      <link>https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">470349402e7317ad6f6cae4b5a42c14e79b6d87b</guid>
+      <pubDate>Fri, 01 Jan 2027 15:33:11 GMT</pubDate>
+      <description><![CDATA[A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>California Supreme Court blocks Newsom's death row clemency push</title>
-      <link>https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push</link>
-      <guid isPermaLink="false">41e38ed8ef548c8c7a633df0d63f381e80024753</guid>
-      <pubDate>Fri, 01 Jan 2027 03:54:38 GMT</pubDate>
-      <description><![CDATA[The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row.]]></description>
+      <title>'Every step we take is a victory': One year on from deadly Swiss ski resort fire</title>
+      <link>https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">45cfb516f509ba8d636c20ffd9a2877b500d6be5</guid>
+      <pubDate>Fri, 01 Jan 2027 15:21:46 GMT</pubDate>
+      <description><![CDATA[As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>World rings in 2027 as celebrations span the globe from the Pacific to Times Square</title>
-      <link>https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square</link>
-      <guid isPermaLink="false">68ff1002c4f93e318300a1af5b52e81fa6d0448e</guid>
-      <pubDate>Fri, 01 Jan 2027 03:21:01 GMT</pubDate>
-      <description><![CDATA[Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of "Star Wars."]]></description>
+      <title>Reporter's Notebook: Looking back at the year that upended the Kennedy Center</title>
+      <link>https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center</link>
+      <guid isPermaLink="false">acdf8c2b71eb7d09cffebc713f58d2b7d668f3ef</guid>
+      <pubDate>Fri, 01 Jan 2027 14:44:40 GMT</pubDate>
+      <description><![CDATA[A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Tornado hits LA as powerful storm upends California New Year celebrations</title>
-      <link>https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">f33bc30257184dfc0c8cfc6f49b64c4978155821</guid>
-      <pubDate>Fri, 01 Jan 2027 02:52:11 GMT</pubDate>
-      <description><![CDATA[Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video</title>
-      <link>https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video</link>
-      <guid isPermaLink="false">e889d02402ccfa7837a744c021ab732c308a5258</guid>
-      <pubDate>Fri, 01 Jan 2027 02:11:45 GMT</pubDate>
-      <description><![CDATA[A Texas homeowner's doorbell camera caught three women walking into her Beaumont home by mistake before politely apologizing on their way out.]]></description>
+      <title>Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says</title>
+      <link>https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">b7d7fb24512416e5f07d2ac0f335fe4173ec96d3</guid>
+      <pubDate>Fri, 01 Jan 2027 14:22:43 GMT</pubDate>
+      <description><![CDATA[The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.]]></description>
       <category>world</category>
     </item>
     <item>
-      <title>Poker player, pilot and part-time wrestler among new Traitors contestants</title>
-      <link>https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">53ca75697fc5f9d98862b147ed0f5b8f1561fb4e</guid>
-      <pubDate>Fri, 01 Jan 2027 02:07:11 GMT</pubDate>
-      <description><![CDATA[The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>'They only want change' - One Cuban's hope for the future of the island</title>
-      <link>https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">4531089cd757358c43dc34e4978fe253b41ef66f</guid>
-      <pubDate>Fri, 01 Jan 2027 02:05:31 GMT</pubDate>
-      <description><![CDATA[The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program</title>
-      <link>https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program</link>
-      <guid isPermaLink="false">e0b1bcd454a32881c02b2a784d3846d3fef52676</guid>
-      <pubDate>Fri, 01 Jan 2027 01:50:40 GMT</pubDate>
-      <description><![CDATA[California Democratic Gov. Gavin Newsom opted into Trump's federal tax credit scholarship program for 2027, insisting the move is not a voucher.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak</title>
-      <link>https://www.foxnews.com/outkick-sports/ucla-qb-ty-dieffenbach-exits-sun-bowl-injury-bruins-season-ends-cfp-heartbreak</link>
-      <guid isPermaLink="false">46114607d26052e8969e1e0413ab9a45b876f23a</guid>
-      <pubDate>Fri, 01 Jan 2027 01:48:43 GMT</pubDate>
-      <description><![CDATA[Ty Dieffenbach ran for a touchdown before exiting with an apparent injury, and Madden Iamaleava stepped in to lead UCLA against SMU in the Sun Bowl.]]></description>
-      <category>world</category>
-    </item>
-    <item>
-      <title>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</title>
-      <link>https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="false">5860664b91dc1eb51894532227a9c6d07eaa1e5c</guid>
-      <pubDate>Fri, 01 Jan 2027 01:08:55 GMT</pubDate>
-      <description><![CDATA[Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.]]></description>
+      <title>Teen dies after car carrying seven people crashes</title>
+      <link>https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&amp;at_campaign=rss</link>
+      <guid isPermaLink="false">e8b5ae91c4fbb44d013448b7ba9fc1987e703530</guid>
+      <pubDate>Fri, 01 Jan 2027 12:26:53 GMT</pubDate>
+      <description><![CDATA[Police make five arrests in connection with the crash in the early hours of New Year's Day.]]></description>
       <category>world</category>
     </item>
     <item>
@@ -447,6 +463,14 @@
       <category>weather</category>
     </item>
     <item>
+      <title>Most intense impacts underway in California as week-long storm unleashes flooding, rare twisters and blizzards</title>
+      <link>https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions</link>
+      <guid isPermaLink="false">93c14d03084f49164f32da052a2facfb1328d787</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:09 GMT</pubDate>
+      <description><![CDATA[California is in the final phase of a four-day barrage of atmospheric river storms causing flash flooding, severe storms, heavy downpours and life-threatening blizzard conditions in the mountains.]]></description>
+      <category>weather</category>
+    </item>
+    <item>
       <title>Atmospheric river unleashes dangerous flooding, heavy snow and blizzard conditions across California</title>
       <link>https://www.foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions</link>
       <guid isPermaLink="false">93c14d03084f49164f32da052a2facfb1328d787</guid>
@@ -500,30 +524,6 @@
       <guid isPermaLink="false">44708544f0166d81b4a5b9db8ed4c33277eccaed</guid>
       <pubDate>Tue, 29 Dec 2026 19:09:03 GMT</pubDate>
       <description><![CDATA[The 113th Rose Bowl football game is almost here as the iconic parade looks to kick things off with a bang, but not without a high chance of weather dampening the festivities.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Evacuation orders lifted as firefighters continue to contain 1,200 acre Kona Fire on Hawaii's Big Island</title>
-      <link>https://www.foxweather.com/weather-news/hawaii-mandatory-evacuations-kona-fire-big-island</link>
-      <guid isPermaLink="false">c8549adb995d114594c750ebd941728bed45a806</guid>
-      <pubDate>Tue, 29 Dec 2026 12:13:43 GMT</pubDate>
-      <description><![CDATA[Hawaii County officials lifted mandatory evacuations as firefighters continue to contain a brush fire in North Kona.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Over 600 homes evacuated as Kona Fire burns 1,200 acres on Hawaii’s Big Island</title>
-      <link>https://www.foxweather.com/weather-news/hawaii-mandatory-evacuations-kona-fire-big-island</link>
-      <guid isPermaLink="false">c8549adb995d114594c750ebd941728bed45a806</guid>
-      <pubDate>Tue, 29 Dec 2026 12:13:43 GMT</pubDate>
-      <description><![CDATA[Hawaii County officials have declared an emergency proclamation and expanded mandatory evacuation orders as firefighters continue to battle a fast-moving, uncontained brush fire in North Kona.]]></description>
-      <category>weather</category>
-    </item>
-    <item>
-      <title>Mandatory evacuations expand as uncontained Kona Fire burns over 400 acres on Hawaii’s Big Island</title>
-      <link>https://www.foxweather.com/weather-news/hawaii-mandatory-evacuations-kona-fire-big-island</link>
-      <guid isPermaLink="false">c8549adb995d114594c750ebd941728bed45a806</guid>
-      <pubDate>Tue, 29 Dec 2026 12:13:43 GMT</pubDate>
-      <description><![CDATA[Hawaii County officials have declared an emergency proclamation and expanded mandatory evacuation orders as firefighters continue to battle a fast-moving, uncontained brush fire in North Kona.]]></description>
       <category>weather</category>
     </item>
   </channel>
