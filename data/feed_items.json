@@ -1,5 +1,15 @@
 [
   {
+    "title": "Video: Floodwaters swallow cars, destroy roads in Hesperia as atmospheric river slams Southern California",
+    "link": "https://www.foxweather.com/weather-news/watch-southern-california-community-swallowed-flooding-atmospheric-river",
+    "description": "A powerful atmospheric river is slamming California with torrential rain, damaging winds and life-threatening flooding, swallowing cars, destroying roads, knocking out power to tens of thousands.",
+    "pubDate": "Sat, 02 Jan 2027 01:49:22 GMT",
+    "category": "weather",
+    "tag": "weather",
+    "source": "FOX Weather",
+    "rank": 100
+  },
+  {
     "title": "West Coast storm pushes east to become first major storm of 2027, impacting dozens of states",
     "link": "https://www.foxweather.com/weather-news/first-major-storm-2027-snow-severe-weather-forecast",
     "description": "The storm battering California on New Year\u2019s Day will push east this weekend, bringing the first storm of 2027 to the Four Corners, Midwest and Mississippi Valley.",
@@ -390,14 +400,174 @@
     "rank": 100
   },
   {
-    "title": "Annual Rose Bowl game and parade face treacherous weather as powerful storm looms",
-    "link": "https://www.foxweather.com/weather-news/annual-rose-bowl-high-rowi-event-playoff-game-2027",
-    "description": "The 113th Rose Bowl football game is almost here as the iconic parade looks to kick things off with a bang, but not without a high chance of weather dampening the festivities.",
-    "pubDate": "Tue, 29 Dec 2026 19:09:03 GMT",
+    "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "link": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+    "description": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+    "pubDate": "Sat, 02 Jan 2027 04:16:13 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+    "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "description": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+    "pubDate": "Sat, 02 Jan 2027 03:38:24 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "NPR News",
+    "rank": 10
+  },
+  {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "pubDate": "Sat, 02 Jan 2027 03:30:48 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "'Mother of all bombs\u2019 unleashed on Iran as Trump warns conflict is far from over",
+    "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+    "description": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+    "pubDate": "Sat, 02 Jan 2027 03:29:27 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "pubDate": "Sat, 02 Jan 2027 03:28:53 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you\u2019",
+    "link": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+    "description": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+    "pubDate": "Sat, 02 Jan 2027 03:00:56 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+    "link": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+    "description": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+    "pubDate": "Sat, 02 Jan 2027 02:54:48 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "\u2018Worrisome\u2019 intelligence on Iran\u2019s alleged fentanyl weapons plans preceded Trump\u2019s new strikes",
+    "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+    "description": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+    "pubDate": "Sat, 02 Jan 2027 01:26:32 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+    "description": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+    "pubDate": "Sat, 02 Jan 2027 01:13:46 GMT",
     "category": "weather",
-    "tag": "weather",
-    "source": "FOX Weather",
-    "rank": 100
+    "tag": "world",
+    "source": "NPR News",
+    "rank": 10
+  },
+  {
+    "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+    "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+    "description": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+    "pubDate": "Sat, 02 Jan 2027 01:11:40 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+    "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+    "description": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
+    "pubDate": "Sat, 02 Jan 2027 00:42:46 GMT",
+    "category": "weather",
+    "tag": "world",
+    "source": "BBC News",
+    "rank": 10
+  },
+  {
+    "title": "Georgia didn\u2019t even need to be perfect to crush BYU\u2019s playoff dreams, and that should terrify everyone left",
+    "link": "https://www.foxnews.com/outkick-sports/georgia-didnt-even-need-perfect-crush-byus-playoff-dreams-should-terrify-everyone-left",
+    "description": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal.",
+    "pubDate": "Sat, 02 Jan 2027 00:38:43 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+    "link": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+    "description": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
+    "pubDate": "Sat, 02 Jan 2027 00:23:08 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "The U.S. and Israel have launched new strikes against Iran",
+    "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "description": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+    "pubDate": "Fri, 01 Jan 2027 23:48:46 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "NPR News",
+    "rank": 10
+  },
+  {
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "pubDate": "Fri, 01 Jan 2027 23:42:46 GMT",
+    "category": "culture",
+    "tag": "world",
+    "source": "BBC World",
+    "rank": 10
+  },
+  {
+    "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+    "link": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season",
+    "description": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
+    "pubDate": "Fri, 01 Jan 2027 23:29:24 GMT",
+    "category": "world",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
+  },
+  {
+    "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+    "link": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings",
+    "description": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
+    "pubDate": "Fri, 01 Jan 2027 23:20:28 GMT",
+    "category": "weather",
+    "tag": "world",
+    "source": "FOX World News",
+    "rank": 10
   },
   {
     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
@@ -430,190 +600,10 @@
     "rank": 10
   },
   {
-    "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-    "link": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
-    "description": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed.",
-    "pubDate": "Fri, 01 Jan 2027 22:42:23 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "pubDate": "Fri, 01 Jan 2027 22:20:53 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "China finally releases 'Dune: Part 3' after sending censorship message",
-    "link": "https://www.foxnews.com/media/china-releases-dune-part-3-after-sending-censorship-message",
-    "description": "\"Dune: Part Three\" finally opens in China after delay related to objections over one of the film's costumes being inspired by the Dalai Lama",
-    "pubDate": "Fri, 01 Jan 2027 22:04:11 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Martina Navratilova, Riley Gaines react to Colorado girl being pulled from school after trans volleyball saga",
-    "link": "https://www.foxnews.com/outkick-sports/martina-navratilova-riley-gaines-react-colorado-girl-pulled-school-trans-volleyball-saga",
-    "description": "Martina Navratilova leads former athletes blasting a Colorado school after a volleyball player's mother says a transgender athlete took her spot.",
-    "pubDate": "Fri, 01 Jan 2027 22:02:08 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Trump boasts US \u2018won the war in Venezuela in 48 minutes,\u2019 secured 65B barrels of oil in New Year\u2019s message",
-    "link": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
-    "description": "President Donald Trump touted Nicol\u00e1s Maduro's capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year's video on Truth Social.",
-    "pubDate": "Fri, 01 Jan 2027 21:56:37 GMT",
-    "category": "politics",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-    "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-    "description": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-    "pubDate": "Fri, 01 Jan 2027 21:47:59 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC News",
-    "rank": 10
-  },
-  {
-    "title": "Fantasy football owners can exhale as Jahmyr Gibbs 'good to go' for Lions vs Bears NFC North title game",
-    "link": "https://www.foxnews.com/outkick-sports/fantasy-football-owners-exhale-jahmyr-gibbs-good-go-lions-bears-nfc-north-title-game",
-    "description": "Dan Campbell says Jahmyr Gibbs is \"good to go\" for the Detroit Lions' Week 17 NFC North title game in Chicago, while McCaffrey and Lamb owners scramble.",
-    "pubDate": "Fri, 01 Jan 2027 21:22:08 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
-    "link": "https://www.foxnews.com/travel/touchdown-scare-forces-nearly-200-off-boeing-737-landing-gear-gives-way",
-    "description": "Stranding the jet and forcing nearly 200 people to evacuate, Pobeda Airlines Flight DP587's rear landing gear collapsed on touchdown at Khrabrovo Airport in Russia.",
-    "pubDate": "Fri, 01 Jan 2027 21:17:00 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Notre Dame takes down Iowa in Cotton Bowl to advance to College Football Playoff Semifinals",
-    "link": "https://www.foxnews.com/outkick-sports/notre-dame-takes-down-iowa-cotton-bowl-advance-college-football-playoff-semifinals",
-    "description": "CJ Carr threw three touchdown passes and shook off a costly interception as the Notre Dame Fighting Irish pulled away from Iowa in Dallas on New Year's Day.",
-    "pubDate": "Fri, 01 Jan 2027 21:16:16 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
-    "link": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office",
-    "description": "Janeese Lewis George takes over Washington, D.C., as Muriel Bowser warns her \"conspiracy of good intentions\" could unravel the city's crime decline.",
-    "pubDate": "Fri, 01 Jan 2027 21:00:25 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Truck explosion in New York City injures eight people",
-    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-    "description": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-    "pubDate": "Fri, 01 Jan 2027 20:38:39 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-    "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-    "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-    "pubDate": "Fri, 01 Jan 2027 19:52:32 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Nigel Farage marries long-term partner Laure Ferrari",
-    "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-    "description": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-    "pubDate": "Fri, 01 Jan 2027 19:33:30 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC News",
-    "rank": 10
-  },
-  {
-    "title": "Storm Eric brings snow and ice for parts of the UK",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-    "pubDate": "Fri, 01 Jan 2027 19:31:21 GMT",
-    "category": "weather",
-    "tag": "world",
-    "source": "BBC News",
-    "rank": 10
-  },
-  {
-    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-    "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "pubDate": "Fri, 01 Jan 2027 18:18:02 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-    "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-    "pubDate": "Fri, 01 Jan 2027 17:37:50 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "BBC World",
-    "rank": 10
-  },
-  {
-    "title": "3 injured after reported box truck explosion in Manhattan, FDNY says",
-    "link": "https://www.foxnews.com/us/injured-after-reported-box-truck-explosion-manhattan-fdny-says",
-    "description": "Three people were injured after a box truck exploded in Manhattan on Friday, firefighters announced in a statement.",
-    "pubDate": "Fri, 01 Jan 2027 17:33:33 GMT",
-    "category": "world",
-    "tag": "world",
-    "source": "FOX World News",
-    "rank": 10
-  },
-  {
-    "title": "Anchorage Weather: New Year's Day - Chance Light Snow",
-    "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "22\u00b0F. Wind N 5 to 10 mph. A chance of snow. Mostly cloudy, with a high near 22. North wind 5 to 10 mph. Chance of precipitation is 40%.",
-    "pubDate": "Fri, 01 Jan 2027 23:11:15 GMT",
-    "category": "weather",
-    "tag": "weather",
-    "source": "National Weather Service Anchorage",
-    "rank": 0
-  },
-  {
     "title": "Anchorage Weather: Tonight - Chance Light Snow",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
     "description": "21\u00b0F. Wind NE 5 mph. A chance of snow. Mostly cloudy, with a low around 21. Northeast wind around 5 mph. Chance of precipitation is 30%.",
-    "pubDate": "Fri, 01 Jan 2027 23:11:15 GMT",
+    "pubDate": "Sat, 02 Jan 2027 04:38:10 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
@@ -623,7 +613,7 @@
     "title": "Anchorage Weather: Saturday - Mostly Cloudy",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
     "description": "26\u00b0F. Wind N 5 mph. Mostly cloudy, with a high near 26. North wind around 5 mph.",
-    "pubDate": "Fri, 01 Jan 2027 23:11:15 GMT",
+    "pubDate": "Sat, 02 Jan 2027 04:38:10 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
@@ -632,8 +622,8 @@
   {
     "title": "Anchorage Weather: Saturday Night - Slight Chance Light Snow then Mostly Cloudy",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
-    "description": "23\u00b0F. Wind NE 5 mph. A slight chance of snow between 9pm and midnight. Mostly cloudy, with a low around 23. Northeast wind around 5 mph.",
-    "pubDate": "Fri, 01 Jan 2027 23:11:15 GMT",
+    "description": "23\u00b0F. Wind NE 5 mph. A slight chance of snow between 9pm and midnight. Mostly cloudy, with a low around 23. Northeast wind around 5 mph. Chance of precipitation is 20%.",
+    "pubDate": "Sat, 02 Jan 2027 04:38:10 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
@@ -643,7 +633,17 @@
     "title": "Anchorage Weather: Sunday - Mostly Cloudy",
     "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
     "description": "27\u00b0F. Wind NE 5 mph. Mostly cloudy, with a high near 27. Northeast wind around 5 mph.",
-    "pubDate": "Fri, 01 Jan 2027 23:11:15 GMT",
+    "pubDate": "Sat, 02 Jan 2027 04:38:10 GMT",
+    "category": "weather",
+    "tag": "weather",
+    "source": "National Weather Service Anchorage",
+    "rank": 0
+  },
+  {
+    "title": "Anchorage Weather: Sunday Night - Mostly Cloudy",
+    "link": "https://forecast.weather.gov/MapClick.php?lat=61.2176&lon=-149.8997",
+    "description": "18\u00b0F. Wind NE 5 mph. Mostly cloudy, with a low around 18. Northeast wind around 5 mph.",
+    "pubDate": "Sat, 02 Jan 2027 04:38:10 GMT",
     "category": "weather",
     "tag": "weather",
     "source": "National Weather Service Anchorage",
